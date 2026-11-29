@@ -8,17 +8,17 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-11-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-11-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-11-27 | [Why Has Smith & Nephew (LSE:SN.) Slid This Week After Trimming Guidance and Reviewing Orthopaedics?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV0g2NC1HWmxXTDR5d05JR0NCajBBejQtSU1ScnVIRkVVekxfTHdQWXFfUmdZN3J0Zk5IUHBSV3V1TzV3Z09GS2tHQUhscXR1RkdSYjhvV3I2MUkwcmVoeVVhVFIxYzlqNnZhYmxZbVNqQWw4ek95emtmTmgyME9vRW9vUWxCLUxBMlNRV19JbGlOWHVpcVJxQk5jbVlpWFY2b3haWTlIemFiYWpodGF3b3NqRTg3MFZyaHFTZmt6WVI2REl3QmFsNmxFQmhQTnhRdzNjTg?oc=5) | Kalkine Media |
+| 2026-11-25 | [Smith & Nephew (NYSE:SNN): A Quality Investing Candidate](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWQxYnZoYXZvdnB5bmwwVWRLS3B2azFMcXhZd01ybDVuTFc0amYyQmVCbXJsY0tFVzZGeldCR1E0UmRUQmN6RndwUC1XdnZKVm80TUVEZ3NaSjg2d2FKYXRYNWNyR1RSSF9hak04Y29udDJwVlYzR0pfZzlxMS1wVmZaREs3MXZUNmctSmQ5UmJlMERVZ0pJNFlNV2w3TDd0NGlB?oc=5) | ChartMill |
 | 2026-11-23 | [Smith + Nephew names new CFO](https://news.google.com/rss/articles/CBMidkFVX3lxTFBpTUFobFl5bDRhRlh0dDQ4RnBrdDhwU1VudTZ6eGh3Zkg0dExCN1hXRFZ6bjZDWHFpWnpoVXFQRjg0aDhnTzBYMUtITklxb29Edm1PU3JLSGRxZG9wY1hEVVJTRFVfcW1VZW9rWFhudVNZOS1WcXc?oc=5) | MedTech Dive |
 | 2026-11-23 | [Smith+Nephew to appoint Nick Alexos as Chief Financial Officer](https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXgyNkdFTkdPM21SdjFON0NDSDZHbDcwRnRUMkZYWnR3MmNfR2pyNmN2dkxuVlpNMFBUZUlzVkI1Yy1SaVFRTWtKb1d0WnVqSEVEbzBib3p3Q1FKT1hDTDlfd19hM293WTFQMVRyVjJCeWhWdGlIUjg1VkV1b1VfRHE4QkhUcjR6d0R0cElpMnVRaDV5WHBObW4ySlNuS2h3bnhGczdQOA?oc=5) | Quantisnow |
 | 2026-11-23 | [Smith & Nephew Names Nick Alexos as New CFO](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDdlSVFQa2NaYmp3ZlMwdWJMNDY0RmRQY2wwQ3pXdDBCOFVjT0I3ZFpDREdSOGhrdmJpeU9QNUFxU2pNUHNPdVhsemNrbjdKZkw4Yk9vaVVIbDdPajA3SWRsQXdleUVRbE1pVV95UXJNN0J3UjNzZGxxMzBKbEREeG1ZblRDd29ZanJfdEh4cW9hOGlPUlNZdDlVSDFPVEEt?oc=5) | Medical Device and Diagnostic industry |
+| 2026-11-23 | [Smith+Nephew names Univar CFO Nick Alexos as finance chief](https://news.google.com/rss/articles/CBMivgFBVV95cUxONXQ1Q3piaF9LZnUwY0FxcFRtcG1sTi1LUWFiUG9UWVlEYWVXNFI2dGtOSkVyUjRtdU9aMFQ4cEFiSXNTMkRsbng5WWRvaWlzcDFiZy1DdlZ3d0MtR2Q2cjQ2RFoyTHJQSTV4UHcxQWpDeEoyeTVLY1YtaUxzLUdSRmt3UWlzTzAzaWdFUUJ1SWNVS1VuOTNMc1pIcFI1VU03bkRpX1RtYVZmTEVXdklBaFVOVFUxQ0c3RERGM21R?oc=5) | TradingView |
 | 2026-11-23 | [Smith & Nephew (LSE:SN.) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVlPMjJEU1JmOW54U3FQYVFKYkFZZ2tLd29RT0FQb3FZUklsMmtxdlh1R3hIb3JiYXpuVzc1Q1NmNzJjVzdaWXFzY2lWUXo2RVR4RTBoUzVsYVVOUm1QY1I3cFVtWFVfYnhtVms5ZEVzSENhMXRJZnlSTU1BazBKaUhfZw?oc=5) | Simply Wall St |
 | 2026-11-23 | [A $900K annual base salary awaits the next CFO of Smith & Nephew (SNN), who will also join its board.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHN2aWFCaDJBRFpNTTNuc0QySjRCVjRkb1dWNG11aXZwOTAybEViUWJ4N2Z6RnNIVjRfaHdXUjlyRGRHektaTFE4OXZWbkg1MldzTW4yTG0yQmgtTmxQR1FrcGdoOWxYS18wMjM0SUN0bEJZa2R6Rm9hR3BGZmxIbnY5VWUwZGxvTVF6azBUWkVvLVFUa1lFcmswSFFhbXRNVWd6cVl6aXBfZlRtSTJzYQ?oc=5) | Stock Titan |
-| 2026-11-23 | [Smith+Nephew's tendon system had over 10-fold lower gap formation than knotted and knotless repairs.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzhjem5zT3NCNnZ4dXBGakczUVpja2lBZnlhcG9Kb2hsSkRvUllkZGdvNm43UFo3bUVKcmo0YUN3LVM1VFNKYWNmUEF4cC1Cb3Y0dnUtY05ZM29TaXJOMU9Kb3A3V3o1X0lmcUJWOHpjb2c2M1Jjc0lVSnE0X0FPUGRLRGtzSzRVODg2NmFrWGVlUXg5T1phbmhLcVhzN2hwaGJUVUprejJ6TmJrdEUxd1lDRlZMaUg2?oc=5) | Stock Titan |
 | 2026-11-08 | [Smith & Nephew SNATS Q3 Earnings Call Highlights](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVhLOWxhOGIyeElEOXMwSFJSWHA0MUtocE5heW5TVjV5Yktrc3pRLXlpaDl6eWp4U0lwcW55MUkyRkdoTDlyeFI1ZXQ1ajgxcWdZQWVWNG4wQU5sWV9VOFR6elhfOTBjemwtWUhiYXhBRzlidnFkX19tcmdqTk9meHB1eGVHR0twZUZRNmNlZ0dZbE1BR2RKYmVuSm90V1lQY1huWXlWWmpwSUE?oc=5) | TradingView |
 
 ## 📰 Latest news (last 7 days)

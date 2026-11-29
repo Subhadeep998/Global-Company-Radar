@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-11-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-11-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -32,9 +32,9 @@
 | 2026-11-25 | [UK bank and building society satisfaction rankings 2026: Monzo leads, building societies outshine the high street](https://news.google.com/rss/articles/CBMijwFBVV95cUxQMzdQRXJYcUtHUmRvWWpiQ2VSLVc0V255SW1PcVNfZE5MMElmMG03cDFJNGNJZ3V2d1dKaEZPYkgwVUl3Y3R6QnI0LURBNUlFSEdtVFFjdnFGQkZ6UkxGOXYzSk9ZcWh6b21vaW1ZOHFnakxIM2dYY0xSa0I4Vm1sbEo0QmM1REQySEIwa08yMA?oc=5) | YouGov |
 | 2026-11-25 | [Monzo named The Marketing Society Brand of the Year 2026](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdVI0VnRlYlpSRHY3ZnFCY2VVS0w4cnc5RWt3LVdLODVVRFdFb2x2UFZkVkJkTlpfYTk3aEFkeXl5di0xMlpzaTNUejBoZ2thUWRycWJSWDFmM0ZNZjZKVWFCalRnS1ZjVFNhV3FVa1ZULUQzaDdDZGFzQ01qelBXTVFJaklWR3pZREU0NjVTcUYtZ04tQVllc3dtR0d6djFRUGFkRENsMjZ3WjR3SmZwWEZCY0lwQjg5V3FkU3otaw?oc=5) | Campaign UK |
 | 2026-11-25 | [Tom Blomfield has left Anthropic after less than six months](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXFjMVhwZFNqNW43SFk3XzI5anBUWmZXQVBsa0RpOEZSYUNGeHVCT0tjU0M2SXBLcXh1OU5va19ZaFpjdFdhV1NySEttVC16d1VJU09ZRUZ2QmpONms0T25yS19OLUhuOWlmVGJobVduSGswam9xRU5BZU1xZUhRbE5kSW9EVUxVR2Q4TGpB?oc=5) | Tech.eu |
-| 2026-11-25 | [Urgent warning over '£500 quiz' social media ad that could drain bank account before Christmas](https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2oyZGFxWXplNDlRV2RxNzhYT3VJaVpKbE9FS1FxMC1rX2NJbjlFTkpLb20zek1feERjVE81RVdZRWZPRTFjUkJQMGk5SWxQYllFNWc4LXpDcVZ2akd1ZVlOVktsVmNfVmhTLXJkb3EyWGJ0aTJyS3RNM3lyWlZjeklJNFVBWnFSeWc0d2Q0VzNVSTDSAZMBQVVfeXFMTXdqMmRhcVl6ZTQ5UVdkcTc4WE91SWlaSmxPRUtRcTAta19jSW45RU5KS29tM3pNX3hEY1RPNUVXWUVmT0UxY1JCUDBpOUlsUGJZRTVnOC16Q3FWdmpHdWVZTlZLbFZjX1ZoUy1yZG9xMlhidGkyckt0TTN5clpWY3pJSTRVQVpxUnlnNHdkNFczVUkw?oc=5) | The Mirror |
 | 2026-11-25 | [Blomfield Exits Anthropic After Six Months](https://news.google.com/rss/articles/CBMieEFVX3lxTFAyUTd0QkpIYlV4cFdKdzYwZWRoZnJhdVpKWHllZ2FLbVVxOXRrMm12SkRhbWoycnJxYjd5QmZzR21TakNpRzE3UklBZzNfQWdWUGlMaGVsWTZTM0o3UDV6LUZObE1DY0hDR3FFLWVpNE5HVF9Ka2pYWg?oc=5) | Wisevoter |
 | 2026-11-24 | [Acorda raises £1.8m to help banks prevent fraud](https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1pJTTd4VjNJOWpfeXdFUHlLUjJaV1VVaGwtb3p1QkRTcWo1Z2w2UHZ6ZmhyYTNhNWl2eE5CX1BHdW9FUkd3SXR3ZnJoUHhBWDRQbDcxZ0pCSGxTcElFczQ2X2E3V0RZWU5QdG4xS3kyc3l3N2dyTzF1NHBtb1R2WVhCanpSWGRsZ0l3SlVB?oc=5) | IBS Intelligence |
+| 2026-11-23 | [Ex-Monzo scam fighting team raises £1.8m for startup Acorda](https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFd3NEd3OTlHSzUwcGFYcDBPZV9wM1g5MGQ5MHNva2lHdThMSzlHeTlZSmJ5Yk00cEd5UGNlWmU2YVBWZXFqNzVqSXBMT3ZxWU1ObkRxN1ZfbU5fdVE1R0JwdlhENzNfYlF6SUNVeXJlWU1QYlNLanMzY0tNT3NrS2N4VGtfcmVwZ1pueGV2amw1OUw3emFlNG1PeTdZbmlYX1E?oc=5) | Finextra Research |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
