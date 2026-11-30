@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-11-29.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-11-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,7 +30,6 @@
 | 2026-11-27 | [Why Delivery Matters for ConvaTec Group (LSE:CTEC) in This Session](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFM4UzB6NUQxNHhjZUpoVGV3M290MFNwNHRkRm1RR0lpYzFCeGs3U0J0WlVUY2ZOSTA4ajBVUkRKbmJHZHlTVVFucDN6MzRMVXVwZmVSVUhfdEduX0lDdHRtVVVNMWZyeXJTaDFvVGhnU0VXcHVNWjdla3hNbkxqTDJMa2VQYXJuWFJIVVBzZDBXQ0dqREtWQUlNdVJoRXdDWmJxVlQzYkEza29vc0E?oc=5) | Kalkine Media |
 | 2026-11-26 | [ConvaTec Group plc (LSE:CTEC): FTSE 100 Mid Cap Growth Stock in Focus as Investors Track the Next Market Catalyst](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPS1lHNV9qbFNNMnNJcVJlOGFyTjlqN2Y1Q1Jha0NaeWFONHVTS2ZGLUQwX1hkUHFPNlVOS1lGOWQxUmZVV2RxcENacGc2VFVpYnpjaDQxSlhOWHppd3RfM0NTc0RqTHU1cHZ1YWdwazNvSzVKNVY0V0FHbXpOVmdzWlNhRDdvdmd0Y1FxaldUQWJwdDVGT01MY3h6TW42ZXdiTENYTl9FMTNQenl5VFhzRjFRVk9CaHp2VWo4VzJ4NjlqclltU1cwa2Nub2g0TXA3cGpZdXUybDRHeUhyUlVNYg?oc=5) | kalkine.co.uk |
 | 2026-11-26 | [Ostomy Care Market to Reach USD 6.2 Billion by 2036, with Coloplast, Hollister and ConvaTec in Focus](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUW9YVFBpenh4Z0VTVHJxX2NjUFlMam5hOXU1MVptS1NYUEhsRFNGcjZXZ2x0R2ZwNzB4S3FCcFVYMmNLNzNQYkViMWlVSENnc0x5eEFackNvZVl6RFNQRkpGcm9vQy1kMlpISU50X0NhY0tRZXBtcDRpMVJlQVJMeGE4RUNEb1VhOVZpcFVCaUh4bUxWZl9R?oc=5) | openPR.com |
-| 2026-11-24 | [Why Is Convatec (LSE:CTEC) in the Spotlight This Week After Lifting Its Organic Growth Guidance?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTTJhV2E1ejlEeEYwMXhyaHdCV1hELWJuc2JiTGg5UVhaNG83QUNQRVNwVkQ0ZUJiVUNCZWtMc29EbGtqTVE0SkxMYlJWWkNtTWxmaXlOTW1vWS0wS3JROXBFY1RYYmdBTnVLWG10MjZfR1lmSTduUVktX29sRXlwQ25ERUVtempsN25iTVlHWmZjQ2x4TlE0WWZMR1pibWlNdjdWczliQmhyclNFOFNVWXFRVGxuMENSd1ZsUmxUZjJiNTdNaTdKYVRJQThmX2RrbGY3Yw?oc=5) | Kalkine Media |
 | 2026-11-24 | [Collective assessment of ‘outstanding benefit’ from employee’s inventions](https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWdmNnBxUFdXQ1dqUjZPblRZSDNzb2VoY1hSTS1MbzRPZ200aVhQdkxsOERTQTRPSHQ1cVlFWGVheGJOdUFRSS1mMFh1aktEb1ZIMlRwanBxRTh4bzM3Yi15WndwT3NGN0hkdVhXX0JNSGRIc3BOekpHS21nLXRab3B5Z1hpcUlQcHJkMFZYNl8yUmNRRjFPMHNfT2FzdWtEbnlSaEozeXhqMU9TWUtNQkp1Yzdwc1NXZFBwUldhcW8zalQtbVFIbERB?oc=5) | The Times |
 | 2026-11-24 | [Spain issues health alert](https://news.google.com/rss/articles/CBMixwFBVV95cUxQOUF0dGlqTzlnSFB0SmZ3NWpkM2pIYVFOalB5cjB3a0g4LTVFMDliQkZFanN4OGpKNDNaZjFrOG90RTVQVkhNaVF1eGVOSldSendyOW9XT0V5dFphQTI0X0JENUZQXzNjdEJmd1VrNlBkRXRhaEtFZnJReTNRZ01panpDTlZjSm54c1VEb3JJS0hyUHl2RFJITXk2VUpUWHREZ0FxbzlsR3lJNFBGaTZzOS1VQVNOWUVnMVNkQ0VSeHEwM2FKVDR3?oc=5) | Euro Weekly News |
 | 2026-11-23 | [Weekly Recap: FY26 spend and buyback update and medium-term targets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNm9uV0dpMWVuNmpIM1RXR3lZbE9RRmw1MUFjQ29VYXFtR0NkbXg5Ym0ycFBvZUNWOEcyQkFMS0QzN0pqOS0zbHNrUlFvekFfdmdrWFRDT3VQczJPSkl5WlRvX1liYzdhVDhteTN4eDFqMG9wLVNZSE01UzFPX1JLMVRkWk9uc0RzWWtibngyckgwMFVZZFVRTXhHM3FMNk9YY3RJLVBNVFFSTTBmalpERy1idnp4ZUh4WkJZbzlHOXN2dlFkdkE4?oc=5) | TradingView |
