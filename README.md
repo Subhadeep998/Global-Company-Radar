@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Global-Company-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Global-Company-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/companies-75-F2463A?style=flat-square&labelColor=0D0F12" alt="75 companies">
-  <img src="https://img.shields.io/badge/updated-01 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-02 Dec 2026-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Global-Company-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Global-Company-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -27,16 +27,16 @@
 
 | Date | Company | Headline |
 |:--|:--|:--|
-| 2026-12-01 | [**Microsoft**](companies/microsoft.md) | [Snowflake and Microsoft Bring Trusted AI to Every User](https://news.google.com/rss/articles/CBMifEFVX3lxTE9HSzhSQnIxUC02OGVkRlFkX1cxcFgzRFdTdEp5R09GVUYtUG5pcXNDRFdvM3Zsb1IzaThHOHhxUW81WlVoT01FTVJvUEtmc091X0tKendxLWs1ZHBSdEEtbEhmcklsYU1RcHVxaURXMWRuNnRDRG1FQ1QxVEs?oc=5) |
-| 2026-12-01 | [**Apple**](companies/apple.md) | ["Your iPhone Is At Risk": WhatsApp CEO Kunal Shah Warns Apple Users](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkluT3p0TWJVUnpMenE4ZE1keFlaRG1fUlBBSGQ1MU4wUk5IV1B2Y1ZrRlJqS2JrMFVkOGdpVFllRzctY2ZDelJqZmtZUTlqdHdHa0h5a2NaSDR6eEFOd3BGMTlYc05fWVJHdGJPQkxJbmI1M2lBblFpT2VRNWVGSDlnSndUTUljZEEtem01a05qY3k4QWN5NUxWSlNxemVjejJxMkFVVmtfZ9IBsgFBVV95cUxOMWpEbTVPQ3JsVDBScFJhR3VRTjQydVhmUWRZZmc4NERaN0pVR25WZ0RsdGU1QUJMR1V1eEJjWXcwaFhnWFVzcjRIenBhOWxfY09VQ3VVZzAyTnJuTTFWcjNOVkpISkNTWlkwd0ZnOU1TNUxxRzI3aDRURjM2UTJIQUxCNjZXZE43SlFDMTJFS21YREJDSXRFQkdNWkdPbFQtaF9jakQwMU5oRWhVU0V6d1Nn?oc=5) |
-| 2026-12-01 | [**NVIDIA**](companies/nvidia.md) | [Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlYwcy1vNzRlTmpDSC1rSG91TFhxaWYyRXFSRWRaRDBobzBJa3R4eDlicHllM25pX3pJQUY5UHMyUmd3bS10YjVGbEU0emxpYVRmUDB4OFZWMEZSTmNDSExLbUwyR3kyTUxuMlJhWnJVZEx2Qm44VlN6SWp4aDlSdVVjdGtqWnZWQ3lB?oc=5) |
-| 2026-12-01 | [**Alphabet (Google)**](companies/alphabet-google.md) | [December Android Drop: Share moments with tap to share, video maker, and more](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWpSSnBDbVJuSDQ0bGptczNSV0dTZFNQaEdBQ21lM2tEd0Z6Tl81bl9EZlpnY3RWRTN5UkhUTXVfVTF1MHlBdVdQc0hFSVNpZ2xHRkJuV0E5MmI2OWRHUjhNUUhYc2ZJdzdqclNkc3d0eWNBRzVzQ0lveHMwY2NGV2p0Wm50eEVKbnJTbjNaV1NEUQ?oc=5) |
-| 2026-12-01 | [**Amazon**](companies/amazon.md) | [Amazon is shutting down its Kindle e-book store in India](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWJzOHBwMlc3MG0zVkpyazNyMkJXV3BJbjJTUFExNW1UeVd3cEVtNG0zMzNZMF9GV013aXN3blQ1dmFIVHJrVzJFUEFHR3BKSEdrcFplOXhPMWg0cE4tMERmYV9lNTJEVHNBWmlGMzZLanA3c0Y4N252Ty01a09MLWhWOHI5V2EwcDEzX3JaX3NUVlhlTUE?oc=5) |
-| 2026-12-01 | [**Meta Platforms**](companies/meta-platforms.md) | [Meta Platforms stock rises as buyer support drives momentum](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSjFFQXNJcnlfTm5XQS01WkVnMHZlWFR6U3MwRV9HQXRENG5wUi1EMm1RaDRwbjBwc0JWV2FoNktTTFFCMVFOVFBkU2tRN1pTQm1ZaGFxWWhUMk80b09SUE92OElybG1IeW9TLW1QeWdEWkRyTER4LWtlUGYyd2xuVFBmZC1OYnc5eWtkTHplMA?oc=5) |
-| 2026-12-01 | [**Oracle**](companies/oracle.md) | [Is Oracle Stock a Buy Before Its December Earnings Report?](https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnRFTmhyRTM3YVNuUlV2N0dWemdEME9QaF8tb1JDV0dBSUI4OUhJTzhnNDRoVHYwckc5c1BtTThaQVhnZkpmVXhkZWdmXzVtaUtWdU5ORDh6Y0tnZ2Q4cE9JYk9fbEZuSzFuWnpzSk1tUW5PTjZVeldpTmROQmRRM0U3SXVGRG5zalozQ3J1elcyT2w5cEQ2QnhyUjZ5SXI0c0E?oc=5) |
-| 2026-12-01 | [**Salesforce**](companies/salesforce.md) | [Salesforce Launches Missionforce Foundry](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXhraGpGa0E0QjJMUTF6b01KVTB0VWpqXzJ5QzBPcTQ4eUxCMkoxZTlSLXVpM1dLeFVqcXVkcmRPelJEd2N6MEZqMzRpa3E2UER1Uno1TGY0b3k2SkhrbEVaQjVvaGRNM3lwSU55empoZlBFaFh4WFZFdzBGUE1HdjUtX195YXE3ZFI1N2Zjdw?oc=5) |
-| 2026-12-01 | [**Adobe**](companies/adobe.md) | [Anil Chakravarthy takes over as Adobe CEO; Shantanu Narayen moves to Executive Chair](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWZIMVBuTmJsWXd4aDFvWWUtWC1UdS1WT1RoazZXVDU3cG9wbVMzT3lvd3ZjamhIT2Q0dkZhYzFmM3FHM2lyZWloZ1VoZlFTV0hubEtKamdOZ3NZMnFDQThYQlRkUzhXN1ZVVmRZOU9zVGZHcVpTQ1hZRnlMSDVkbVVwS2s1YndtNHllYUNYWW1NaFE4eXl6VXNKeG5NcjhyN05vcnlSVG9admRibVNyTEhuVTNwcHhBX1lkWHlnV3huVTRUMzV4RjY4OWhNT1NDb056cUpn?oc=5) |
-| 2026-12-01 | [**IBM**](companies/ibm.md) | [Claude helps probe the math behind quantum-safe security](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbzYtT1ZYaXJENjNRZmhJNS1Wa25OaVQtOS1pNVdZNFA1c3VDVFNlaFRHNHZFSUFMTUJZNFZxTnNjVk9fX3JWVEVpMDV5SUdMMzFBZWljaFR0Y1czSHVXU09xNi1BbXVfWlg5QzZ6S0NjVXF0d0tMYXFWbDBmVlJJOXBub1hRMWtQ?oc=5) |
+| 2026-12-02 | [**Microsoft**](companies/microsoft.md) | [Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes](https://news.google.com/rss/articles/CBMifEFVX3lxTE9GY1ZiNjNweWI0QnBjUWdoWmFHQ2EzZHkxVUJOV0dKWmJiSF8xcFh0ZlhIM1hNbTE3NzJ3Y19uX0lJYXhkZ21CMXdjemF1WnNnWlR0cGN1Ykl5UDR1RFNVYmV4NnVUYTd1MFBvcmNjZXBYU3Z5eFJTOFp2bjA?oc=5) |
+| 2026-12-02 | [**Apple**](companies/apple.md) | [HSBC rolls out Apple Pay for credit card customers in India](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYks4WXdvdUpEbGpKcl82TjVmU1JHaGJNanAzMmpKUkhXZFBNUEZDSWxCd3hjWkMwb0JwMXA2STlpZVVfY2hILVJibkYzWUh6bHZvUm5ScjlGZ3lpcWVrNDNZUlozR25aaERINmxXSFVySVNjNS1rRDl1cE55bGpOWmY4WktTWlBHUjRzS3RkQjliTFQ2U0JONEdzWS1DNExHV1E?oc=5) |
+| 2026-12-02 | [**NVIDIA**](companies/nvidia.md) | [Jensen Huang Admits Nvidia Chips Were Smuggled Into China In Big U-Turn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnYwODM3R2V6emFMdktzUG9COTNtdFBIaGkxMXNkT1N2aWJ1NXgwNUNDemUwcHpJY3ZkeGNkYVJmOHgxc0x4bkFCYUFBOUkwU0xuTHF3bHF4Q181SC1GNGxqcVN5MHRwMXg4RXZwMzIyV2ZNWHZHeHBTUVJVZlB0b3pPakh0N0xRQmdSaXhXWllEWTJmamtneHB2T1M0Z2xQem5kNjF0VGNJQnJ6YjVvbGFR0gG6AUFVX3lxTFBMWVlXcm5UUmhicVNHMmNOelFHTjNNTERMU0toLXhGS0E3ZzlaLV9FYTZsMFJmaGNtdm1HS09Jd1AtNU1LS0RWaTRnZnNmZlVsRGN0aTF5RHVVVHR4RXZScllUS1VpU2FZS3JOeFpGZ2p6N0lOZkl3UE5fNV9IQ3RmSWJKQjE1cVo3ZGlJbjJwczFoSTVZZmtITnpCTVlkWGdsaTFKUmEzX1pxQWJUOElsLW5kX2V0c3Jldw?oc=5) |
+| 2026-12-02 | [**Alphabet (Google)**](companies/alphabet-google.md) | [After Nearly Yearlong Search, Groq Names Google Veteran As CEO](https://news.google.com/rss/articles/CBMivgFBVV95cUxOV3RKblBvaTZCZlBnMF90SVFiYmVXc1BYNGpBNTNFWllVVDBlc3hud0QyQnRKUTZxUGUzbTVSSlhHMHZyWldZM1BRakhHbmpQMHdLcFlFcFJ4Mk9wN0xaNEFnU3R1Q2x5RFZUdjJYMjd0YmJyT1VTMVZVNnlIZVBhV3JRVDhvaFhQQVhfT2duSGxsVncyRWQ1Vm9QSk1kRWwtS3oxT3h3aEdwZkI0U1RNSWh0Z29wY1Y0THJnX2xB?oc=5) |
+| 2026-12-02 | [**Meta Platforms**](companies/meta-platforms.md) | [Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkVjMnpwZlBra3hLOWpTcjh6cVVGOGEyckViWVJXMnU4TUMzMzJWR3VHYzBHR21La1RKbE9hMnNlMXEzZkVUZ25PZ3NYaHcxVWc4Q2x5VFJOY19Td3pxQXhuUnI5WE1COUFVS2l3a1NUODFXcXRxSDlUR3BXTjduanRVYnhlNmN1bnA3Mm1iT0FiNTFJQ1dEMXpzdy1Bb2RjZGZLU0JaQmFWMUJDYkc5T0VzMTRDZ3Bx?oc=5) |
+| 2026-12-02 | [**Salesforce**](companies/salesforce.md) | [Agentforce Coworker for Small Business Demo](https://news.google.com/rss/articles/CBMidkFVX3lxTE52eHU5RkhTUlA5akF0YlFHM0xxQ3FlMVg3eUxGNFl6Tms5T1BhQXVRR1VfdHdzOW12LTU5Wk4tQ1Y3OEJtNk84RGxrS1ZwQ3pBOEl1TjQ0V3U2eE5lTWhuWjl2Y1RPQkl1bEZMU1dmVUFFcFZzakE?oc=5) |
+| 2026-12-02 | [**Adobe**](companies/adobe.md) | [Shantanu Narayen to step down as Adobe CEO after 18-year tenure](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnRBUXdvb0M5WUpXbHNERnFJOTlHNlFGdDJSSEdIdTdHbE5mOUxJbTVaenpSdUF4dFJuTm5wSE1VdnZUUl80TjFILUxhM1hvRWdQcXRwRmZQMGFlRURXVFJLRXR4aFdTbzI0a0RwTDhEcjg2clNDdFRXWmUxenRqX3p2dVgyaDBMRUgwTl9CR0gzRWM?oc=5) |
+| 2026-12-02 | [**Intel**](companies/intel.md) | [Congratulations to Intel AI Global Impact Festival Winners](https://news.google.com/rss/articles/CBMivgFBVV95cUxQcU9wTk1aajNBOW1yRkllankxbGRaQ0ZWbTV3TVhXdDhobXp4ZVVXNUs5aS1Hdl91V0NBdnlXWGxGMGg4VkxOV2NkWm5YbXI4SlBXb3J2TldJSFNnZXlDOWN0Nm1YYmJRUENyLWJkbW9tN2VVTmtfcmFHYV9WdVB5anVvTUdfZHdPaFZSUWdPeEh2a1psX2pYWmlMcGxxcjNJM08tNlIwcUw3V1pxOW1nUGZtREt0WlZrc3ZKT1hn?oc=5) |
+| 2026-12-02 | [**AMD**](companies/amd.md) | [Nasdaq 100 Rises 1.69% to 27,523.77 as Nvidia, AMD and Other AI Stocks Extend Wall Street Recovery](https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5) |
+| 2026-12-02 | [**Qualcomm**](companies/qualcomm.md) | [Exclusive: Qualcomm's next flagship PC chip is reportedly running hot](https://news.google.com/rss/articles/CBMiswFBVV95cUxNamRoWDNOYzZFUUNwcm9wamtnVmdEaHBwT0gtNlY0bGlhc1V1RXA5UUZVTXNfS2FZSk1xaFlDNi0tMXJWSnNmR3NHWVRDVS1oRi1pNW5HNjhwaVpRSWFKVUpOU202alhzYkRIM1dIdWozUmZPZjVYaFBmVjNGUzVPSHJwRXhrTEtKMzR5SHRPMVhZcXJ1VTRBR1owS3BnMTZRbDJKa3ItbVF3em5ncW1rZ05ERQ?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -95,22 +95,22 @@
 | [**RELX**](https://www.relx.com) | Information analytics (Elsevier, LexisNexis) | [Open →](companies/relx.md) | 10 |
 | [**Wise**](https://wise.com) | Financial technology, cross-border payments | [Open →](companies/wise.md) | — |
 | [**Revolut**](https://www.revolut.com) | Digital finance | [Open →](companies/revolut.md) | 10 |
-| [**Darktrace**](https://www.darktrace.com) | AI cybersecurity | [Open →](companies/darktrace.md) | 9 |
-| [**Ocado Group**](https://www.ocadogroup.com) | Robotics, warehouse automation | [Open →](companies/ocado-group.md) | 9 |
+| [**Darktrace**](https://www.darktrace.com) | AI cybersecurity | [Open →](companies/darktrace.md) | 8 |
+| [**Ocado Group**](https://www.ocadogroup.com) | Robotics, warehouse automation | [Open →](companies/ocado-group.md) | 10 |
 | [**Monzo**](https://monzo.com) | Digital banking | [Open →](companies/monzo.md) | 10 |
 | [**Bytes Technology Group**](https://www.bytes.co.uk) | IT services, software licensing | [Open →](companies/bytes-technology-group.md) | 10 |
-| [**Kainos**](https://www.kainos.com) | Digital transformation | [Open →](companies/kainos.md) | 8 |
+| [**Kainos**](https://www.kainos.com) | Digital transformation | [Open →](companies/kainos.md) | 9 |
 
 ### 🇮🇳 India · Technology
 
 | Company | Focus | Profile | Headlines this week |
 |:--|:--|:--|--:|
-| [**Tata Consultancy Services**](https://www.tcs.com) | IT services, consulting | [Open →](companies/tata-consultancy-services.md) | 3 |
+| [**Tata Consultancy Services**](https://www.tcs.com) | IT services, consulting | [Open →](companies/tata-consultancy-services.md) | 5 |
 | [**Infosys**](https://www.infosys.com) | IT, digital transformation | [Open →](companies/infosys.md) | 10 |
 | [**HCLTech**](https://www.hcltech.com) | Engineering, IT services | [Open →](companies/hcltech.md) | 10 |
 | [**Wipro**](https://www.wipro.com) | Technology consulting | [Open →](companies/wipro.md) | 10 |
 | [**Tech Mahindra**](https://www.techmahindra.com) | IT, telecom technology | [Open →](companies/tech-mahindra.md) | 10 |
-| [**LTIMindtree**](https://www.ltimindtree.com) | Cloud, data, AI | [Open →](companies/ltimindtree.md) | 4 |
+| [**LTIMindtree**](https://www.ltimindtree.com) | Cloud, data, AI | [Open →](companies/ltimindtree.md) | 3 |
 | [**Persistent Systems**](https://www.persistent.com) | Software engineering | [Open →](companies/persistent-systems.md) | 10 |
 | [**Coforge**](https://www.coforge.com) | Digital engineering, IT | [Open →](companies/coforge.md) | 10 |
 | [**Zoho Corporation**](https://www.zoho.com) | Enterprise SaaS | [Open →](companies/zoho-corporation.md) | 10 |
@@ -144,10 +144,10 @@
 | [**GSK**](https://www.gsk.com) | Pharmaceuticals, vaccines | [Open →](companies/gsk.md) | 10 |
 | [**Haleon**](https://www.haleon.com) | Consumer healthcare | [Open →](companies/haleon.md) | 10 |
 | [**Smith+Nephew**](https://www.smith-nephew.com) | Medical devices | [Open →](companies/smith-nephew.md) | 10 |
-| [**Bupa**](https://www.bupa.com) | Healthcare services, insurance | [Open →](companies/bupa.md) | 10 |
-| [**Oxford Nanopore Technologies**](https://nanoporetech.com) | Genomic sequencing | [Open →](companies/oxford-nanopore-technologies.md) | 7 |
+| [**Bupa**](https://www.bupa.com) | Healthcare services, insurance | [Open →](companies/bupa.md) | 8 |
+| [**Oxford Nanopore Technologies**](https://nanoporetech.com) | Genomic sequencing | [Open →](companies/oxford-nanopore-technologies.md) | 9 |
 | [**Oxford Biomedica**](https://www.oxb.com) | Cell and gene therapy services | [Open →](companies/oxford-biomedica.md) | 10 |
-| [**Convatec**](https://www.convatecgroup.com) | Medical technology | [Open →](companies/convatec.md) | 10 |
+| [**Convatec**](https://www.convatecgroup.com) | Medical technology | [Open →](companies/convatec.md) | 9 |
 
 ### 🇮🇳 India · Healthcare & Life Sciences
 
