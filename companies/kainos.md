@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-02.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-03.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,7 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-02 | [Kainos backed by Panmure Liberum with 'buy' rating as growth prospects strengthen](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVm9YUUpPT0JEamhQMEJ6bkw0Wk1QanJzNUxyZ0lXaUtZV21Vd3hZQWxDdGo5Wkd3Z1A3bGdkRnBGLTRNX3hCS3RrQy1ZRUw1UW1EOTQ2enpOVHhnUUUzVXA5SDNmSVhJaVRULTZkZTdWNFZkSThuYmtEaTZIWktQeXQwYXNBMGlUSGh2ZEJIb3V3MF8xR0drZWlGVmF5MVRQaHJ0VDZQNVE0dHVyeUpqaHk4UHNYblZJQVhBcEJWczM0NU50Nkp5dlUydjZ2YnpYakNHdU1WeDRTSTh1eWo2eHhCTmE?oc=5) | Proactive financial news |
+| 2026-12-02 | [Kainos backed by Panmure Liberum with 'buy' rating as growth prospects strengthen](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHJDUHd1M3pHNS1JcmlMVk9mSWdQc0dRTlFDS0VFbGpxcTVJNU9PUEV4U2I3eGtjWjMzS2RnUVd6WDdxWllkTDVsVWY2MDhnTzVqa2J6alc4VzBSZnpBOFpFX1lsLVpRYUtYWlNVMlBrS0lYQWlOMFNrQ1p6UVJSTldPeUdFS3pSZlE?oc=5) | Yahoo Finance UK |
 | 2026-12-02 | [FTSE 250 share price: Why FTSE 250 Kainos (LSE:KNOS) shares are struggling](https://news.google.com/rss/articles/CBMitwFBVV95cUxPa1JDcXJIZHUyemd3ckxrTkhsRElqd2xnSjdEMUFZUDJXQ0ZQUjZ5WlFvN3BWbjRvY3JwTzJDZGxUMUxTWHBXU1BBWnBCMThjcUpnMzRMWjBBaU9JX1hYZVd2RXJBOGxmZ3B2dzFHWEpmcGl0dlJZS0JscEdlNlhNLUpOaGxLaU53eXFLM21sX1I3R09RQlB4RUQ5TGxaRFAxanNQREMya2V5WTczbEZiakFFam9naFk?oc=5) | Kalkine Media |
 | 2026-12-01 | [FTSE 250 companies: What keeps FTSE 250 Kainos (LSE:KNOS) in the AI spotlight?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeEpueHFjTHdsOEwzdTE0MV9BREI4LXFLaERueXRKZGZEZFR4NjFJdDR6Z1IyeUwzVEpySGVnLThGLW83X1RCMXhwN1ZyUHBGTkpOck9JVkdkLVAxSDlUODhYcDdrR1hTRmhoZ08wRkttRk14T0poRzM1bzN4aXprLXBIeGxnVjNlV3BrWnNaaEczQlgwdjJiQk5fTWxHdUpZVmtDeTlhdzlPYnBfQzliY2NDN0czUk4yTldFUVlWaTZ0b0hYZ1NTTF9nMXc?oc=5) | Kalkine Media |
 | 2026-12-01 | [Kainos Announces Total Voting Rights Of 116,611,688 Shares](https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlZjY1ZWSmktT2wwYTV0S3RmWHFEMFVzTjQwbm5FdWhvWGpBYmVSY2NQb0ZpT1VrMTFRZE40bHp3cXdPZVpQV2VWSkxtQm9TM1RhcjZBcXVqWjd2ak9pSzRiaXQtOHRuNWhubzRzTHY3YUowSjJlbG1CRFl4M202dnh0d0VJRlZOT1pVMktZTVVPTXI2YUhmaDdzUUlGYXoxSTl6Y1NYOGdFVF9H?oc=5) | TipRanks |

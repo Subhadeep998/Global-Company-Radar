@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-02.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-03.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -32,6 +32,7 @@
 | 2026-11-30 | [What Did Convatec Group (LSE:CTEC) Change In Its Full-Year Outlook This Month?](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQW1QRXNqS3BMa3dhSEUtWktYV0pVTkVwZERCclNvNEdmNW9meW5MUjF6Tkp0VmU4ZThmMDY0b01lVGY4eGYxOGNIMTRtTWViSG5QMkRwLTlIbHNuOFhsN0VLbS0tRTQ4djBzSlRtczhWZ0ZCQXl4ZVZDNDB6UGp0eHhNMEpBbmNFOVFINnlmUlhzYzMzZWczT1VuNzlqbzBtR183aVUzR20yVzU1LXZHWUdaX0tHbEtMdlR5Tg?oc=5) | Kalkine Media |
 | 2026-11-30 | [ConvaTec Group (CTEC): Fundamental Analysis, Valuation & Technical Structure](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zemVuSWcyaDlRMmR2SEJCRFVkcjJOUzlxUWM4Y0E3M25oZWM5VWpFZjFQVVlkblluZHVvOFl4Tl8xbURwVWlqRWRPX1RtYkNpV0FCREN4MUw3MFU?oc=5) | JournalArta |
 | 2026-11-30 | [ConvaTec Reports Share Purchases Under Buyback Programme](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkFZOWM2VV8zNkozckI4MEpIem1EanRHa0RNYlZQQlNFMzVmMGRLQ3g3ZDMtSDNjWlUtTGtQanVsNV9FbDJRUjVvc21CV3VyazlvdjhuOHN6VUtnREI4eUpLc1RCSFEycXpWZHdQc0ZOUTI3NC1sYUJiOEtXR0JNWWpVTVVnUTBIY3I4ZVNVNld3Z2g5cmVuX19VVVZaVmtITWlVc0NIb1RzZzlydmZpSUx0LU53WVJWZTRReDFyWmszN25NckVvblotZmxjaUV4ZFVrUkstVVQxTEIxbnhhc01uMnhkbXV4U1E?oc=5) | TipRanks |
+| 2026-11-27 | [JPMorgan Boosts ConvaTec Group PT, Maintains Overweight Rating](https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2c4akZWV0dDOUVJUFlQSXFNcEVvdFdVdndoaFhLdlFSY1NFUUJra3gwMlc1bUZtanVSZ2liSTgyNll2czgxcEgzN0dyMlQyck15SS1BcW4zTE5DYVJvZ0hYV1NPcDdCeFBvWi00RHZsX21CTjdzNXN1Qi0xaDdJTnRDSHJWR204WEJNVEZRSmNQSDVJTmdpU2VfVGhpWS14Wm01Z1N4RUR3OWVjVzltRWo0Q1c?oc=5) | www.marketscreener.com |
 | 2026-11-27 | [Why Delivery Matters for ConvaTec Group (LSE:CTEC) in This Session](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFM4UzB6NUQxNHhjZUpoVGV3M290MFNwNHRkRm1RR0lpYzFCeGs3U0J0WlVUY2ZOSTA4ajBVUkRKbmJHZHlTVVFucDN6MzRMVXVwZmVSVUhfdEduX0lDdHRtVVVNMWZyeXJTaDFvVGhnU0VXcHVNWjdla3hNbkxqTDJMa2VQYXJuWFJIVVBzZDBXQ0dqREtWQUlNdVJoRXdDWmJxVlQzYkEza29vc0E?oc=5) | Kalkine Media |
 | 2026-11-27 | [Convatec Group PLC (MEX:CTEC1N) Stock Price & 30 Year Financial Data](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLTS1lVl93aDkta05OZUkwYW5LVEd2cXpUQklEMDd4VHYxSWpBOHNGTGRxM0JIXzVtRzRqZ0d0SF9CWlAtVTdzQWh1Z2dEQm5wWUQxVFpSYUl2azhCeldLa0hEYw?oc=5) | GuruFocus |
 

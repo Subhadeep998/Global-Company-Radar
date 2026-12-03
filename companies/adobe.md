@@ -13,7 +13,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-02.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-03.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,16 +30,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-02 | [Shantanu Narayen to step down as Adobe CEO after 18-year tenure](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnRBUXdvb0M5WUpXbHNERnFJOTlHNlFGdDJSSEdIdTdHbE5mOUxJbTVaenpSdUF4dFJuTm5wSE1VdnZUUl80TjFILUxhM1hvRWdQcXRwRmZQMGFlRURXVFJLRXR4aFdTbzI0a0RwTDhEcjg2clNDdFRXWmUxenRqX3p2dVgyaDBMRUgwTl9CR0gzRWM?oc=5) | DD News |
 | 2026-12-02 | [Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08?oc=5) | Adobe Newsroom |
+| 2026-12-02 | [Fake Adobe Updates Deliver ScreenConnect Remote Access](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdm5PbWlGT1VKZEdVRWhNWVVuN0sybzZSVUVSQjMtMmo2eDA2TWdjcG1DUkJLWFZGWkJ0NUZHTThCcjl3T2d3ZlpOWlp0ODF4UDdLMy1kREhQaTVQNmlfR0tIS01DeXpVaDdWYXpycmVXS1RGQVJkUnhTQy1DUnJ1Si1SY2ZDR01jUkVFTFd4OGcxanZaSDlBOUsxdkRIcGhlRUlDVXNHdw?oc=5) | Check Point Blog |
 | 2026-12-02 | [Anil Chakravarthy takes over as Adobe CEO amid growing AI competition](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnJKQmZtSVYzRGhLdFhSVEg3YVJYLW5wYmdscXo4ZFotSW1pcElrSTEyVkR2RWM1MTkyc3F2THhmWkpoSGx5LTg5d3QwNWpINnVFNUZvSVFEczdwUGlQUG51dUVCRExubnB4bThUZTF3NjRuakhfOHZWak5uMUpveE45b2lURnB2T1JoRm5NeGJsYW1ybVc5UTJKQnZvYjUw?oc=5) | varindia |
 | 2026-12-02 | [Adobe Cyber Monday 2026: $15.6B Record and What PR Can Copy](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zamNMWFYzRXJ2TXpGcGxJbnEyck9ETnA0QVRFc3NuTUlHalNxYnJwRHo2UVVRU2ZlLVA1eFJFOWpzYXVyckhKemk3MWJQZzhOZ0Y1R1VPZktEY01oVFpwMi1CZEM5UWM?oc=5) | Everything-PR |
 | 2026-12-02 | [Adobe Holders Have Mostly Lost On Report Days](https://news.google.com/rss/articles/CBMingFBVV95cUxPdXpNT0VIUmFJdWNYU0JMS1M0WUMtQ1hIZmhCdFUtSlBMTW9LU2lIdHNFUm1YZUNYQkVLRGZCMFRrOUFaRUY0dE5VZkxmRGRPdEJtSEVic0IzMnc5VWFzN3p5MTJ4Y1Y4SVdZcnY1S2hYQS1naDJtRkUyd29CUnFoQVFYRERxY09ITzRDcGRYdU1vbk5GaWg0anpTQXNBZw?oc=5) | Yahoo Finance |
+| 2026-12-02 | [Barclays maintains Adobe at Equal-Weight, lowers price target to $255 from $295](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZEhiVUg3akkzbFpKSnF5b2I0VTRJX2VrYW9vSEpiQWlpNkdCSFozeGNJb2FiQ2dZUUZKc3FENE1GVzBDMldwNEt3c0M0NFVGZ0w5Ml9FMDVpNnlGQnZYR0VYbV9QMy1GeXNnOXRvcWs4UkY2Z29lV1BudWZ5MEVlT2VjY18zTk9yMEsyQWZBa010NEVMVVBjLVpZV1c3UTZld3VDdU1SR1dTUE1Fd0U0VElRMTdWZE13OENjR1prSXU4akJ6dXZWTHNDRHhWZXduQW91LQ?oc=5) | TradingView |
 | 2026-12-02 | [Adobe options signal 8.7% stock move ahead of Dec. 9 earnings](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR25QTVhOMURQaVh4WElhRFVLYVh0LWctWkZUMUJ3WVNZVkVwVUk0WEl1d1BqaXRUQXdxczFsaWhrQ0tzbXdzbzZhOVFfc2dWalJyeG1oTlVWNGcyemVEbWh0SVN3NmNQb19iUWdtQjhsdnBLZjVQT21NaG9Mc3dhN1RvSzhhaEt6NHVnaVlwdzVqRURlSUo3ajBLdVU2ZF96TkRKRmFZT2kyR2o0SDhNMHhFYW9TRFppWHlJ?oc=5) | Investing.com India |
-| 2026-12-02 | [Adobe Advertising Cloud Releases Creative Studio AI Modules for Creation, Decisioning and Intelligence](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMk5fV0J6OUJQQWRkYkRkOUk5UmowOWZaTXNHY2xFTU94OUlDWXNsQm53TFpxUWZyZW5PMUk2djVwcEJsQXpzRGhVSDJ6M09XaEZpODVyRGVMRl9LT3ZZMmlIRzRoVEJNRWlWTU5lSFV0ekhWaURBbXN5Y3B3cG14Vm8ta3IyYWUtT0RvTlBhb0lhdmg2S2I1b0NveC1fcUFWbUJqYkdvN3B0alF5TXQzRzJjZDM4TDduZUNkQk1hQTllODVBOF9VZzVocEpSbTJ2aUZkdm9na1pCV2U4NXljRGFn?oc=5) | EIN Presswire |
-| 2026-12-02 | [Adobe: U.S. Cyber Monday Online Sales Hit a Record $15.6 Billion](https://news.google.com/rss/articles/CBMigAFBVV95cUxONVV6SEZoajNzMWpsWVUwV3lVLXZaX3R5WXIyeUJjUnBUaWgwN3ZZZngtTTNpWDhpbGl3d1Q2NTBsbzBmcnhPLWJTbTVVN1lMSzc0c1B5azVuNHVhU0VuYmFsNHVBVjMxeWMteXFWYl9wSjRmUmpXWWxUZUMybkhWdQ?oc=5) | Oui Speak Fashion (OSF) |
-| 2026-12-02 | [There's still time to save 57% in Adobe's biggest Creative Cloud Pro deal yet](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemUtbG9CRnEyRHFvaVVEV1V0QUxIczJvUlNIenJiR3NRV1dtX3RPUndNeUpMZEZySXgyTXlrMVRNNTNhclpMb3FCRGdrUWtFRjRuT2hwZnlIcXBrTDlYNDJIMmExVnZqdWF4dmJ2QUx6R1BSOC0xOVlRT2lxUVZJcGRKXzlseU5CYmtEWC1aUzdMUENCSkNfa2xsRWNDc1BkN0NvUmc5TUpLOGp6MW01ZUlUSGt1YWJH?oc=5) | Creative Bloq |
-| 2026-12-02 | [Cyber Monday breaks all-time online spending record at $15.6 billion](https://news.google.com/rss/articles/CBMicEFVX3lxTFBmRmNrMzJpN1RDUkNBeDBXYU5tRXUwbHJ5dXBhWGh6VmRsc1Q4Y2o0dTI4b1RZTDVra3hsb1FqaGJWVnJyS2dqOTEybDZwOHhTQ3U3ZnhJTm1RRmt5LWxHWGgzR0FMbXY2dVdWOFM2SVQ?oc=5) | Quartz |
+| 2026-12-02 | [Cyber Monday Sales Topped Adobe’s Forecast](https://news.google.com/rss/articles/CBMiekFVX3lxTFBYYTJLMWlveEpHTmdPWnc1b0NKcjZvZzZSQmlQelpOSXNDOUd1cENxOUoyZlJrbUJJd3JDWmdmTnFWRlpxM2VtSmtmVVZ1aHJEY1dydWx4NThER2hYbDRDSVpMeGtmbkYzek1Hc1JaTkYzbWtGWnhqNzJn?oc=5) | Finimize |
+| 2026-12-02 | [Adobe vs. Arista Networks: Adobe Had Higher Revenue in 8 of 8 Quarters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnNqRmt5M2M2NkFYOVRqSnlGdTdDdXVWc0dHck9hWWc0N0tGV2RkNG1ZSldhaXJKa1F1TzlDYkE2LUVlbnh2TW5RWjFUQl9lUEluR25PYkN5d1VEdzFNd3VMSmFVQVRCc1Flck55RXhTUGRMWG9BM3ZnZW5xWmhPdHo5d1N5Wm1BYVU3VE5NQ3F2eXJjTlpVbEZWY2JMMnNSYjZfdngyTEx0Q3p4QWt0WUNRQnNHX0VG?oc=5) | The Motley Fool |
+| 2026-12-02 | [Adobe Reports 25.1% Cyber Monday Affiliate Revenue Share](https://news.google.com/rss/articles/CBMifkFVX3lxTE5PM2dXZEpUWW9qTGJiQ05JaDAxMURKczZtY0JmeF9DNnE5Wnd6dm92T2xRdFBkczFodjAwR3NsbEp1ZXhYMzBMb0NZNmVIZTVkUGNyTVNIUnlFU1haR1VRQVFza1A3ZHdnNHk0cjR4UWJaTDN0VXlZd1pkUk9Ldw?oc=5) | Affiverse |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
