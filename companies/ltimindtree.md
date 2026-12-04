@@ -8,11 +8,13 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-03.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-04.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-11-30 | [LTM (NSEI:LTM) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tcnVYUlFwMWtOb3RaRUx1c0xDbkV4UWRKTDNFdFFIWjRadkpxNTA3d0ZaQ21aWWpyUmEyRFA4Q3kzOFlkMjhOZzJYcFhCRHE1cEhOa2dpa0hNeURwTHB1d2l0YUItT1B0LWRkbmVtN3d5dEdY?oc=5) | Simply Wall St |
+| 2026-11-29 | [LTM Limited Files FY26 Annual Report; 30th AGM Scheduled for June 1, 2026](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPY1JSTFZnelBSdG53TlMyT1VpZmpnZldVNnhfNnBRejVmZlRxelhkWjJZM2dmRjRCX0RPNE5GZkt6YURBckVwTWljYzJKRWF6Z1JLWVkwcENpTHNEbVVDLWx2V19kRG9DMkpaN29iRENZcGhCa2ZTQ0JScUtXMmZ4emR1dkw0Y3ZwNUViTzVESnRXeFJQb0lUQTRUUV9fZ2hObG55Y0xqTGJ1bHpGcVo4T3phZFlLQzFuMXRjVzlkeWxhbWFra0pOUHJmVFNvN096a2tGUlp0OTRqeG13SE9fQUp1QVFnWWUxdWdhLW42RGFQMkhRWFcwNQ?oc=5) | scanx.trade |
+| 2026-11-22 | [LTIMindtree Stock Prediction 2026: Forecast and Analysis](https://news.google.com/rss/articles/CBMiakFVX3lxTE1wSWRZc2hZcXJCQmpzTlMwckFBQUJTMTNSSFBReDNNYmEyaG1KRS1HbWppUndUVDVZUmFUbUd1Tmd3VWNMOGctbVhtb3ZreC1uYVFIcVFjdmZtSHR5TzloLUZhUFpJVldQc0E?oc=5) | Univest |
 | 2026-11-20 | [LTIMindtree rises 2.12% in Friday's session](https://news.google.com/rss/articles/CBMiggFBVV95cUxQMno5M0JUMV9yWlhTSlROYW5ZUkJ1bnVXVE5ldnRENnJMVEdUY1pBUDRMUllKUVhmMElmbUwyRFFMcENzWGlYX1BEak1DbUdpWWlBRWJPTEpIVURoTmRKZVZ0UDlSQVlNY3RYVFFPalBqOE45dy16VXVEN0lFdUZ6Q1F3?oc=5) | Global Banking & Finance Review |
 
 ## 📰 Latest news (last 7 days)
