@@ -12,10 +12,11 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-05.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-06.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-05 | [CSM Technologies Ltd Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMiekFVX3lxTE1CTzVzS2RORGtoSEg3a0FWYmhSZ1FMc1RSN3NIRXNxUjFLcGhmcXozWDQwRVg0NGg3cm02V2ZoWDJjdGxHX3ZjTFEyaGE3eUxqdklodDN0TTRvVDBrTk9qX05Ud2QwT0FPSUZId2R4T1Y0SlByeEtJZWln?oc=5) | NDTV Profit |
 | 2026-12-03 | [Mistral unveils new AI model for car crash simulation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWZQMXV1RG1tYm83ODZ4cVpJQVZDUGlWN2p3YW5UMlBDZU44dkZCTWg4TS1RWHV2NGxOaTFRVU9aOFo3a2pCTHlKMVNHVHFlbktvSWVKWHVoQll0OTI0TEp6NlhTSS1zbmFTbHpUVklNc0pneU1SajNDQUFDV2gyMXpaZ1ZWYTNqcklHSkhydkxBUXNwQzlZc1M4Ti1uM05zNWVVck42dE4yUQ?oc=5) | www.marketscreener.com |
 | 2026-11-30 | [Stock to buy today: TCS (₹2,575)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXRHTExZNjdxTklJYUFBMmx4eGRaQWw5aWNiTkk3VVpjQ0FQZnFlZDgtSnBheWNyMkVOUWNBdjhPblZDaUZHaTNIYTZONkhTMEFBYnVXX1NON3ZxaU1hcnh0RXQ1UmQxb3FTQ3V0ZDRwcGc1M3lvNHJJUFdaWlZNRXJhd3lVdDBpZGZLVUs3RFNTR3FHdkE5MkdKeVZkWlQtUDJEY0hTM3RvQ2pzeG1Edkd30gG4AUFVX3lxTE1NSzFNV0MwYmJPb0NRSExQaTNNd2p4NjBDaThtYm96cDFyY1I4Uno1V1BmMnc1TmE3MDRvb3pCcm5LU1V4TERyazVlYjhmT3hfYjJEQXh3d3o4eWhkU1hrY2k1QmMzSF9CNmEyM1RsYThLTVdLSmQ3alJrTzQ5cTZCYk9zVTBYTmYyRElWWGRHVmR4YXpOOHpfMFNTYmFta05SNDhjY3ZTY1RHdUxNSXBwcDMzS1dLZ0U?oc=5) | BusinessLine |
 | 2026-11-30 | [Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5) | Simply Wall St |
@@ -27,8 +28,8 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-05 | [CSM Technologies Ltd Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMiekFVX3lxTE1CTzVzS2RORGtoSEg3a0FWYmhSZ1FMc1RSN3NIRXNxUjFLcGhmcXozWDQwRVg0NGg3cm02V2ZoWDJjdGxHX3ZjTFEyaGE3eUxqdklodDN0TTRvVDBrTk9qX05Ud2QwT0FPSUZId2R4T1Y0SlByeEtJZWln?oc=5) | NDTV Profit |
 | 2026-12-03 | [Mistral unveils new AI model for car crash simulation](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWZQMXV1RG1tYm83ODZ4cVpJQVZDUGlWN2p3YW5UMlBDZU44dkZCTWg4TS1RWHV2NGxOaTFRVU9aOFo3a2pCTHlKMVNHVHFlbktvSWVKWHVoQll0OTI0TEp6NlhTSS1zbmFTbHpUVklNc0pneU1SajNDQUFDV2gyMXpaZ1ZWYTNqcklHSkhydkxBUXNwQzlZc1M4Ti1uM05zNWVVck42dE4yUQ?oc=5) | www.marketscreener.com |
-| 2026-12-02 | [AI Use Cases Shift Toward Scaled Deployment as Agentic and Multimodal AI Expand Across Industries](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1V1RUtORHpLVDJUQkhCb0JnOFVVZWlibnZ4ZEZlczRpbzZ4bFFKN3lKeXBfcHlweWRDZTUwRjNvXzZCbURPMDN2YjJJNDVOZnZtdVhwanpNRWlCZ0NLSWhXcDBKcWUzLUlycGQ0QU93bE15WVUtaS1UN1oxQXloQXlGWUo5R1RuYjhIdHNNRVJNS3pfUUdB?oc=5) | Yahoo Finance |
 | 2026-11-30 | [Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5) | Simply Wall St |
 | 2026-11-30 | [Stock to buy today: TCS (₹2,575)](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXRHTExZNjdxTklJYUFBMmx4eGRaQWw5aWNiTkk3VVpjQ0FQZnFlZDgtSnBheWNyMkVOUWNBdjhPblZDaUZHaTNIYTZONkhTMEFBYnVXX1NON3ZxaU1hcnh0RXQ1UmQxb3FTQ3V0ZDRwcGc1M3lvNHJJUFdaWlZNRXJhd3lVdDBpZGZLVUs3RFNTR3FHdkE5MkdKeVZkWlQtUDJEY0hTM3RvQ2pzeG1Edkd30gG4AUFVX3lxTE1NSzFNV0MwYmJPb0NRSExQaTNNd2p4NjBDaThtYm96cDFyY1I4Uno1V1BmMnc1TmE3MDRvb3pCcm5LU1V4TERyazVlYjhmT3hfYjJEQXh3d3o4eWhkU1hrY2k1QmMzSF9CNmEyM1RsYThLTVdLSmQ3alJrTzQ5cTZCYk9zVTBYTmYyRElWWGRHVmR4YXpOOHpfMFNTYmFta05SNDhjY3ZTY1RHdUxNSXBwcDMzS1dLZ0U?oc=5) | BusinessLine |
 

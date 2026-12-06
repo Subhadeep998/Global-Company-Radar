@@ -17,7 +17,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-05.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-06.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -43,7 +43,7 @@
 | 2026-12-03 | [GlobalData sees Jang Bogo N extending South Korea’s undersea endurance](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GUXJpX1R6Q0NYZ1ZhcklvX1pvelhoTlB2SGxsbHdfdEhRekFvVTBhUUZaclFFNUp3eWJFZ0xhZWJSV1I2bnMyMENZb19icjZEX3lFRDZxRi13U0wtYVBMU1BELWxiNFhSZTZKR0lxZ1lERUFveUlfUzA0RQ?oc=5) | Naval Technology |
 | 2026-12-03 | [AI financial risks constrain Fed’s rate path, says GlobalData TS Lombard](https://news.google.com/rss/articles/CBMilwFBVV95cUxPbS01Y294WGpTMXd0LWo5a3hzd2dzTkVqU2lQSkQ2VHhsV0c5eGVkeFFGV2NQVFpUUXJjSHhqV0VodktEWllNWnR6ckhVNDhBOTlsc1d0LUNNM2lKOGh3ODVoQnhoS01xS3FlZHZzYmF5bHV1dllscTRzWllsbnJ2ck50dGlnTHkwc2FuaEpmaUZ3RVhFM3hZ?oc=5) | Private Banker International |
 | 2026-12-03 | [MLB World Series 2026: Post Event Analysis](https://news.google.com/rss/articles/CBMifEFVX3lxTE1HS0dGT0h3a1FueS1nNzNxS1R1eW9TamFCUzFuMU90VFBQc1pKME9FazZkTGFkenhWbTZ1QkVqRVR1NFRXVkN1RGVXc19vZWNMaUNMaUFtbFVMT2Jyd2ZGMmFnZVkyTWRHbXkzbVRGVHFxZlNEeGtOZFlNenY?oc=5) | Global Data |
-| 2026-12-03 | [Most countries set to miss wind targets despite record growth, says GlobalData](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTUtR0kwa1dTOGVmUi1YaHBTNkNjNnJRWG91MFJmY0JfSXFuZ2hKbGZpNHp3bi0zdDlXWVZjSnlpN0dnMUUwVmluVFh1QzMwNm5IV3pmNkdrUm5MejlqSmxWNl9IOVU2LVY5WWVyekhYZDZPc0RnVFFWa0paT1JiMDlWX2poSUVHa2ZwQnVQRXF5SDY4dVlyWUZhdWVvRDE4d1RPNE45Z3V6aVNQU2Z2QlFrMWJrYV9jNW9sMw?oc=5) | Cyprus Shipping News |
+| 2026-12-03 | [M&S tops UK fashion rankings as shoppers prioritize quality over price: GlobalData](https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXNMZ1dycXZpdWVCSzcyUlM1QnZTcVY1TjBmdGswbHJTeG1BeEZUZWxLbDYzeWZia1ZCOEh4ODgzUzNuNTVfNTVlVUZrVldCZ2RGalpIaE56bWZwVVNMMWUxWG9OM01kN0lYR1R0aGhFS0MzRk44d1ktb016M1pxdVZrcVIyYVFVWFFJckNVLUlPdUNNYTlwcFVpZWdkQXJpU2lxcWktOEFHb0Fod0dfT0Nn?oc=5) | Textile Today |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

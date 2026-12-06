@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-05.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-06.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,8 +18,8 @@
 | 2026-11-26 | [Niva Bupa Appoints Ramandeep Kaushik As AVP, Talent Acquisition](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE9ZYVBZcG9iTWRTNXR0UGxQbkNRYzFVM0FfQS14YTVhZzYyd3pPRzRaM2dYZ3hyTXhRQjJlMXJMXzJzaFZyRU5LaGYxSGJDSm5vRUpUZnFCU2JuZFRXdjdDMURPRllpOXdMSC1kRFBweEhwRjdUbU5TdFZ2S3N6a0RlTnU4ckVMaENKTURkcFIxSmxETVQzY0NBT3E0Q0lkbkNYUFRHTTN1SGpmdzROZ1VvZE15NDhsZGg4?oc=5) | TradingView |
 | 2026-11-23 | [Bupa introduces death cafes across homes](https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjBkckhURjJyd0t2RE5EdlRBZDRQSm1zTFQxWDRSUElkLXZvdkxqbFRWb3FKbTYweU9CbnlUNEVZcTM1bENOMDY5VmlaOWVVZkppWV9pQTFDSEZTa1lHdHdCNjN1UXBQOEhJZ1oxYnVPU2piNHhlLTZMRFF0SW5LTWhjZHBIT0t2ZmRleA?oc=5) | theageingagenda.com.au |
 | 2026-11-22 | [Bupa Dental Care launches international exchange programme for dental nurses in UK and Australia](https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk5wOXNuRFpsNHB6aUxhakhUb24xSVRLX00tdUtyei1KVFNMenJLVnJkQ0FEeHlJZWcyVWZJU2lSVm9PLTBVY1BibzVidmk0NFB6LVdyVXBhZmRGREprbFJKQmFEMlJHYmxVNFlOUlVUTm1ESGNRVXFlZ1FOc2pYVGVRYVpMWTJ4UFlrQjg4elhFaGNXaTZKRkwwUDNHTGtfX1dtUUExMHlKMmt5aER1MDNBOWpLeFFEOWt3SEx5WmFGY3Y2bjhDT0dFWVE?oc=5) | Dentistry UK |
+| 2026-11-21 | [We need to talk about Bupa](https://news.google.com/rss/articles/CBMie0FVX3lxTE9aZE15cXlyWHp6c2JReXVHWlByWlpuN0RGcnljN2F3M0dlWGh4V3prZzZrS2YzUnc4MDlLMHRxalFIaFlhaFozRVF2d2ZQdmVjWXpqeW42a0hRZ0RGNVVFLTFYRXd3a0ZOOVVCbXdkSUFHQ1lwbVNLY2pOVQ?oc=5) | Health Services Daily |
 | 2026-11-20 | [Freddie Flintoff, Mary Berry and Olly Bowman open up in Bupa’s global Mindplace Sessions campaign via Story Studio, London](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaHc4clFUUXZyT3NLcTN0SEJZSDBDVEVlV0lQbU5PcjBfZXBoV2k1dUVNd09jNmhhWWdGNkpZazRRVDVjUXlsMlNydFllR3A0dGlGNWxpa3g5S3k2aDltcWJtLVYydFF6MHJsaHd2ZEdkZjV2SHN4dDM4cENGV2psUGdWdVd2TjBLTFJValBoOU5IRHdTcDhFMzJEQWpyeG02U1lBb3Y2dmF2UW5vcVV6cVhPUHVNNG9uTEVGNXFPZ1lOZWwzTDdtaVA0cDZCcVJ6c0VuV0Q2dlhqdElNM08w?oc=5) | Campaign Brief |
-| 2026-11-19 | [Niva Bupa Launches Meridian, Bringing Healthcare Without Borders to Life](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnRxT0EybHZlUE93RzJoR2xCY0prWlNFVUNFUUF1dHBCek5lMzhiNmdVdUtFeGtmcGthMURWTU5uRmJaUXlzbDU3Y3NCX3dLc2dRNl82VmRPSk1KQ1dDdDRjandDZ3FFQWg0QVNCUGxhbmFyYV9jUXZDNGJ4QVRMeGtsOWhHM21uekthamMwU3JZeVZlRkQ4SlIzZ3ZZZVVJU1JTQVdTUmlzeFNhYlNN0gG0AUFVX3lxTE5tMmN2TkpnQjJoY0pMTFVCenBOZ3ZCMnQ2QUVwT3RZaGZkb25qOEh6a2gzQmFsT1FfY1RkWG9zektwNVo3Yllra0JEeEpIa2I0TG5JRksxb01MV0hycHYxX3Bkbl9iLUhfakJfV1BTbk1aTDd1NmVvaGxRdU82UkxZaVhwc3JmRHViek9qQ0RkOGdhaTU5Ql9hbHVpckl6c1VfVHJZb2VxZGEteE13Z2FfOHdtWQ?oc=5) | TheWire.in |
 
 ## 📰 Latest news (last 7 days)
 
