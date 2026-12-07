@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-06.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-07.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,15 +25,14 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-04 | [ConvaTec Group climbs Friday, outperforms market](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVdNMFFHUDhYQmx5d0hvcEVPWElSdENPY1dSOXBPVEtPS3lyV3hmQlh4U2FSdmg2aHZnSEtkVV9OVDZXNzVyVUg3SUx5cUFjd1B4X3YtMnZ5N3R3a0xQckhQcVNyY01kcHZhV3VnUjlZLW9qQ21wcWFrRDVBbGlvVTR0WTJLbF9scGROTjM3RktDVktaQWZmeHBTSnFzT0Vpa3VyMkpoZ1BpWFk?oc=5) | MarketWatch |
 | 2026-12-04 | [ConvaTec Group plc in the Spotlight: What Is Driving Investor Attention and What Comes Next? (LSE:CTEC)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQnpqMU1ZWE41OTVSYzVBRm9wUE9QS2xTZ0tZT0xOY2swUGs0bzBKT2ZlbWViZC0tOGY4aTJuNXIzQ1llVWRZS2k4ci1ReVlobHVOc0tvdDdFaVp5aXZuQ1JDX0ZGM0RCVkJ0dm1LQkdEaUNWVHNmU1RVWF9IOHIxSER6YndrZ05lZUctWkdwVnBoa0p3V3RnQUFZSEdsaTVmLVhzTmRCWjBFTnFtUG5TN01Sdk9jOVlHY3RNbzVGODZqSHM2U1BMNnpiN1hkUmI1bWc?oc=5) | kalkine.co.uk |
 | 2026-12-04 | [ConvaTec Regulatory News. Live CTEC RNS. Regulatory News Articles for Convatec Group Plc Ord 10p](https://news.google.com/rss/articles/CBMigwFBVV95cUxObUluancwYTdmdHhpVnMtUmNkbVhBa2NRT1FpelZzaWNWRms0cWgxd3VJMWhrYVlBV05VVW9qTjRJanFZRlNySWEyTmVrcGwtMHlHdGNrSWlpc3dwVEthWWR1N2luZTIzQUxIUFNwZjctUkdKRzk4bGdLTi1XMnl6eGtBaw?oc=5) | London South East |
 | 2026-12-04 | [ConvaTec Updates ConvaVAC™ Ag+ Wound-Therapy Study: What Investors Need to Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlg2RHBYSmJaS2FPcTJoc3BjX01MbXlBOE1YdGI4M08yVndCNVRkblJfcF9BaDRtSl9OV25GbnVhUFItZnYzV3lkclRqQ21idzlfZXlDVS1tOHdBN2lXTHo1cWZjN1NTMEJPV256N3U1NFUyeWtmQUJtUzUxTExnSzlQakduVVF3ME5PaWhIWU9qZ3g3TGtCS0dQanRGV0J6QTU3RzhNR0pGMExpcnBKQ2FwdFhscXpMRG9PY2t3MDlGeU5iX3Rz?oc=5) | TipRanks |
-| 2026-12-03 | [Incontinence Devices Market to Grow at 11.1% CAGR Through 2033;](https://news.google.com/rss/articles/CBMingFBVV95cUxONzN6Zm10QlUwTFdSSTY1Q1hUWk9hSi1MTVJELVZqaG9CNGFtcVlYRmZpbXFTYzU4Q25Bc1JZRmJpLW1XZUpaLTdwUEU3V2x3R1AtV2ZweHZyU0JIYk41eGNybGlDak82U09zaDg1a0dnMjlZQUx6TkF0VEFJSFlaMWZBUFhzd09mc1I0M2xkYlBPZnI4V1pYVkZuWkFKZw?oc=5) | openPR.com |
 | 2026-12-02 | [Convatec Group PLC (CTEC1N.MX) Seasonal returns chart](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GaFJsODJUWFgxTVdEbS1UaEtZanNqcVVWUU5LNWxYYmpPUWtqenhCckdRclhVdUVTREJLLWdrSF82ajFyNDQzc2JLTEQyeGhUUlJkWUk4dWVXNWVfRVlzM1JSNWJMRmlQ?oc=5) | Yahoo Finance UK |
 | 2026-12-02 | [FTSE 100 stocks: Why FTSE 100 Convatec (LSE:CTEC) raised its growth guidance](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ2VvRUQ2ck9meGl2ZmdTSVd6dTR6Y2I3cWdCYS1KV19yMEJzOWViRDF2NHFnbkloNnhUUk1vYUVUTXdXUWFVeHFLR1l6Mmx6a2hoQXV4UlBrbnBPeFhIR1pxdVlSLXgxSkZibk5zQ0hnTklPX25ZLXc0RktRVWJoSFZFTFBTbWVFQllvT3I0OUc5WlJEUnhBTUJmcTNZd2RjN3JhaHJ5T3N5ZjdwNlRUd2dGUC01V29FVkE?oc=5) | Kalkine Media |
 | 2026-12-02 | [ConvaTec stock gets 2026 revenue outlook lift to 6.25%-7%](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNU9IVjFiN3Fsdk5tSVdVLVR0NXZYbHJtenBpVzRyNVlqVm9tcnJ6NkttMVF2RlhMcDJuSExzM1phSVItVW5ETjBhWUhXaUJ1MXRIMTFWZWdpT0phNWZianBEQVBjMDhSX1E3RkRId1NuSG50QlRCeGd4eFlHNkJFc0lJUmlFWFJBdXN0OEpKcUtzeVZTYW83R3hucDA2WlVOd0ZpWXNFaVlGeHp3S1F5eDVScjk?oc=5) | AD HOC NEWS |
 | 2026-12-01 | [Best- and Worst-Performing UK Stocks](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTF4YnRYWnI3RTNtek5xOWlCS1JKaDU0ZzNGRi1xZXhiRmdWX3M4Z2ZUcldZWjk5blZXeHAwSFc4UFZNMXlQQlI0Rk15Qi1iUm40c25lWUdMNHAxYV93UDVHTnhxem5iV1lmXzJMT0F6UWpmb01UQ1RGMURtazN6RA?oc=5) | Morningstar |
-| 2026-11-30 | [Employee inventor compensation: Is the law fit for purpose?](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVDNBSHNQNGFHYkN5UGE1VVhKcTlIbGJHU0RmTGdCeDdFQ09mYzk2RHZLa0RFNTlkSDhzLW5xS3I0OVNkQ3FVNzRhTW9lSXN0RXpweFZXS0tPaUVEajM0emZ5WWNsVjI0dzhvbWk4bTdXZkpZNGc1VWFEVEVQdlpVM3BxMnhVV3JwOG1Qdm9wR1hqaGtTV3VtTzdheXZpZUlZVElsQkN5eDRibTFO?oc=5) | Browne Jacobson |
 | 2026-11-30 | [ConvaTec Group (CTEC): Fundamental Analysis, Valuation & Technical Structure](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zemVuSWcyaDlRMmR2SEJCRFVkcjJOUzlxUWM4Y0E3M25oZWM5VWpFZjFQVVlkblluZHVvOFl4Tl8xbURwVWlqRWRPX1RtYkNpV0FCREN4MUw3MFU?oc=5) | JournalArta |
 
 ---
