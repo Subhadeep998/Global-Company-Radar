@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-09.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-10.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,13 +18,14 @@
 | 2026-12-04 | [The Department of Know: Did AI break encryption this week?](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTFrTmpZdUZUeTl2M0ZKTGVNTjZaZ0NON2RZZHBCTV91SzYwYjhlanRvaE03UURYZmlrQk5oWktsN29wZDRlVy1KNnF4RVFaWHNLelpvVzZBbHBaMWhFdmE5WHM2QWlkMldVN2p6SEN3cEItVXZRc2wwRVJTYTJhZUZ0ejdVSGs?oc=5) | CISO Series |
 | 2026-12-04 | [The truth about Cambridge's unicorn businesses](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWdQaW5zY0lCMS0wQzhnZTloUVVZYnFvOUtkRW1vS2VuX1drMHRjOHJOSk1aVFgxWGpOV2JPcENHdVc2S0ZpZWl6eWlCZVpZekl5R3J0dV9Lckk5Z0hHU0VreGl6Njcwb2xHR2p6RDMyMklwNXFlRGVkLUd5YzJDc0VGZXZMeEpkVEhhSA?oc=5) | Business Weekly |
 | 2026-12-03 | [Darktrace - 2026 Funding Rounds & List of Investors](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWNkQnZWZmNEM3RIdjBieHBsYWVuRVNvSTdaQmlaS2xodVBGOXE4aFBZREtGNFFXVVVBQ3FZSTlKVFVOd2g0bzFZckR6YXgtd1Q3WDBfUFdqYnI4OTExT01tYmxZZlpOaEtCTm14amRrcFpXTTdBYWRRRFlZTlpFOU9UbXBzM1hOZmFmNU4tR29mS3ZvMnNvU2drbXdRaWFFWUdCSVRHaVhCWkRn?oc=5) | Tracxn |
+| 2026-11-25 | [Black Friday Phishing Surges 13-Fold in November](https://news.google.com/rss/articles/CBMihwFBVV95cUxORlhGc3pkNXpSTmxheU41ZldyZG50TW0wQjU0VFNMNS1ZN1lVMXVIcHZVSmdwZVZCQUtyaXNrU2Fiei1lTk1Kd21JRzZGcW1aX19uM1BsNVFxV2p1endmalNBSFpHVFk1blVuMmtMSTJYZnNoazcwOVFZQWttbE5NWUh6dzNrOGc?oc=5) | Wisevoter |
 | 2026-11-18 | [Microsoft Perception & Behavioral Security](https://news.google.com/rss/articles/CBMipwFBVV95cUxNanRRbVpCalhvU3NUZ0FVdlBwZmdLLUE3RnBLb3BvdUk2SjQ5Tm9CdGxobFBnelRZUWxLamdMSFhhN0Y2d0l1VjdaYVp5eUFtcWpzSXJzb3p5OUhTMTJObGFEcG4xYVE3OU14VTJvX0pQT2FZeWtiZWplWloxcXBTbmp6SHJhS2tRemxySUF2YW1kUDVua1psNnhEMDNTVXB3ZE9SQVJVUQ?oc=5) | Darktrace |
-| 2026-11-12 | [Stolen Claude API keys can turn Claude Code into a remote-controlled implant](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDRNVVdqMy1DQ19iWGZTM3NtaFN3a0RNWEV6ZlU1QWZlZVQwVjdBZFFBRkpEenBIN29yM2VRc0xGWTFfeHlfeUlaU2xIWkZnMjNXdXN4VFJjTWJIMXd1Wm9sRWJNU2djMkFuSm9NWC0xTnNBY0FheXVYWjR5N3RkdU40MERTLU96Ulk3eS1FTzdMRFVGd3Jv?oc=5) | Help Net Security |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-10 | [Half of Aussie retailers let AI agents act alone as governance lags](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2drcnRPUEE0MzBHMnRBSXAyaHdRR3FuMVlWd1NDVXVieDBQWk5TRElJWjRnRTh6RGI0bEw0WWtRVDlkbDU1V05UMUVlbmdoMHJuUjIzT2xTZzYxUlZydWFOcllhZWUzRW9QcU01QVl0aFdhUm8wLUJuQlN6V0x5dEdmWXZTS3FPdGNNRS1RalNoY3M5MTFqNExxMA?oc=5) | Convenience & Impulse Retailing |
 | 2026-12-09 | [Top 10: AI Security Solutions](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lcWlSOUpnOTFldXlVM1R5bEFKNW9QY2hiek9hX2dDM1h3dFo5ZGtlNmpnSFFuNU4zaTFqaFhMNGswWUVCWTZwcFlVdXpjbEJYaGpwb3c1RHBLb25rQUZmRVFWX2xMUV9R?oc=5) | AI Magazine |
 | 2026-12-08 | [Poppy Gustafsson recruited to Cycle Group Holdings' board](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHFaN1FxdEdXMnpwQWw1eFN1djNVaHlPYnhBeG9FQ2pBb1RnNGtjU0FGZmhEMWhFVFFOTlZoZUtsRTNJTlFpcFhBR2RVNE5lNFd4OE5pQWlCUFd6MEpnR3Voa1R6Nkh6VmhRNEpIR0l2eS0xam9RNWVoQUVxdTVnTmRFczZRZ0J2ekRRMGdURlNLRUhPWFJtODdRaw?oc=5) | Business Weekly |
 | 2026-12-08 | [Edmond Schools Report 135 Compromised Accounts, Approve $84K Cybersecurity Contract](https://news.google.com/rss/articles/CBMifEFVX3lxTE9xZHJxT1lDZ0VFZV9ENnd0b1hnNm5jbGFrRm1Vc3Y1dnNNRVRFWkFVYzZkdGRUYUVzZkdLb09pTjhsNG5QbG4wdUhkNk5uYWtIdEtSVTdiMHNuZC1jWDFiVktFbV9CQ3hPZmFhM1NXb2pLbG1QSGFZeGRYUzE?oc=5) | Edmond Inbox |
