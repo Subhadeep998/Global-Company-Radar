@@ -8,11 +8,10 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-10.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-11.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-09 | [Skillprint Signal Lab Launches to Train AI for Improved Human+AI Teamwork](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2d2ZlBtak54anhUTUNOeWU2a0JHZGdBX2dKZ2dFUVppN3BVdmUxYzZOUXRFekR6MFk2ODk1dS1NVWpTMXFCdGhtQ0kwMEFubEpsMzRhMGR4c29XZFJSMXRiSzgzRzdjdjJDaG5NQ3ZxY0UyNnVzR2IybUNzUVJpVDlpZEhRbEJ1TFF6dTM1V1lfSlUtNV96Q2NBSHpDVFBNdXc?oc=5) | Yahoo Finance |
 | 2026-12-08 | [Poppy Gustafsson recruited to Cycle Group Holdings' board](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHFaN1FxdEdXMnpwQWw1eFN1djNVaHlPYnhBeG9FQ2pBb1RnNGtjU0FGZmhEMWhFVFFOTlZoZUtsRTNJTlFpcFhBR2RVNE5lNFd4OE5pQWlCUFd6MEpnR3Voa1R6Nkh6VmhRNEpIR0l2eS0xam9RNWVoQUVxdTVnTmRFczZRZ0J2ekRRMGdURlNLRUhPWFJtODdRaw?oc=5) | Business Weekly |
 | 2026-12-08 | [Survey Finds Retail AI Agents Operating Without Approval](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTFPaWlEU2hwZmw1UDB6clNtTC12UmtjRkF2NlRrY2RXa0VPYWQyYmdwZnVhMDJqZWNnR1BjT1JnTmQ0X0pTdlRZLUctWExjeTdlaWRydTdFV3NvTEtocEIwUWVYaWRjYzN0UGU1anlsUDV2QUFFY2duRVktQklxVDJfMzFtQlhYYnpZ?oc=5) | Wisevoter |
 | 2026-12-08 | [Poppy Gustafsson Joins Cycle Group Holdings Board](https://news.google.com/rss/articles/CBMiigFBVV95cUxQR3VvanRMcHRWWDFLQkRXd2pVUlAtWlk1RXRodEdHeWphR0plMml2RXFtUlZ1bXZUNWNhTGlEY1NrY1lwT2ttcmFiN1I1bUNpd2Zoa1d6eDJiZlY4TkJrSWU0aE1wMTFLMFVvYkhOS3E0SEk5S0x5NVBKSVdWYWVRZ0JsMDhFWDlkbWc?oc=5) | Wisevoter |
@@ -20,6 +19,7 @@
 | 2026-12-04 | [The truth about Cambridge's unicorn businesses](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWdQaW5zY0lCMS0wQzhnZTloUVVZYnFvOUtkRW1vS2VuX1drMHRjOHJOSk1aVFgxWGpOV2JPcENHdVc2S0ZpZWl6eWlCZVpZekl5R3J0dV9Lckk5Z0hHU0VreGl6Njcwb2xHR2p6RDMyMklwNXFlRGVkLUd5YzJDc0VGZXZMeEpkVEhhSA?oc=5) | Business Weekly |
 | 2026-12-03 | [Darktrace - 2026 Funding Rounds & List of Investors](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWNkQnZWZmNEM3RIdjBieHBsYWVuRVNvSTdaQmlaS2xodVBGOXE4aFBZREtGNFFXVVVBQ3FZSTlKVFVOd2g0bzFZckR6YXgtd1Q3WDBfUFdqYnI4OTExT01tYmxZZlpOaEtCTm14amRrcFpXTTdBYWRRRFlZTlpFOU9UbXBzM1hOZmFmNU4tR29mS3ZvMnNvU2drbXdRaWFFWUdCSVRHaVhCWkRn?oc=5) | Tracxn |
 | 2026-11-25 | [Black Friday Phishing Surges 13-Fold in November](https://news.google.com/rss/articles/CBMihwFBVV95cUxORlhGc3pkNXpSTmxheU41ZldyZG50TW0wQjU0VFNMNS1ZN1lVMXVIcHZVSmdwZVZCQUtyaXNrU2Fiei1lTk1Kd21JRzZGcW1aX19uM1BsNVFxV2p1endmalNBSFpHVFk1blVuMmtMSTJYZnNoazcwOVFZQWttbE5NWUh6dzNrOGc?oc=5) | Wisevoter |
+| 2026-11-18 | [Microsoft Perception & Behavioral Security](https://news.google.com/rss/articles/CBMipwFBVV95cUxNanRRbVpCalhvU3NUZ0FVdlBwZmdLLUE3RnBLb3BvdUk2SjQ5Tm9CdGxobFBnelRZUWxLamdMSFhhN0Y2d0l1VjdaYVp5eUFtcWpzSXJzb3p5OUhTMTJObGFEcG4xYVE3OU14VTJvX0pQT2FZeWtiZWplWloxcXBTbmp6SHJhS2tRemxySUF2YW1kUDVua1psNnhEMDNTVXB3ZE9SQVJVUQ?oc=5) | Darktrace |
 
 ## 📰 Latest news (last 7 days)
 
@@ -34,7 +34,6 @@
 | 2026-12-08 | [Survey Finds Retail AI Agents Operating Without Approval](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTFPaWlEU2hwZmw1UDB6clNtTC12UmtjRkF2NlRrY2RXa0VPYWQyYmdwZnVhMDJqZWNnR1BjT1JnTmQ0X0pTdlRZLUctWExjeTdlaWRydTdFV3NvTEtocEIwUWVYaWRjYzN0UGU1anlsUDV2QUFFY2duRVktQklxVDJfMzFtQlhYYnpZ?oc=5) | Wisevoter |
 | 2026-12-08 | [Poppy Gustafsson Joins Cycle Group Holdings Board](https://news.google.com/rss/articles/CBMiigFBVV95cUxQR3VvanRMcHRWWDFLQkRXd2pVUlAtWlk1RXRodEdHeWphR0plMml2RXFtUlZ1bXZUNWNhTGlEY1NrY1lwT2ttcmFiN1I1bUNpd2Zoa1d6eDJiZlY4TkJrSWU0aE1wMTFLMFVvYkhOS3E0SEk5S0x5NVBKSVdWYWVRZ0JsMDhFWDlkbWc?oc=5) | Wisevoter |
 | 2026-12-04 | [The Department of Know: Did AI break encryption this week?](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTFrTmpZdUZUeTl2M0ZKTGVNTjZaZ0NON2RZZHBCTV91SzYwYjhlanRvaE03UURYZmlrQk5oWktsN29wZDRlVy1KNnF4RVFaWHNLelpvVzZBbHBaMWhFdmE5WHM2QWlkMldVN2p6SEN3cEItVXZRc2wwRVJTYTJhZUZ0ejdVSGs?oc=5) | CISO Series |
-| 2026-12-04 | [The truth about Cambridge's unicorn businesses](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWdQaW5zY0lCMS0wQzhnZTloUVVZYnFvOUtkRW1vS2VuX1drMHRjOHJOSk1aVFgxWGpOV2JPcENHdVc2S0ZpZWl6eWlCZVpZekl5R3J0dV9Lckk5Z0hHU0VreGl6Njcwb2xHR2p6RDMyMklwNXFlRGVkLUd5YzJDc0VGZXZMeEpkVEhhSA?oc=5) | Business Weekly |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
