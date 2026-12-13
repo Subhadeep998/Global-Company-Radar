@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-12.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-13.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,12 +19,13 @@
 | 2026-12-11 | [GSK plc (LSE:GSK) Edges Lower as Vaccines, HIV Medicines and Pipeline Progress Keep Healthcare Investors Watchful](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSkp2Qm52WGJueTlVMEJzM3pVMU1KZkd1MWx4Z1MtZ2Z3alhOdFYyTXhrdldCakczdUlSQ2R5SWtadjhYblJXMTQzM1llem1ZME9qQ2xlY1EyNHpmOUp6N1dPUktVS2hJWlJHRlNlTy1rWXYxREVKRGllNzRNek1tVDFweGZDUXV1UWdCcEUzVEhsaEtRalpLbzNBVDJxNnBSU0tzTWxJWTJqSHlvYWxfUjJueWZzTEc3MnpYdHgyT18yaERzX1pETGRTSlp0VVh3ZUdGZXBPWi0xLWRJRmlWMw?oc=5) | kalkine.co.uk |
 | 2026-12-10 | [ConvaTec Group plc Under the Spotlight: Growth, Risks and the LSE:CTEC Outlook(LSE:CTEC)](https://news.google.com/rss/articles/CBMivAFBVV95cUxPU09lcGpRYnFNV1J6eG5JU3hRNUVYaTRkaXBOdUR2aXdoZ1QycGdYTmJzaFpPQkl5WHpIMEE4ODFhbG5WOUZWMndablRWemdLNmhGNzlDak5aS2kzUTFxVmdsTU1Ea3Qyc3d3bEJoMklZeWdsZkp2ZU1pVTg5ekpxdHhvd0U5SFRLTTZhT21TTkh3eXZ6QkhxaXFaY3c0X2xLeFU3cWFWd3pTYlE2OGFQR1RCRjZVQkxZeHhiMg?oc=5) | kalkine.co.uk |
 | 2026-12-09 | [Key facts: ENSURE Trials Miss Endpoint; Analysts Downgrade Immunic](https://news.google.com/rss/articles/CBMixAFBVV95cUxQREtaNDNJendTMUltMnFrcFJaNlYwZWVVTVBTNmhyTUY1RloycUpaU244Wmo0ZkhuekgzRXg4NXZva0tXd2FaZ1FRSWJCd29HZEhhNFBUdmpBLTFicV9hSUtUak5oRFU5SzFxZWF4Ny1OM2VaQVNDUkNVTDZHNDRFeVRMUFlOcWIwUVQzR1FQdTJaMk5yVXNKQ3p6Y1hsT3JqOG1vR0lIUmR0OWtvanpXbXkyMDhFREFXcy1BUm5MUTRjelll?oc=5) | TradingView |
-| 2026-12-09 | [Key facts: Navan raises FY2027 outlook; selected by United Airlines](https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUtabDRCc3M4RlpaSV9LNWxNTDJNbVJHaUxReXp5VWs4SXVPV3lvZlRNdExZUzhCaWZIbnpkWV9lUHN1Zk9MeHpHQnA4RmxDQ25BOVVpMGlwOFZHX25iNlI0WmNSb2FkSTBKaUNON1RuVnhaWllmbU1GeUdmVTJqUjR4OGlSWmdkTzVqNWFodlc5VzNxYlp5ckF3ZGRrcXZQYXk5cko2NmxlSnVmSnVPeS1kUTAyUVVJTFVwY0RJaGYwMkpFVmc?oc=5) | TradingView |
+| 2026-12-04 | [ConvaTec Group plc in the Spotlight: What Is Driving Investor Attention and What Comes Next? (LSE:CTEC)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQnpqMU1ZWE41OTVSYzVBRm9wUE9QS2xTZ0tZT0xOY2swUGs0bzBKT2ZlbWViZC0tOGY4aTJuNXIzQ1llVWRZS2k4ci1ReVlobHVOc0tvdDdFaVp5aXZuQ1JDX0ZGM0RCVkJ0dm1LQkdEaUNWVHNmU1RVWF9IOHIxSER6YndrZ05lZUctWkdwVnBoa0p3V3RnQUFZSEdsaTVmLVhzTmRCWjBFTnFtUG5TN01Sdk9jOVlHY3RNbzVGODZqSHM2U1BMNnpiN1hkUmI1bWc?oc=5) | kalkine.co.uk |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-13 | [ConvaTec Group PLC (2CV.DU) Seasonal returns chart](https://news.google.com/rss/articles/CBMiZEFVX3lxTE52aVpVcFlKQ3h5Y0JFRmstUXVfN2o4RHN5OFNOSHVoRGE2UWdDeDVZeXIwU2N5LWdfTHVJVmhJM19lbDBnTlB6U3ZZYmFzSkNHdjlLSUVtWWEtaXd1MjVQUEZDemc?oc=5) | Yahoo Finance Australia |
 | 2026-12-11 | ["Not fit for purpose": Court of Appeal backs inventor in £366m Convatec claim](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFNJWUxyUUhJTEczVnVwUkZUM3lNWTdHTXhZZllkcnU2SG1xcXlVcHkzTUY5LUNpT0RUVVk5MjJnMDlyOWhKeW8tSDJfTE1pQ2c4Zl9DSFIwcy1sYnhXM1dwbjY0cGpjbVNyZWNOdkZuM2tUcWtLNUVLRVZXTzdiejdLbjFGOEJQNGRLakxkVlJlUkxDeW9iNXdhcTRySkZIWmZFeG9yNDhvc1dPMjhIaTE1ckxoSWk1ZHN2bFNpcEdmT3RtbWhvRA?oc=5) | Lewis Silkin |
 | 2026-12-11 | [Convatec's Second-Half Acceleration Test: Can Chronic Care Launches Close the Gap?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZnIwTEI2TmhMYjE2cTNtZXR4QnVLeEpIaVpCdVdGc3poSzkyV2hjV2xnVC1zcG9ObEY1ZkpUR0VFdTZ6ak1YWXRBM3NKY1hRTmRWSVMzcjdDOV9fNjZUTjVxbEdOa0pwVmtqb2hvMEk0OVQxRDMya0dQcnoydkQwS0VyTHIwVDY1Y0tmdnVwRkRHaUgzanRCUDJOQ2ZnV1ptQUJCMXVmbUZKWS1pamppR3NZOTRKSTA4?oc=5) | kalkine.co.uk |
 | 2026-12-11 | [Convatec (LSE:CTEC) Climbs Back Into Favour After Raising Its Growth Outlook](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGdfQS14cWZ4c1MyRTZTSVdOWmI0LTJWa00taktYaVVPR3JLaENMUmNVX3pxZExqOEFmUVMya050d0tCNDFCbE5yZ3dFcDE2Sk1fX2x2MGo3Y1QzTFVCWEQ1eUh1a1FjMFBDZmVmSEtneGxZQ2hnWlJXM3pHaXhnUWk2aFJuUDJMdURHNlRoQ3o2RGdScnFNeVV3T2tXRXJwYzFRQzdmV25qeDN3cUhWdmNwaWJMVkF5aXlJ?oc=5) | Kalkine Media |
