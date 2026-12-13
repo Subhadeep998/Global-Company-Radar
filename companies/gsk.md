@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-12.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-13.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,7 +25,9 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-12 | [GSK Dec 2026 51.000 put (GSK261218P00051000) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DM1FSTEZzc3k3MmxrM2gtTjlaODlBcGUtRGp3X0tUblJ4UzRKVDBoeGVqSmMzVFBBbXNDQnItYTBqRWktWXdfeXR3ZHhIZDdFTHNkUS1CNDZVbldUNEk2eGJIZGw?oc=5) | Yahoo Finance UK |
+| 2026-12-12 | [GSK tests shingles vaccine against heart attacks, strokes](https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmtGSXdSWWVZdkc4V1FlYkE2Z1ZiYnRjbUtkSUFNSjBVTHFBS1ZIbm9JUmVwenAxSEp1M0w3a3RVZ1UyR19IZjV4amp1RWdYLTBNdVh3a1gzMkl0WEk0Nk53NVQyak45YWxtVWFqRUx1aGpiRWUxS0lRUzAzTWNkRTBwa1hzdDNLaDk2N3Z1TVU?oc=5) | Vietnam Investment Review - VIR |
+| 2026-12-12 | [GSK May 2027 50.000 call (GSK270521C00050000) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXd3o4ZWhyX3ZWdldmdHg0ZVluYWthbzZPamJWTmluaUxhYXNkdmIxQzF3NnNFOUpJRE9YY2NxVld6WjdRb3AyYWEzS2pYZWtnUlM0SzFPcGJJcXdock0ybmgxd24?oc=5) | Yahoo Finance UK |
+| 2026-12-12 | [GSK Dec 2026 51.000 put (GSK261218P00051000) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5bWpnVTJUTk9KRF84MHVOU2t2LTJyRmJPYTZFWDRIQlBZN0ZkSUVhTGY5c2dXNGVWWFJSNDVVWHA5MXNEV2JVc3hpYlVyZnVlTzRCdFpTUFRsdVhuN1J5SXltdVY?oc=5) | Yahoo Finance Australia |
 | 2026-12-11 | [Job cuts not ruled out in GSK's product change plans](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VUmNHcVhFM0pQaXNGUmJPdHdfdnB3dkNNUWVqZldvUzNMaDNSRVlLbXAyYldiMFk2blJ3VlFiY1p6U2h1ZVdkck1wOGE0N0daeHZ6dmJoS1FRSTg?oc=5) | BBC |
 | 2026-12-11 | [GSK plc (GSK) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uUzZlWS1qV2gySTBSYUpEUnc4T0JkaU9rZDdsSVJXeU9ZRzFaakNlRHJSQUc5MXp4Z1dUTmVjNUozVFJ2R1lfWmxZU2NpVDE5?oc=5) | Yahoo! Finance Canada |
 | 2026-12-11 | [GSK Pharma Q2FY27 profit up 31% to ₹334.6 crore; underlying growth 12-13%](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRHBHVFZuSHlBQTdqNndrS3RjM0RhUC1YbmNNd0FaRTJacmdPTGpTTFFqcEUyQUg5YUFKekVmbnpDQWdpQWVFNDVjSTdRSml5TGpTZzlhWWFWNU5UMW5naGhDN0tLeG84eWRDWkhaSGliOVEyUV9PZ05KT1oyWEhhbHFUNENJUWZzUzlsYnZ3NlUwNUZTWXlTbE13ZDVnZE5sSTNIb2xSd2sxc3MtVFZUWHRZOVBwWFdFTUlDZA?oc=5) | scanx.trade |
@@ -33,8 +35,6 @@
 | 2026-12-11 | [REG - GSK PLC - Board Committee change](https://news.google.com/rss/articles/CBMirwFBVV95cUxNci1tWU9VR2oycEFPM08wMXpBN3g4YzVpbXg2T1Q0bVY0UkxiOUdVVjN5U2Z1dVpnRGZQR0NRcGtyZ1h0LVJBdko0SG8tLUVMVWJhM0ZENmNFMVRPcnQtOW11My1tNFRGdVZ0eVNxMEYzV29BQkFHX3RQT0UxNFNtcjdIUGFUZy1aMnhTczE3c2tNczNVeHU2RzVSU2J2YW1ydF9EWWExR1I3djVxdzI4?oc=5) | TradingView |
 | 2026-12-11 | [GSK Appoints Roy Jakobs To Audit & Risk Committee](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcklJWUowbnRITkUxajdSTHFwSFMwVUZrZzNPb3VONU11WmhCQTBkcVB2ZldjUzRBMWRrXy1GcFZEQ3R2Q01MWDNQMk1BcW1adDRvRkR1NXVpemFpR2p2bU9pQXhIc3R2bHNsT2FTdjY2MlJsVklzQ1dTSGZiX19uazNRZUhIaUtGSFc2ckRJVWloQmNTOWhJYWpYWmJOeEx1bmpvRU9TekluZ2lQdy1FbWg2Q2xZVm5p?oc=5) | TradingView |
 | 2026-12-11 | [GSK Stock Struggles to Gain Momentum: Buy, Sell or Hold?](https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0tuNk5OWTAzdVplQzZFSkxRakx4MmZIZVlnTHh4N2VzSDNFeTMtUUwzS0sxWVlQV3hKckNzLTR1WUxTMGdVaElIUzJWaEtXVlVQZUFNY1RaRmlVRUphWlB4M2RjWG1JWUdaeENXZ3ZCNlZLTnVpYVZGUGppMXpBdW8yT1ItTURRNkNTWFFWZGlBblBtT2RjSXNoRGFGVkU?oc=5) | Yahoo Finance |
-| 2026-12-11 | [How Vaccine Expansion At GSK (LSE:GSK) Has Changed Its Investment Story](https://news.google.com/rss/articles/CBMilAFBVV95cUxQRmEwXy1leEFuYW03TWJGcHd1TjZXVnZObHl5WUpFeENIQ2pmODVrQ082MDhHZGZzN2x0VUxfSXpTbUg4ckR1d1NKYV81TFBOWG5TcXgyU3NaNlJxelRCRTdIZTEySW1PWFJpdkNKeFY0Q2JxVUFXVGE4M0VSUHlVNzZnODJSVHdweG9aV2Z1Y0dBNTFn?oc=5) | Yahoo Finance |
-| 2026-12-11 | [GSK plc Appoints Roy Jakobs as Member of the Audit & Risk Committee, Effective January 1, 2027](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdjNmaVJxbWUydUJzV1Y4MElVbFFpemlxcUZxSE9ZWTdiZFM0a2lrckFQbDZNTV94QWhrY0NmX2tfcDZINVFmSmlaR1dMOHcyVmFmT1pQNEdaMGY3SFBOU2R2dnhneHdRaFYxS2RGbVhXdHQ4djlpVDlOSXJYTENScU9fclVNVlczS3RIX3M1WnB6ci1pemppSUlsd0JodFZEZDV1a2NNN0Fib0J2MWJPU3R2Wlk3LVhIUHJfeHVQaUNWTlVnYmpjNGE3QXpLbG8td0FoNFgyOXF6ZWs?oc=5) | marketscreener.com |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

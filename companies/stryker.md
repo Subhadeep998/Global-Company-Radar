@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-12.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-13.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-12 | [Stryker High School Celebrates Hollywood-Themed Homecoming](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGw0T0w4VzloZWJxQkRLaHZ6REVPRXBrckprcUtEY0t5Tk00ZEhxOGVUSS1vb191dndFaUNHZEZhODlDdTF4eHdoU0pmUlAwTGR1RHhwTTM2bTlBNmk3Q3B6VDZfa0dGZjVGaWp5WXdtdjJBa2JOUWlzM2dpdlBJZm5nQ3labnMwbmx5UmNRN2tHR0M3?oc=5) | The Village Reporter |
+| 2026-12-12 | [GIRLS BASKETBALL: Stryker’s Second-Quarter Surge Sinks Hilltop, 57-44](https://news.google.com/rss/articles/CBMingFBVV95cUxNOWdDODVxanpMVi1kR1R4NjRZd19oLTdveVhDQVhVUDAxeHNjcG5PbkU0ZU84VjczcENJUE92UUpBWE5fRXF3VTl6ZDlyaHJoZnhZMzlnMmV5ZklPR0NHRGFvc1BFeThnY2NhQ1Y2TFUwbEt0SUJ4VFY5RmoxaGJZR3VZOUEwR0NjZXV5MDl0SjFLZ2lQeW40VVVQSDVLQQ?oc=5) | The Village Reporter |
 | 2026-12-12 | [Stryker stock broadens vascular portfolio after FDA clearance](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd2diaV9QTlFoTUpQcFlvbGNhb1JFSU5WRWNlOHd5RG5DNXloOVFWeU1nX1FuQ1EwMmJ2VGl5Mnk1Zkx6TmIzY2dkSm5OeUNjUjVCeHZ0RjRuWmpoOWJ4QzZZWjVwU3U2c2R6c2FLczBaZTA4MDk1N0R5US02a2p4OER6ZEFCT29RalAzbFJ3S3lma2FKUDFNR0U3YzRUNklwT0czNkczQlRBM3lRU1luZS1LUWtDVlpJZ2FPV2ZQYllEQQ?oc=5) | ad-hoc-news.de |
 | 2026-12-11 | [Stryker wins FDA clearance for intravascular lithotripsy system](https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGRXM0I3LTQxNmlqX3RRRV9DYzlHT1N0aklhemhQX2xjRHhfaG9CbHRHMWVQR1U3M0I4MS0zc00ydEhoWTdRd0wwVTExT0lPTUNrMDhrUDZ4UEdpTEs0TS1COTdNVFpCUTY4VzdMUWlybE9OalBDRmRKX3NSR2RxQnR2ZVc0UGhHcmh5dm9uVzJTb0YwRWFKR2h6UEtCYkRDY1lFdlNGQQ?oc=5) | MedTech Dive |
 | 2026-12-11 | [Stryker receives US FDA 510(k) clearance for Amplified IVL system](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVVlBb3NwY0pwUUU4aFhoTEZHeUlKa0VSb3FEZ0xoWHhhMW1keDRKLTdhMnpteC15MnRPSjF3STNOVXVDM3VNYWZBWHkxY2ZpcEdndThTSG9FdDhtZzZaTnRlWnpkeDVHWm5HcktzWkVNbmVnRWo0aEFSZ3B5ZDQxbUhnMVg2dzFsbnVvcWZpWl91MWc?oc=5) | Vascular News |
 | 2026-12-11 | [Stryker (SYK) Wins FDA Clearance For Amplified IVL In Peripheral Artery Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDFFSzdlLWxwMWJHQ1FIbVEzM2pUUk9sb2xrVnU0Z0ZONldiVFNwTXFUaEkyLTZKODJxM2tYWlNlRC1wUnFsbW9RcTJqZGVkR202WnpFZWZ0el9HNnBJSHNPNDh4ZWxCaW5UaUNldk41alB4MEtDR3psVXRDUncxOFJpUmVEREIyWjZ5UTd2dzNQRklFa0E?oc=5) | Yahoo Finance |
-| 2026-12-11 | [Stryker Corporation (SYK) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tT3M1ajRvcXNwdENqRnpzblIzSnZQNnVVTC0tdHhCdUNrRWVNY2dMZXY5Q0ozUEZwdGJ4MTVXa3FTRmw4OW80MDBkQkpTaFVmaTIwWno4Nzd1MDFfWjY3ag?oc=5) | Yahoo! Finance Canada |
 | 2026-12-11 | [What led to a shortage of antiseptic wipes at hospitals and what medical groups advise now](https://news.google.com/rss/articles/CBMixAFBVV95cUxOS3Y5cy04cUNRX1ZKb2hEQkVNaWRvVW9vOG5KSS1YOXRJbnNndlVhTnJfVzFZQm9FbnZPeTBuS090THdnQ2lIbktNRmZfTXMxYUxTN2pIWlREQWlJZjRySmtOTTFvRVVEbmVTRWVVN2VGRkZWZk85c2FKRG9kU053TFRLWVR5a2tPMWZNckxTRUdiLTlFcmJGYUw1cEEzMlJaWXczMjBMU0VacFVrX0VwUldvVkhHS2V0X21EbXMyRTU3cUYt?oc=5) | PBS |
-| 2026-12-11 | [Stryker Corp. stock outperforms competitors on strong trading day](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWnRiSEdxeERsT3NTcnFnN1k4Vm9LY2FxYkN6UFZ3aWZoOG5wTnlzY091S2IyckN3OWFZQ1VxSGIxVG00Zjh6c2ZRWmFTMmJ1N29NcTFhTUtCZmVsaEZscTQ2bE1mNWxoQV9BSU9URTFHN0xLc0M3RmJrSXc0b3ZFUGdvdGZGaUVZUzc4UzI3VmcxdWhJbDMzQVF2anRPRk12VnpVa1dUQ1A4ZVU1U0xNSVgyamctOV9palFteV9jTWhCZw?oc=5) | MarketWatch |
+| 2026-12-11 | [Stryker Corporation (SYK) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tT3M1ajRvcXNwdENqRnpzblIzSnZQNnVVTC0tdHhCdUNrRWVNY2dMZXY5Q0ozUEZwdGJ4MTVXa3FTRmw4OW80MDBkQkpTaFVmaTIwWno4Nzd1MDFfWjY3ag?oc=5) | Yahoo! Finance Canada |
+| 2026-12-11 | [Stryker Corp. stock outperforms competitors on strong trading day](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVlEOVYxUnR2ZEJBNE5xc1UydjVDM3hwb096a0ZOVFM0OVRvM1pEX2ptenR5X0hJS3ZrSEc4S1NpcTdCYTc2cEhOcDZraVUtNy12YmMxaTJtODZ5alpmNVVfRFJWTXdmNlMycG9za2dJWkIteG1LM1pUZk9MS3JaOWlEdmFlczdWVDdSSjdxSkJrN2dJc2NXbFc4aGNQaTdBUFFXUVBvWHlrZzdEQXgzbWwyUm9BNTZOZ2Q5ag?oc=5) | MarketWatch |
 | 2026-12-11 | [Stryker Can't Force Staffing Co. To Arbitrate, 9th Circ. Says](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0Itci1yTVRoeEM5Mm1weDVYVHlKUGUtdDJoTzdRbWNGVU45dTI0MjJqMWJ4Rmk2ZC1oWGhyaUVSeF9VcnZQdWttLVpwOTFxbmZrV0pfa09lVE5Ia1hYUEtGaXJHMUJFNV9YRFRwczFHelhSQjhVR3Fqck8zUkZaaWVqS2RaNFdmOF9IS1JjS3NxNC1Vank4dEFmZGdpNFhCUzc1VmlIVGVTdGthUVRzUDYxa1hiT1FYc2U40gFyQVVfeXFMUGpLdjFjaU8zNjJvelc1YV9mVzUySURoX09CcVJSdmV0MjFwVjJzYm04emNWaTZ6M0wyeVNlSklLRjBTMFJwZzlnYTQwMFRXNGhBNVlITUdyWnZVTzRQY052ZFppUVRRNU1aOFBMVG5tSTBR?oc=5) | Law360 |
-| 2026-12-11 | [Stryker Gains FDA Clearance for Amplified IVL Vascular System](https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3ZGWVdqUWRpazJ5dzBLa1o1U2l1c0RQZTdvaGFEeWRiQkYtcUdabUtUb1VBNTNfekp2VEhPSHowekRVNnNIaWljUFItd0s4REVHbE5ndnZtNmQzbVA3cjFYMW9YcTU5YTI4V19jdDdFQ3NpZ3NIUnBySXVqeEItaEVxZThsY3lMY3hlRHp6S2Z0RGVtdkhWSFVuNF93WnpOOWN4bw?oc=5) | Zacks Investment Research |
-| 2026-12-11 | [Greece Reportedly Seeks 600 Stryker Armored Vehicles From the US to Modernize Its Army](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVS0tUlNkazJ4S1NGb05OVURxN2loUDNmTnFjek9xb0hmZVRqZ0FEV0c0c19QWm9nNUVZVkg4VFZQY3BTSzNxbkpRaG5SbG1WME5YMmZyRmdsTkRidUgwVHVDWTJxS3BodmQtN3NCUGh3YTJ3LVFlRTE2dVRLUG1LcTQzR2k4aVQxZ0lSSnFlRmU?oc=5) | GreekReporter.com |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
