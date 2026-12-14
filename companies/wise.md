@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-13.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-14.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -23,7 +23,6 @@
 |:--|:--|:--|
 | 2026-12-08 | [WhatsApp’s new features could change how you chat, travel and stay safe online: Details](https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmxWN2dtMzdNc3hKUlZtdTNUdFF0V0I0LTdya3JmbzRpTnQwNU4yTTQ1cThlUGNYQzFaSmNTRHZtdk91SXB6dEx6YmJhNmpldE9LSEw2bHhvNHo1dFRsVWJGYlVyZjhzRk5IWWlucUhpU3dPeFFNT3VzNWlNcWc2dFBZVTI0OXJlTmdpWmd6QXVSci1QQTktQ2ZpaEE0NHBKR0s4YjBuMTMwdHJ2MnFBM1BuRVczekE2Q1BWWDRReG5Ed0h6X2JsTHhB?oc=5) | Gulf Business |
 | 2026-12-08 | [Dubai Crocodile Park drops exciting free-entry deal for children this December](https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1FRSUt0Nzc1c1lncnN3QndqZURtZFBLRkVKSDFrQ05PdjJsNV9ibUR6d29kZXFIUExweTNrUlJQWFV3MzdieUh2TzRrRE9tV0dMeF9qY3llT1Y5V2l2X0VxVWlxcV9NUGV2NThXRzhReFRJbTNZSnE4NE92LVFGcjNEUTQwTVU4YkMxTWRpYy14S01nSDQ4NkRNYTNCWWpPVWx4VEViaEd0Qmx2Qkl2NGhkS3NhODRYQmtlZUdXTQ?oc=5) | Gulf Business |
-| 2026-12-07 | [Fintech Wise looks to crowded Middle East payments market for growth](https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWtjSEQxc2Q0MjZmWm9JOVJsWm8yZ21oTy1lQnM4bmtoRWxHRkZCQjgxXzN6MGIwSEY3d21FV2VDcmhNYXY0R2N6XzRzNko5NkJCUmxqUGsycHpNSHdzWGRrTVBqRU9lUEpWNFpYRE1kZlJFNXV6QnF0TGFaTzZJdmNra3dhY3NXSHRUcDVhZ1Y4SDRPQUVCbmRhanBkd2hZcDd1QnJlYVJ4Rl9rRDVQVzZVRWVycGZtUUFNMEhHZ1FHaENLM1RR?oc=5) | The Business Times |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

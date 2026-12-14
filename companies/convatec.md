@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-13.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-14.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | 2026-12-11 | [GSK plc (LSE:GSK) Edges Lower as Vaccines, HIV Medicines and Pipeline Progress Keep Healthcare Investors Watchful](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSkp2Qm52WGJueTlVMEJzM3pVMU1KZkd1MWx4Z1MtZ2Z3alhOdFYyTXhrdldCakczdUlSQ2R5SWtadjhYblJXMTQzM1llem1ZME9qQ2xlY1EyNHpmOUp6N1dPUktVS2hJWlJHRlNlTy1rWXYxREVKRGllNzRNek1tVDFweGZDUXV1UWdCcEUzVEhsaEtRalpLbzNBVDJxNnBSU0tzTWxJWTJqSHlvYWxfUjJueWZzTEc3MnpYdHgyT18yaERzX1pETGRTSlp0VVh3ZUdGZXBPWi0xLWRJRmlWMw?oc=5) | kalkine.co.uk |
 | 2026-12-10 | [ConvaTec Group plc Under the Spotlight: Growth, Risks and the LSE:CTEC Outlook(LSE:CTEC)](https://news.google.com/rss/articles/CBMivAFBVV95cUxPU09lcGpRYnFNV1J6eG5JU3hRNUVYaTRkaXBOdUR2aXdoZ1QycGdYTmJzaFpPQkl5WHpIMEE4ODFhbG5WOUZWMndablRWemdLNmhGNzlDak5aS2kzUTFxVmdsTU1Ea3Qyc3d3bEJoMklZeWdsZkp2ZU1pVTg5ekpxdHhvd0U5SFRLTTZhT21TTkh3eXZ6QkhxaXFaY3c0X2xLeFU3cWFWd3pTYlE2OGFQR1RCRjZVQkxZeHhiMg?oc=5) | kalkine.co.uk |
 | 2026-12-09 | [Key facts: ENSURE Trials Miss Endpoint; Analysts Downgrade Immunic](https://news.google.com/rss/articles/CBMixAFBVV95cUxQREtaNDNJendTMUltMnFrcFJaNlYwZWVVTVBTNmhyTUY1RloycUpaU244Wmo0ZkhuekgzRXg4NXZva0tXd2FaZ1FRSWJCd29HZEhhNFBUdmpBLTFicV9hSUtUak5oRFU5SzFxZWF4Ny1OM2VaQVNDUkNVTDZHNDRFeVRMUFlOcWIwUVQzR1FQdTJaMk5yVXNKQ3p6Y1hsT3JqOG1vR0lIUmR0OWtvanpXbXkyMDhFREFXcy1BUm5MUTRjelll?oc=5) | TradingView |
-| 2026-12-04 | [ConvaTec Group plc in the Spotlight: What Is Driving Investor Attention and What Comes Next? (LSE:CTEC)](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQnpqMU1ZWE41OTVSYzVBRm9wUE9QS2xTZ0tZT0xOY2swUGs0bzBKT2ZlbWViZC0tOGY4aTJuNXIzQ1llVWRZS2k4ci1ReVlobHVOc0tvdDdFaVp5aXZuQ1JDX0ZGM0RCVkJ0dm1LQkdEaUNWVHNmU1RVWF9IOHIxSER6YndrZ05lZUctWkdwVnBoa0p3V3RnQUFZSEdsaTVmLVhzTmRCWjBFTnFtUG5TN01Sdk9jOVlHY3RNbzVGODZqSHM2U1BMNnpiN1hkUmI1bWc?oc=5) | kalkine.co.uk |
+| 2026-12-01 | [Best- and Worst-Performing UK Stocks](https://news.google.com/rss/articles/CBMigAFBVV95cUxPRTF4YnRYWnI3RTNtek5xOWlCS1JKaDU0ZzNGRi1xZXhiRmdWX3M4Z2ZUcldZWjk5blZXeHAwSFc4UFZNMXlQQlI0Rk15Qi1iUm40c25lWUdMNHAxYV93UDVHTnhxem5iV1lmXzJMT0F6UWpmb01UQ1RGMURtazN6RA?oc=5) | Morningstar |
 
 ## 📰 Latest news (last 7 days)
 
