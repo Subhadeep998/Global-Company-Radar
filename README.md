@@ -28,15 +28,15 @@
 | Date | Company | Headline |
 |:--|:--|:--|
 | 2026-12-15 | [**Microsoft**](companies/microsoft.md) | [Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZHBOTW1OODdabktBMUdkYnZZV19Qa2xPcUVNdDZtVVhBeHBKRGM4RGg2S1A4X1Z0ZnlNLVVRUENraXpLT05EV09vNW1EaXNYd2ZKdXo2a3Z4QmhneF9pQVhnR2h2emFqQ3NiODNodHRQbXB4YVZtY2c4VTdPY0FQSWpFZWRMRHY0dzI2UXNRRTYwYTlpX05CRXdfbzA3WHVINlQ5ejhUS21zNXpsQ0xmSXZ5cjNncEhyRzlyaFd5MHFtNTFEd04tdUttVjFKSUhrZFNaUGpRWVdFaUNCMFk5ZnVnanNlVDZYenZhc0pUeTjSAfcBQVVfeXFMTXp0dmNqbnZud1ZhTnYtS3BGbEdlZHpZOUJsQ1ltT0s2R0E5cFdWZUI5NWVXUzdaUFFxcUU3WmxSUE1oV2FDSU05Q2g0TW5GcFZON1o4UlFKNnVCYkNHV3F6UW5jYm0zVHprcTNPck01OWE1bHZkX2hZTmFRdzl5ZXBibzlqVEJ5ZXg3Sk9oN0FIWHlVTnMyZ0J0MTlKLTRVd3lqeUZ4V2lEVFVPY3lvd1UybWdtUjJnUWx1bExDMHBtSXRuU1ZxM0lfQXhrbHJyMUpFeVl3b0phcVZ6enJHaE52RWZvVmZzUDVxRUF0VVAybkZpWFF3bw?oc=5) |
-| 2026-12-15 | [**Apple**](companies/apple.md) | [Apple's 2027 is going to be absolutely massive, if this new report is true](https://news.google.com/rss/articles/CBMiakFVX3lxTFBqTlFicEpscWJRU1FhblhOdE1haE5xQy1FNk5td3NrYWhTQUdrM2g1M0xGRmtaQzJlRWMtak44Q2xqeVZVM0RzZk42emxfSzI5VURaclUzTm54b0JiS2Q5NE05aXZrR1dWUFE?oc=5) |
-| 2026-12-15 | [**NVIDIA**](companies/nvidia.md) | [Nvidia gives Amazon ‘buy now, pay later’ deal on chips](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGg1eUM0SFlpUlNkU241bkp6WW1nUHNFWUd2YUxhVGI0aUtSZ0dQYjFwWjlwSklZblczcDNBU3BRcmRaazBwd1VYRVh3eDItQ0t5R1I0VkhRaHprUmQ4ZU1faklUbTlXeG9TcER6YUl1LTlPZDdpOUNGeW1BV3JTUEY5ekc?oc=5) |
+| 2026-12-15 | [**Apple**](companies/apple.md) | [Apple expands Siri AI to be even more helpful with 27.3 software updates](https://news.google.com/rss/articles/CBMisgFBVV95cUxPREstMDgwVU1kTVFXbmMwNF9GZmRVQnJkLTM4eG5NT2IwNUtvN2tfSjNzX0w3b2djNmtZU3RsUUNvYXVDRUZzRnJoc1hZUnB2VTNXdDRiZXFheFgxaVZIVzhaZEZQTWd2MVVaZEJYWnBkTDJsMTlZTDJRMGI1dHpOaUktZmhPQ0pUVnZqZ1JfX25WYWI4YUVqQVpNWE0xT0d2ckJpYVBPZFRncTktVTlURFNn?oc=5) |
+| 2026-12-15 | [**NVIDIA**](companies/nvidia.md) | [NVIDIA's long-awaited Shield TV successor appears in YouTube code with Android 16](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWRmVExuaS1LZnNhLXk1LTJKWGtYcnVRaC1rejJBZVFobmxMZlN5VFFEQ21MSC16T2hhNlYxNUxxNUpQRmxrVjY4SEpLdDQ4SmZUM003d3BwRWlGTUlFbDFMQy1xYm0yZC1WdGllcWJnb0NnTThmYmZJbGhLZFc1SV9VQ194UlBn?oc=5) |
+| 2026-12-15 | [**Alphabet (Google)**](companies/alphabet-google.md) | [Asking bold questions, accelerating breakthroughs](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMy1VV0lScWVnaFJrcmV6VjlYSm5zbXp6d0RydGI2SEtEYVE2R0pKc2dlbjFUYkJpcEJEV1pjYWdWSEE1eWpkOWhtVU8xSU5INmFEc1Q4NExBNEFfdjFGVU84ZWZtUEExX0MxbXFVSHYzSHJZMWxvNE90dC1ONHBZdmZCc2E?oc=5) |
 | 2026-12-15 | [**Amazon**](companies/amazon.md) | [Nvidia offers Amazon up to a year to pay for AI chips, FT reports](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZWFmMmVRSFFHQVhoWVdwenplb2xZZUN0ZHdOcXZXbkxEWEdValdnQzBIZW41M1IzcnlTejk4STRHQWFHX2daZ09rNGFnNmVTcnZXRE0xdVpxV014WnZCekg0S2s5dzVlS2F5NS1EdUVVNnAtVmNnakhZSjZaN1ZRUEFtemJIYS1ZLVlSdnVBMC00RmhYUWRtN1ZqNDBXX3ZnUVo2QVZfXzBoNTR3OEN3cG9UNA?oc=5) |
-| 2026-12-15 | [**Meta Platforms**](companies/meta-platforms.md) | [Why is Meta Platforms stock climbing today? By Investing.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXE5NHlHOHJtWHhWVER6WUJFblhIZVNkS3N2aWJ0dmhZaXU0RmZ1WUtvSUFFcmpuOUE5Y25tdVoxVDA0UGhvbUdfT2d6OTlJVzkxLVAzVUVXTHJJVDZiZy1nSmpqSVJqLWtadF8tUGI1UXF3YldxVU0wWGo5bnFKNk5HaWdHQThMNk5OdjRXVUpYd20xRnNrSmxXUVNJX202bTZ2RDJB?oc=5) |
+| 2026-12-15 | [**Meta Platforms**](companies/meta-platforms.md) | [Form 144 Meta Platforms For: 15 December By Investing.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxPeVR1NHY0bllBU1cyZ2hZcmtSRU5LdVRjVEVidXhHVWhmTVhNWGpCeDY5RUNmazBxb3UyNWdUUUh1UEkwQ1UyWUs2LU5LRVBVcjY1VXdMeWlLOUNZVTIxSkVXOTJON002SVJHNXpvaXFPc2MydGpLQm5GYy1Ib1g5MTFtb2xGdWhxZ3VJRjMzNmlCRnp1LWdlaFh2eFpLdjFWLWc?oc=5) |
 | 2026-12-15 | [**Oracle**](companies/oracle.md) | [Oracle Reports Revenue That Tops Estimates on Cloud Demand](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5) |
-| 2026-12-15 | [**Salesforce**](companies/salesforce.md) | [Building Direct Sends from Email to Multichannel Messaging](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbXN4NWpZSm9EZFkyZnRMczZUajFWekx6ZDNnd3BUeU1ja01sQ2dLTV85UHYtbnUzQUJFYTBZY1ozVGpVNlFPNGkxY1RPQ2FLZkcxVFE1LW5vQm4wcnRyaFJaazlHcHMzajJuSzRBdVhRdzBWWUFUbThrcFh5TjFKZTJxZUxSNWN0TC1rRWQzVXNJRUxNT0E?oc=5) |
-| 2026-12-15 | [**Adobe**](companies/adobe.md) | [Adobe](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9rX2lhMXJhSkcyRW1pNTZVYXFzTXpPaFZwX3VtU0thOTRqZTZzOW5ocVZPRlJHMzdfcENXQmQzZTIwNW9FWlh0RQ?oc=5) |
+| 2026-12-15 | [**Salesforce**](companies/salesforce.md) | [Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available](https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3A3MVJQNVpPa2gtSWpaczVXcDRveG5XVVhtNkJoQ1MxakJ5NzZvM3ZILTM1eElDVEF3SVVkTGNSUXEtR0prTXEwUF83YUZqSHhJc2QweDJhT0s3bjFydWxHLW9taGlpV2ZvTVlYcnpvVHlmaXVGdVdoa1FuN2wwZkdpaw?oc=5) |
+| 2026-12-15 | [**Adobe**](companies/adobe.md) | [Adobe and Amazon Ads Bring Ad Checks Into Firefly Before Submission](https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzNWQV9hZXV5N19wdHU0NkJoZ1BYSTBuVWpVb2VndXp4TGUxU05USHFwdWQwdHhyRk9SVktuV3FwNnJ3OW9SN3BDd1dOODZJc2RVS1JkNVFuUU8zZ3BqcVp1Yk9Sc3ZScndkLWZJa1ZrNldMV0phejdNeS13RzROdVRONGtHcE9EN2dGQmpSLWxUS21fV2NXRVA2VQ?oc=5) |
 | 2026-12-15 | [**IBM**](companies/ibm.md) | [The first rung of the career ladder is getting higher](https://news.google.com/rss/articles/CBMidEFVX3lxTE1Oc0ktWUVtd3g5V0JrY2ttWWdFVzFMY3JsZHIwazRlazlSWHdVVjVzTkNQbnJKakhsWWJ0Nk9FSVNybDh4bFUwZngzZkpuU1lDVEN0TUcyUzVfOWxkd2hnZG1tT1JiM0IzWGNvOHJ5Q2lUdTJR?oc=5) |
-| 2026-12-15 | [**Intel**](companies/intel.md) | [Why I’d Pick Snapdragon Over Intel for My Next ₹1 Lakh+ Windows Laptop](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb25oNjBWaGVaQml5Zjd2Tlo1TmJnX3JRcmV0TGhTWUtuLXlmY0dPZC1YQXR2TGd4M01ELV9hT1Vnb2hNdGREZ2E2alFubkdScTM4cnRmTVZZcGx4QzFJZHlyLUQ4S1psRHZoUURQcTgtR3VKMDJZLURnQkNBVHMtVzc3VEJUeDltcDFBNHVTRXpfdXR2SVNZRFM1RDhaZExyaHliQno2dVU3T3ZIVVE?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -99,7 +99,7 @@
 | [**Ocado Group**](https://www.ocadogroup.com) | Robotics, warehouse automation | [Open →](companies/ocado-group.md) | 10 |
 | [**Monzo**](https://monzo.com) | Digital banking | [Open →](companies/monzo.md) | 10 |
 | [**Bytes Technology Group**](https://www.bytes.co.uk) | IT services, software licensing | [Open →](companies/bytes-technology-group.md) | 10 |
-| [**Kainos**](https://www.kainos.com) | Digital transformation | [Open →](companies/kainos.md) | 8 |
+| [**Kainos**](https://www.kainos.com) | Digital transformation | [Open →](companies/kainos.md) | 7 |
 
 ### 🇮🇳 India · Technology
 
@@ -145,9 +145,9 @@
 | [**Haleon**](https://www.haleon.com) | Consumer healthcare | [Open →](companies/haleon.md) | 10 |
 | [**Smith+Nephew**](https://www.smith-nephew.com) | Medical devices | [Open →](companies/smith-nephew.md) | 10 |
 | [**Bupa**](https://www.bupa.com) | Healthcare services, insurance | [Open →](companies/bupa.md) | 10 |
-| [**Oxford Nanopore Technologies**](https://nanoporetech.com) | Genomic sequencing | [Open →](companies/oxford-nanopore-technologies.md) | 9 |
+| [**Oxford Nanopore Technologies**](https://nanoporetech.com) | Genomic sequencing | [Open →](companies/oxford-nanopore-technologies.md) | 8 |
 | [**Oxford Biomedica**](https://www.oxb.com) | Cell and gene therapy services | [Open →](companies/oxford-biomedica.md) | 10 |
-| [**Convatec**](https://www.convatecgroup.com) | Medical technology | [Open →](companies/convatec.md) | 9 |
+| [**Convatec**](https://www.convatecgroup.com) | Medical technology | [Open →](companies/convatec.md) | 10 |
 
 ### 🇮🇳 India · Healthcare & Life Sciences
 
