@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-15.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-16.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -27,11 +27,12 @@
 |:--|:--|:--|
 | 2026-12-15 | [Kainos Development’s Amaji 2 Condo Project In Squamish Placed Under Creditor Protection](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MNDdrb25rampMQ2RhZERRUDBoeGQ0YTRydDV4TFplSTVzSENCbXpZVmJTek1jWElFZTFuaG1MM1RwQ0NWRU1Tb0ZiTURNUVRPSjBmdlhHcFA2a3JnbjRPaUZIckdzejYz?oc=5) | Storeys |
 | 2026-12-14 | [Where Next for Kainos After Half-Year Revenue Leaps 37%? (LSE:KNOS)](https://news.google.com/rss/articles/CBMiogFBVV95cUxPVzNzb2VEUk4tcWhFMVVEdnpjaUdTdV9WcVFNeUJMQlMxdzBiajhxRXV6NUtIZDlwUXNrWWh4LTNZQm4tdE1sVHVSUnYxMldGSWpLVm5yay1udVdPdEFaTmxJLWZlMGQzUkVEbW9iWnFHZElHNTdvZWJ3Yy1yd2FwM2toNGF5Zzh5c21JX2ZZMmpBQjljcE1xYmNnNTJlQjczQXc?oc=5) | kalkine.co.uk |
-| 2026-12-13 | [Kainos Group plc (KNOS.L) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PMU9icmpGdlFxNTF1Z0ZZTHRzQkhzNllqd2d3VzJXRGRoYW4tYTdUbVkydU9fUXpWNDRaR192X3dST2MwM3l5S2hQdDZOQ21sUV9MQQ?oc=5) | Yahoo! Finance Canada |
+| 2026-12-14 | [Kainos Group plc (KNOS.L) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PMU9icmpGdlFxNTF1Z0ZZTHRzQkhzNllqd2d3VzJXRGRoYW4tYTdUbVkydU9fUXpWNDRaR192X3dST2MwM3l5S2hQdDZOQ21sUV9MQQ?oc=5) | Yahoo! Finance Canada |
 | 2026-12-12 | [Kainos Group (LSE:KNOS) Lifts Dividend As H1 Results Show Record £853 Million Backlog](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamNrLUJZaDU3ZFROMlFhOXkxd20xamQyaGZMVmhrN3BhUFJnWUZoWWFUTG1jV3NkZEdtVWJyb0dvVnNEXzhkWXd6enNpUjhxWjE2blZzb3o4cWZBQUZQQXdRMGVaTUJaNHBMc2hqeVMxdzltV2lzM1ZzMGdWRkZkT2owLU9BSVFZdkpVSElUSFV4VmFpZEdiUXllM0luYWpXM1hySUpMd3EwLVl4UE5lUnBoZWdJbkVfZjdDOVZRVTdPUTdYSS1PTl9BaHhJSV940gHWAUFVX3lxTE14SFdBUzF4NGJUVW81N21xNDQ4NHJzanRIUkFqRnZnUGZ2bGczei1pdDFTVXRHU3B3R0pUYmwxTkwyZ1ZGd1B6WENnTzdwc3Axbks1cU9ycXZBNTJQQnpGeENlcTNDRGxaN3VpbGNtTDlNaHlaRHpQaUhHcDJic3ZwQWpUMVBjUjM5YWF2Y0x4Mnp5bkk0UVdsTEhlRGsyTVhqN0VwQ3Q4aXdLV0xrWkRSb0hFM29taTN1dG5mbXlOdlZUOUlkOFFDTWZxTEpyY3pxVjBGM3c?oc=5) | Simply Wall St |
+| 2026-12-12 | [St Mary's to stage Christmas show blending Scrooge and Nativity](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVBmREFTRzAxTHVBOG55UUVQd2hjOW91RXpqZTIwY1A0VkxfeHFzWHV1MEJjX3pJYndyQlB3RUZOdEdIODBRQ3dhRENKNE5wNkxGSzhsWmRBVFhOQXRORWVwUEpfbXh6QWY2UU1MdWVLaC1iOVFXeHFmRDhycTNJXzlkY0V5ZWZVMVMzdQ?oc=5) | EDP24 |
 | 2026-12-11 | [Kainos Group plc (KNOS.L) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xZ1lvbU50QjBQNDI3WVFVa2Z6cGMwcUVWUE42T1VJNHBGNDZPMjczQnU3alJLUFJ6OUY0cWkzNlIxUmNkMmQ0WlZlN2JFMy1RNGk5WA?oc=5) | Yahoo Finance Singapore |
 | 2026-12-11 | [Stalled Amaji II condo project in Squamish under creditor protection](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWg0Y0JzTDlzVWNpRVN5N2dkT2RpdElaVER3WlBRMWxWQTV4aFRPWGdmY0w3YTRsMFdYSzkyTWYwRVBfbE84d1duMDlhM2JyXzhZemFQd0ltU1pJR09mX2dMRTR0R3h3Tl90RktONTVLMGpxSF94dTdkanVCWEkzLWF4QzZhVG05ci04UlVQX1VpajREcURkN0xkaFA3YTBOSFh2Qi02REdNOEoxOVNCdHhBRFc2d0o3S3c?oc=5) | Squamish Chief |
-| 2026-12-11 | [Why Kainos Group (LSE:KNOS) Is Getting Attention Now](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdEtfVVRJTzBaTHBkZEpJNVJzMGVWYUpNLUltQWsxVTRTRF9jQjZrTnJ5a3BRVVNtUmk5TjlWeHd5THRSd2tHbUlaVVgwLVZHbXI4a0h0VHVXU3dCTnduamI0UXdSUTN6enZMOHRUeDhGeFM1a3MwM1RNVXdqNjdhVVRmelRUYm0xVjJyUlJBWWxkUzRa?oc=5) | Yahoo Finance |
+| 2026-12-10 | [Bank of America Names 10 European Tech Stocks to Watch for 2027](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTlqYmRYT2ZBekhRbWNYOWJPVFBlU3oyYVJxVnNkanNvRm1DaTlPZHZOd2hKMFhCbnZxYktVTGUxRWhnR1V1NWJyRllnVUZIa0puOU51eVZWR0VQUFFsV0tOQlFvZTJIeFNuVVVsdkRNXzNJMG9hN2R2bElIdUtDZkVoU3J3d2ZnbUJ4SjhOdXRYS1VVN1RTcnZwdkdrOEE4M3ZfOTZQcmZub0d5WmFDNGh4X3ROZHdzWVFySVZZNlE?oc=5) | TradingView |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

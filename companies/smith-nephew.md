@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-15.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-16.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -33,8 +33,8 @@
 | 2026-12-15 | [Smith & Nephew upgraded by Deutsche Bank](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2tyVi1hUjBweTJSVmw3WlAzUDRIYWR6VzM5MDBjZFVXWlZmREtZTDBpTzUwaDBnc0ZDYUIydmdTaEhZazU4RTJIQTBnaDdVWjgxdnF1Y3lzaXM2Skg3c1FFbGQ3dFU3aTlNNE5hUUtXdzhnRTdzYWwtYnBWV2JDOURLYmdoNGl5?oc=5) | Quantisnow |
 | 2026-12-15 | [Smith & Nephew - Has This Medical Stock Peaked?](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXpzcUUzMTM4aUw0a1ZncTdVWXRwVWtrdWFtU2d5UDRzRWdXSS1EWENoZTN6b29kS2swTi1xUVBUZTZ3aDZWam9fSlBaQ1pjbjhLRE9GMWlNdldHZDNWeW1UbmpRVldnZDE0aXI3cDZ4WXdtanNVUXUxaXc4dzdwbVZuQzZHTGc?oc=5) | kalkine.co.uk |
 | 2026-12-15 | [Deutsche Bank upgrades Smith & Nephew to Buy, l...](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWg3RGo0MHgwcjA4azlwRVBta1hUUTVoZ1NOUlJra0VsRDNmRlU3UklyV1J4cXFNaVl3bkdyYXc5T1dTZDhRTGExdDM5M3JqenNLazA3c1otbG5tZ2pCTmZseG80U0ZDWDhkU0draDZCRVQ2ZjEwVFVVNDFPck02ZTFNMDRadFVqUVoxelB6YVJZQzkxQ3c?oc=5) | Pluang |
+| 2026-12-15 | [Smith & Nephew plc (SNN) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE83QTQ4ZHVELTVySVdlRW5DMlF5Tm12MjdxSTFrY0RzSWtidXpiZHEwRGR0eUtWdFhlRndlc1hfeUN5UVdHQmdwdFBVUGJjSlZj?oc=5) | Yahoo! Finance Canada |
 | 2026-12-14 | [Smith & Nephew plc discloses transaction by person discharging managerial responsibilities](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVEwZjg3SWc0eG5VX0p2M1VLSDZLVjlYLUJveVVZeTVaX0ZrbmZ2MVpYV2xDNWdxUE5nNzhVV1RBbHI0U0MzUGoxeDYzVGNIQzFidWVDeF85aDNTblVyTkNKV3E4dXZJWVRIVUtXeWF6NHhBcVh1T1VzZmZ6NDZUeVo4MUliOEd0dTAyVEg2bVE4MXhfVEpaNTR1aklERlNXZjRzaEJXenp6V2Y5bEVMNmRCYVpCUmtG?oc=5) | Nasdaq |
-| 2026-12-14 | [SNN: Smith & Nephew PDMR sells 10,000 shares at £12.17](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjdyUnJ5MG1ISmpfajhYWXUzTlNLV3BVSExtb0w5NW1jWWlQYzh2M29qaTUyaGFGVXdkalA2S1dnNzV2T3Z3OXNZc2Njd2VMNlFpLXViamY2TkpsWDVlTXc5Q0dnVlFFdi0wRkJLM2tnRWNkWHBkUEFwV1U5WmxsMHlMdE13dWsyVWs5NFJQdmU?oc=5) | Quantisnow |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
