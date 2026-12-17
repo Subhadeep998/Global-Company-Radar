@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-16.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-17.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,10 +31,10 @@
 | 2026-12-15 | [Why the Market Story Around Oxford Biomedica (LSE:OXB) Is Evolving](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlNySElrVDRnM1ZqWVo1UGFqUHp3RFVLcm9tY3g2LTNiNGM1ZTNqTXNsVWxpemlyY0RWT2swcm1YNGtjOFVxMGU0a1VSUktGSGNDeDNjMTBRczNFRnQ1YS1CcE42LW5Mcnh2bUtUUG1jT041Q1hud0NuOU1Ic3daUDRRUTJvOUdPSzhpWklqNmk2MHFRNTN4OVpGQlZVT2hOcmY4eWdLWHh5UFpEaUE?oc=5) | Kalkine Media |
 | 2026-12-12 | [Biohaven (BHVN) Dropped, So What Is Behind The Latest Attention?](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXZnYkJUZXdfczdjMUhUZzQ5SVI1WUx1LUV4bVNPODZER0o5T0FORzVTaXYzRTFFNy11SEVPRjZpVk5Gd3R3alkzbWJQVEY3N0pSOGVoU2UwemM4YXZUXzhjUFVhWWtBdFlDUEZ5WHpXZTBjNHlwdTkwb0FBb0ozS0ZRSXRELVpLQmM5dw?oc=5) | Yahoo Finance UK |
 | 2026-12-11 | [Oxford Biomedica (LSE:OXB) Signs a Late-Stage Partner While Trimming 2026 Guidance](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRS1wMVp2Uzhob2dvazBxNklEODc5ZVBkam9fa1lkWHQ2RkN1QXR5U2pFM1dObFJoTklpSy1ld2dNcUs3TFoycDFWXzVlak0tTWJnMW00LXUxVWJ3RkROLUdmY0pST2lrdFdpbHk2NXZJcDduYTFzeXpyM1k0dTJ4TDVHMXQtYTRMb2JqMktlYUVSSWJVckd1anJOSXR0c0RkXzZRdnlSMzNDSzhaQ1BURmUyM0FWbm1M?oc=5) | kalkine.co.uk |
+| 2026-12-11 | [Cambridge Nutritional Sciences (LSE:CNSL) Reports Growth in UK and India Testing](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2VSNjZTZjVIQmV1UDNvQlZLRHdIX1lLRkUybWRFSGZweGdIcV9kazdpbHo3bkNGUkZIalNCczFLcWNya29kbUlqeVBZMXpMa1FFT0xsekxuTG9LeTQtNEwwQWo4UnBXWXRFR1JiOEt1VUxyWl9iamxVNUVhTUhCYWFia0VQQ2lOVFlvYW81R2tLWWZRcUhJRmFJVENwY0h0ekRDam9BOHJoMmtudTFZd0xjVWpkdw?oc=5) | kalkine.co.uk |
 | 2026-12-11 | [Genus plc (GNS.L) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RcmVXcEZvWklUUzhVTlowRndrU3Q2SVhEODljZ3Jjajk2ajJWZG52QjIzckhraWhZRHd2TTA5czRNam1idkJ0d20wQlUzbWw1S1ZZ?oc=5) | Yahoo Finance Australia |
 | 2026-12-10 | [Oxford Biomedica Fell While Sales Rose](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcTIzNnJRQnJxOFluSEhQZXljV0tzWElaZTNCS0RYRXBRTzU0QS1ZcHpuZk9UQ21ITDZPVWRlWElSejBRaUx5WFlBelN1dWRsZkxlcTNGVmZvZm5FVi1QemRMbEt4bWFhRW9XamxwSXNpdlZUT2ltQTZrbTlEZXFuOWJfVGRjR2JuX3lhM0dkbWFyMXZfWDctUDJR?oc=5) | Yahoo Finance |
 | 2026-12-10 | [Oxford Biomedica (LSE:OXB) Rebuilds Momentum With An Aura Biosciences Partnership](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVm9sTXVPMGx5Q2pmc0JhWmt4WXFMZm5wdGtXMU54MkZ1RXNrMV9sbUN0RWFLQlBaQVltM0o3SnZZQk5yTjN2NHN2WEp0bThuWHBaZGtmcFg0NUxjcFVyT01xWVhYcHNuY3l5a0gwVVpEZmU2SFVxSndjMzhiemxNalhMSDdfblFBZFE2NGVYY2stRk5Za0doX1l0UjBXb1diZjY0bVMtOWVKcmczWll0NVJqS2x0MmhlRm1lZE9qdS1TQQ?oc=5) | Kalkine Media |
-| 2026-12-10 | [The Latest FTSE 350 Session Gives Oxford Biomedica plc (LSE:OXB) a New Lens](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHdkSkEtcXV5YURscWlKNGp0ak1JaERsUmZxMUM1bnVHdFdRNE8teXk3a21OZ2NXT244MGtGSjF5eVlHakU4UkI5aXlJOWhVWTdqZ3lrdUtzaEIyVGdkZzVnUk1KeUE2SHkya1Q5THFudi1ZdVNyWDRWdFg3N04wM21GZ1BiSTVsdnAwLTFxeFJSX0R3ZWdudlc4YVV5UEpSbG1DZUJma2d5dExmZ2pTMEZSbzVXc2JnRVE?oc=5) | Kalkine Media |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
