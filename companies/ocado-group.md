@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-19.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,11 +30,11 @@
 | 2026-12-17 | [Ocado Group rallies Thursday, outperforms market](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUHlLNEtXWC1LOVdLdlRmc3d6Mzc0NlkzWFlNLWJBMm5YLTRsdmF2eUNQSWVRdXFjYzJuOXFlS0g3QjNBWU0xalBzclhJWlh2UXlfMXpNb1M2N28wZ2ktYjQ1YXNRcjVyZDV1SlJ6MWlIaG1ZMTBIVWlrckIxcXNKbXdnRjVRWklNUnF3czc4cGlsU2tleE40eURzc2N2cmlyR3dqeS1scVcxQ1k?oc=5) | MarketWatch |
 | 2026-12-16 | [Marks And Spencer Group (LSE:MKS) Following The Ocado Reset Is The Valuation Story Changing](https://news.google.com/rss/articles/CBMilwFBVV95cUxORjBFRnR4U1o0VkZHMmhnODNfdUV2cUc5bUMxY0dyYzdlTG9fQVlrUW9vUF9wZjdjZ0xwOFFuZzQ0dWo2UzdyRXlta2hnR3NPU2sxNlNDV09aYmFOVVZ6SjhXc1Utb1RXaElKVlFYUURKaGNOQi1PaDJCd2lWMFZuTVRtNDEyREg4ZTJFaDZYYlNwZ1BoU25N?oc=5) | Yahoo Finance |
 | 2026-12-16 | [Ocado and M&S Agree New Plan to Boost Partnership](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1NjdnFqT2VlN0dIRUJ2cXlabTVCZi1GQW1RampnMkNJS1c0R0NyZjJmZWJrQlNLbGhVaHhDc3VUMkZ4T041QnhRMVp1cVhDdjJJUmdnVHJab1dTSU5HbE14SVZuNmhqRDFFX1QycEl0aWVBWURYVkZUMGZ6TEdENw?oc=5) | Asian Trader |
-| 2026-12-15 | [Ocado’s new Merseyside warehouse could create 1,600 jobs](https://news.google.com/rss/articles/CBMiggFBVV95cUxQV3laNDVxT1FQMnpLeVpXV3JzNGQwNWh0WFFzYUFiVDVFZmZGVjN0X2o2MWRIMlFTX3UyU1FoTXRhRG53blBNajlwUnM0Y1p4OTl2cFZ6LVlLVTlzQ2FUYlBhNTZ3ZzZrc0czOGx1R1ZMNjROcmdSQ0JXZEc2UzFIbW1R?oc=5) | Retail Gazette |
 | 2026-12-15 | [Ocado Retail signs 20-year agreement for lease for Merseyside logistics facility](https://news.google.com/rss/articles/CBMigwFBVV95cUxNM0Q1eEFLaC02aTBqWE1FYURaSkJ1aHdWUTFzR1luVnpLeU1yYzg2dnk0S09aR0NOempuOWhIeGR1S2lvaU9QaDl6NE9CM2RwSkpuWHRaYUVUYmNZVExWMWJ0c2tGQ0xWWlNycHlLbUd6YnVybXFIYldSaXhQRW9tWkVjbw?oc=5) | Yahoo Finance |
 | 2026-12-14 | [Ocado Group and M&S shake hands on new Merseyside CFC: last week’s biggest retail technology plays](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdllOOXh6TUlOQWo4T0xiTng2UTZnOHBwODdNcjVQUTVUUDJDdVNrRTRyQjFGcmVlR0FWTUUxRVBGeDdYX2ppX01iRmNTeGVvSDA4aVpoMmdPWW00V3RGSU9aQnYteGc2Ml9GbTVwOTZ0RktPaFF4NVBBa201TFAxV0VMUUl6VHpmRVpJQkhDdFZVakVFZUxtZ2lYZ052STVvUXRCa3prbEdwTVdrRGtQeFlOZTBDRlRwTm5WRW5UbmF4QTVKN1dCU1pHY2M1aXZBUmVzc2I1bGIxQzRERTZuMw?oc=5) | Retail Technology Innovation Hub |
 | 2026-12-14 | [REG - Ocado Group PLC - Director/PDMR Shareholding](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdklhZ3dxZGx2MHV0bmRUbk0yV3lYOXpWb0tnbW9NNkFycVhfWUNqLWNvaU5faENQVnFZOVlINlAtQVhibDZINzlYQlliUzJtUUtzTTEyQWliYTEyaUhWMDEyMktzMDNkbjM2WDJDWFI5RWNGVFliM3lUUnNpSDFPbzl2UXdqY2VJVWVBMzV6MUdhSWxxcVVhaEJCS011MlJfdk02dlRIakl4NVNzQ2VmTWx1ZzYtRkpWRDYyYTJoQQ?oc=5) | TradingView |
 | 2026-12-14 | [Goldman Sachs Remains a Hold on Ocado Group (OCDGF)](https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0sxYzJLd2puWjU1VG1qX1o0Qi1YR3lpamVZWDc0YXZFRWVRWlJneWhjZ3VLT0hPQ2NBVm9Dc18ta3ZxcG5oTjJPQVRURHlhVmN0UHE4ZGhPVFk3RkFINzdlMExKUVJxMXBmbFJkY0puc29GMU1sT3VYSVFlaWRDREEtT0dTUG0wVW9zOFZxQ1pHX3VrS200MDlMQm1QZ18xOUVOUGhPUlJOSXhYT1pWY28xaHhXWjJtckd4OVBGWXlvY1Zub29fdzJ3?oc=5) | The Globe and Mail |
+| 2026-12-14 | [Ocado Group CEO Tim Steiner Charges 5 Million Shares as Security for HSBC UK Loan Facility](https://news.google.com/rss/articles/CBMiywFBVV95cUxOeS1kN3hNU2l2TVppeXExOS1BSXRCSmVIaVVvOFpGSkp6TDNDOERTX3g4WFEwZmhYWUtZSGx2d1FWNGVySEdPaWttNDZpbDJHV2VZMHhING9fWGpxUmQ4d3JTSHpFT1JRWDNNTGNiQ2I1WElHWUhaQXl1aDN2bnJyeUxnOTVGVnhScEJQWk9PMXB0Y3hyZElSbEFXQzl5TU84aHRGalUtUVJldGtzbzhXTm9RMU1OSjBZVERNMFNBcHFvU1dWMXYxUktsbw?oc=5) | kalkine.co.uk |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

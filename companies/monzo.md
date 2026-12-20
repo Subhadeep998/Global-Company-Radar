@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-19.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,6 +25,8 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-19 | [Monzo raises $500M, PayPal weighs Zettle sale, Coinflow raises $42M](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNktHYWlzYUxmQkE2d2p1MVRqTkFrckpKWmxoZW5pck5kYkQtbk9JSmFHTjQ3TWR0NDZDbnMwbUo1M3pUSmptNXV4M0NpcVFkZEV0TWRVeEl2cE5MNDlaLUpmeURBbVhhWmFTVzBtZl92LVFjeHZCdXplSHg3V3dSY0tKVWpDMHFCNTRfeA?oc=5) | Axios |
+| 2026-12-19 | [Monzo Raises $500 Million At $9.4 Billion Valuation To Scale Across Europe And The UK](https://news.google.com/rss/articles/CBMipgFBVV95cUxOV3FDVEFrX2ZzUXVES2RuaWRDVjRMZ3FjaVlXR19oUXR3VjhmcV9POEFqd1I0YUhQaW52Z1pTV0JWeWlrUzgyc1RHWFZtUEJnblB2cjNzUzVnR0NyX1pDNDdaanRPc2NMemdwaVVmNjVaMnNydUZvVnVoaG84RGJaQlN5b3lOR1I0NGRQM3ROQ1h3RWsxSTFjWG9RcHhRemxicVprYld3?oc=5) | Pulse 2.0 |
 | 2026-12-18 | [Monzo, Perplexity, Mollie: This Week’s Top 5 Fintech Stories](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHo4Q0RHVDRrcDRCY2ExeC14ejlhZlNSUEZEMDJKZUYtWHZTc3R2dGFTaUNvWDhmOHdfVmNjbXpldW1saEcwVndFeGNaZDRuc2V6YWw3aEtHWTRLeE9odEliVm9VVXpYUUlvZy1mendZR0ZoSG1FWGxSRkxTTS1zYXpsaTBtQ1F6MGpqYWU5Z281Qk0?oc=5) | FinTech Magazine |
 | 2026-12-18 | [Monzo bags $500M, 1KOMMA5° takes EU to court, and meet Europe's new startup-led lobbying group](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXlqQ1doSkc3djhYbkxKWm0wczl4NUFzY1daSHBUNERVbkJ4NGJ2TC0xYnlUYmlOODJyMzRfWEZOUG9BX2NiQzBNSWFPODRHaXU2UGdqelNiZEJwTnpwdU5pRUhnMFdDV0JLbjZDdkh4aVptbC1MeW5nVlY2NTh0bUZSOGR1a2pqUXo0RzhXbTFSblFfcnRMX2FzRTY4RWJCR0JxbHZVcFJ6SXpZOXdxZDROcDkyM2d5VGc?oc=5) | Tech.eu |
 | 2026-12-18 | [Revolut UK Credit Cards Launch Challenges Monzo, N26, And Bunq](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEd4NUNlRFRsUFBxRG1BWXhaYU1MX0ZLSFlGZU8wT25SVXV0MG1lQTlWbTNTR0hqTlp1NUJKX20zU2U1T1laVVBGUFlNbXRieTZIYWZidnNDNGo5ZmdDTWM3QkRwV3MyYlBuMkxBTklYUXRQS0RoQnlldFIwaDMwdDdvb3Fob1UxWXE3X1V6VlpyQ2R6WEIteVpEcDVQVjB2QnY5ckRGaFhycWd1SGc?oc=5) | Crowdfund Insider |
@@ -33,8 +35,6 @@
 | 2026-12-17 | [Monzo and Google Cloud Build Real-Time Fraud Defence](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTcxTFA1Y2IzQWRUNjZIdl83NEhzZ0gwb1VaSUxTVWt1Zzlad09WZzdoRE8xNm9kV2tLZUxLS2VzWHNRRVZ6ckFudVNYc2tWdXlJX1FoX2xoclV1NnBfNUdGUzZLeUNUNkU3dFBYS3MteXN0YXJTcE54MUIzMkdUNjYyTlNfMkx5RjAxcG9R?oc=5) | FinTech Magazine |
 | 2026-12-17 | [7 best Monzo alternatives for UK businesses in 2026](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQZFRiZ3Vid3dfcHhDTzRjRFlVd09kOTByemN3NTVxY3NybDhiLXo3OEFrMzBQOE81S1A3eGFJU3VDcVRISDVESzJJampBUW1rc19fT3NuSW5uQUswa19EOFFaSC16V2JMTk5qaFBfMWlzQmJQeHFRVmxUZ19Ba2s?oc=5) | WorldFirst |
 | 2026-12-17 | [Monzo review: is it right for UK businesses?](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ScFJBZWFualhVNXZTRWkyUnR5T1BOc3luOHIzb2swSDBxTXU5SVdHbTBjOVNhQ09Zdk9YLUFxMjA2ZjFWdDZsbDFBNEUyNlktVnBtLUo2eVhqbWRMbjNWUnNvUTVnSW95OTNZZC10dzBnRlpaUXlyOQ?oc=5) | WorldFirst |
-| 2026-12-17 | [Investing with Monzo Investments](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdmhaSndqWmxpRG8zQ1dwU0NpaUswMEpucDY5S2x5N0lpaGN6dEstZW5pR01pcnptbGk0MHctODRHXzh1RWJkVW1ObkNxQWw1NFljOTV2NEdCTUpaOXc?oc=5) | Investomania |
-| 2026-12-16 | [Latham Advises Monzo on US$500 Million Series J Funding Round](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTE91RmpRcDR5blRaOVBiQ2FLeGo4RF9GWHZSdm42YnFmUF9DY2RYS3Q2ZUlwMmZ4ak5oV01NRnRFVVZZem4yR0JJV3pZOTJBOHgtMkRJN3VjdVdHODVfeDdzMW1kNTdleEtsTnoyUHRidnctYzlTaTBxejJVMnFBSXBVamJyNnlaOEphd0hn?oc=5) | Legal Desire |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

@@ -8,18 +8,18 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-19.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-17 | [Darktrace co-founder Poppy Gustafsson joins CFC board](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFNhV01fX3h3S1NNWXJTQ2hBcDNZYi1fYlMxZ29hX1BHb2hhYWdnT2ZmT2ZTVkFINXlwS25FcU5zM0QxM0N1Z2dGSWY3c0pDVElDY01pamN6WmdsMWplQTNKMGs4M2dIcWpqSTAxeUdyb3l1T1FnemQtUDZMb3JCWERIa0dQeTBZWkg5TEV0N1RXQVQ4LTlaOXAxYjQtdU02clVWT0xlaXVfZE56NG02cjg3SExtS2NIN05zcl9XbUY?oc=5) | Insurance Business |
 | 2026-12-16 | [Former Darktrace boss joins insurer tipped for £5bn London listing](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1FZN09zSTc2N1I3ZFpPa19qay1VX0VPTThJV2g3T0duRGQyMW51ODNFSDBKalZnTDdjRUZObk1seVd3ZFl2YWM0dFhETmowWEItXzd6eXRyeGtCenVHYU1Cd0pQMmJwZlVMNHZXU2prX1QtbTd5SnliTlVZdkdPS0RTWUI1OXY3Z3ZCSmFDV2taU0hEcGtENmFTM2U5M3E4QnVXbGZYazJBZmZiblNXQVdFTEc?oc=5) | The Times |
 | 2026-12-13 | [Darktrace - 2026 Funding Rounds & List of Investors](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWNkQnZWZmNEM3RIdjBieHBsYWVuRVNvSTdaQmlaS2xodVBGOXE4aFBZREtGNFFXVVVBQ3FZSTlKVFVOd2g0bzFZckR6YXgtd1Q3WDBfUFdqYnI4OTExT01tYmxZZlpOaEtCTm14amRrcFpXTTdBYWRRRFlZTlpFOU9UbXBzM1hOZmFmNU4tR29mS3ZvMnNvU2drbXdRaWFFWUdCSVRHaVhCWkRn?oc=5) | Tracxn |
-| 2026-12-09 | [Skillprint Signal Lab Launches to Train AI for Improved Human+AI Teamwork](https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2d2ZlBtak54anhUTUNOeWU2a0JHZGdBX2dKZ2dFUVppN3BVdmUxYzZOUXRFekR6MFk2ODk1dS1NVWpTMXFCdGhtQ0kwMEFubEpsMzRhMGR4c29XZFJSMXRiSzgzRzdjdjJDaG5NQ3ZxY0UyNnVzR2IybUNzUVJpVDlpZEhRbEJ1TFF6dTM1V1lfSlUtNV96Q2NBSHpDVFBNdXc?oc=5) | Yahoo Finance |
 | 2026-12-07 | [Poppy Gustafsson recruited to Cycle Group Holdings' board](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHFaN1FxdEdXMnpwQWw1eFN1djNVaHlPYnhBeG9FQ2pBb1RnNGtjU0FGZmhEMWhFVFFOTlZoZUtsRTNJTlFpcFhBR2RVNE5lNFd4OE5pQWlCUFd6MEpnR3Voa1R6Nkh6VmhRNEpIR0l2eS0xam9RNWVoQUVxdTVnTmRFczZRZ0J2ekRRMGdURlNLRUhPWFJtODdRaw?oc=5) | Business Weekly |
 | 2026-12-04 | [Agentic AI Attacks: Testing ARTEX Against Autonomous Response](https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUlfS0xicVJPSEtSRzNHTzlwdjVwMHVZa0drRjdjeGY0clphT3hoRF8ybUtIU1FmWVFFZllXQWlpbTd0LWJJQk9kQXJmN254UUlJbjhjUm8tMG4wRTRDeFByNU5oUkRlUmJsOFQ5cXdScGZhZDI1SGlZWm5XaUFMc2tR?oc=5) | Darktrace |
+| 2026-12-04 | [Agentic AI Attacks: Testing ARTEX Against Autonomous Response](https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkdQTURPcW9haTd3bFFocTFuSEdDc3Jqd0lVc3F1SWRGR1pacXdvdFNNSEZFWXlZY1M3ZHBjVm51RUg2MGNSdndBSDVWQk1zWHhsX200Z2wtOGtlUjR6d0xMUldNLWlGaGlKb24tclhsNkUxSDR6YVNyOUhjVzJBc1hnZllyUQ?oc=5) | Darktrace |
 | 2026-12-03 | [Darktrace Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the Second Year Running](https://news.google.com/rss/articles/CBMirgFBVV95cUxObExGNEEwc21SQV81V1lmVC1GSnRkSjRqOTkyUzFsWUlxTzNyaGtJaHZ6WmVSSzAwZWl3SjVEb1RTY201bHhCaDdKc1lCbUgtLVBvZXduSGhTbHhfZk5LbWVPdUZrOVZqQXRMM3hRcXhLU2lRdjJ3ZTVDQVh4RlZneUIwM01jQVpTUHdncEZnbnlWQkVpcEg2YmRVcjc1d2xCREhhWGU0SVlMQ2wyNUE?oc=5) | Darktrace |
-| 2026-11-26 | [ARTEX Attacks: Why Behavioral Security Matters in the AI Era](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUJSeVg2aU5nc19SZk91aDM0VGJFRXNOWlJTQ24wcmRlMXpyZ3BZdHlDMHQ3ejNmcU9CWnphUlRVT2tMbkNJN1ExeXlmaGhabWVZenpRYmg4ZncxNkRUSDhIS1pudWszQ0EzcFZ6THNaZGZUS2NHd0FUeVVaUEdRTlhOY2ZTcFpJdU9mYlJUUXpxQQ?oc=5) | Darktrace |
+| 2026-11-27 | [How AI agents are testing retailers on Black Friday](https://news.google.com/rss/articles/CBMigAFBVV95cUxQU09tTm5QTWk2VlktcjdTR3BldTRQTzFyQ0o3R3FGOHRheXFQREJxd1M4ckJ1bGZjWkwwdHNlOG1UVjlDbGN5bUppbXJoNVdWS2ZCeUpkTEVKa24tWXFQZEZqYWdqQkVVdU1EMEEzX2xqejVyMkZ5YnV6UWJDUTJUcg?oc=5) | City AM |
 
 ## 📰 Latest news (last 7 days)
 

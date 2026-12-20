@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-19.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-20.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -24,7 +24,6 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-18 | [Lupin to sell Brazilian subsidiary MedQuímica to Biolab after 11 years](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSXZuWWp5el9qWTZfY1pDTktjc1BOdjhWbGhlVWxiTm1nbXEwMzM1UVdOb19FS0ZsVW12bFZMT0lzUGpMemJ0YXZPUW01WDlZczVMNWhvdVNQclVWbWU0UGhHMEdiQkxkVDJZMFV4VEttRE1mMno0dU4zUDR4X21GX2JPQUw4d01HdURjR2JZUkNmQ2JJVXRmRFg5OGd0S3JQNGNiZWxiUzM2Y25oOW9McHVCNTNwbXJSVGRpTUdtc2lQQmNfR1R6cV9NYlZaZnBFVzRHT2F30gHbAUFVX3lxTE9oeDI1eUk1LXBSNEJJU3ZiTmpCWVIyRGJyek1FWjRZaHJJVkV5bVdJdElRbmk3cjhiNGd3eUY1M25BN19kUVRFYnpVMmFWclVNeURXVXk3Q0RfaEZyUnhScWhMbXVxd3JXVXVpTjNXdHB6cV9xY3JJWVhaWTVBMXNXNlp5QWZXdWRkMVN3SjZuNERkemxRZi1qVExtM18wRVlXQzd3TnNWdUdSYmRnVHFVZ3hzZ24zV01KQ2VhbDkxMFpQUnBNNFBaT3lHQWhTajNSMkF4SnRNR2NZQQ?oc=5) | Business Standard |
-| 2026-12-18 | [Technological Advancements Drive Accelerated Growth in the Propranolol Drug Market](https://news.google.com/rss/articles/CBMilAFBVV95cUxQa2pDNHQ3bmpFRWx5NG5tZWhYakFDNFZ5Qkl4UGxFZGppcmZsTm9vTkpFSHpoVHFoTFpZcXJvNFV4VS1hTmhSTEw0ZDV5cmt3ZWhIbmlOVlAzc2twRTZyUkxlWW94SE1KYTRVMTRCakk5aUR5S2R6RUVZNzFDaW4tLXlJRDMxMTQ2OG9MRzVtbmpRSmwz?oc=5) | openPR.com |
 | 2026-12-17 | [Lupin launches India’s first low-emission inhaler, shares gain nearly 4% - CNBC TV18](https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0xOR1hIbU5sRkVxLVNRMGdlUFdRNU12WGhabElBVVFlUktmY0xWYmh2TGZTOTJiODg4MVROYnRpOUwxbHAteVUzeVZZMGl1cVFuTGg2OS1TbnZLUVJVVnVTTVRfeVBaVWhOWFdidmk3dnl0YkRPMjYyMlNMZWhXUGlzdjNkZW9WYlZ4SlU1azN4TzBSY2xmLW5JcnVwV2t1NnE0UGt3ZnBpTENnN2hqZlBoNU1sQQ?oc=5) | LinkedIn |
 | 2026-12-17 | [Pharma stocks in focus: Zydus Life, Unichem and Glenmark on key regulatory and pipeline updates](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWDRhdnN1WER2MlREbXJVNmRVVmFtTjljZ1FocjNLUFZQUl9Ya3FYN3R1d0YzTzctU00yX0VnVllhV3BQd1JTQ05CQUg1ZmkwQ0laZk13b3RaanJzNEwzcXM5NUJxVUZHTzFHdVNBeC1NYlhHU19YZVBrQ0F0eWhsUFJ3ZUs5dm85aDIwa01aT2N4eGI1MlJNbnppcEtpdlYyRzVKZ0pHcFQzSjJ4Rm9jMXNSYy1EQ0tqaXV1WDF3OEl4aFJFdWdQeXpPMlBIQmJMemfSAdcBQVVfeXFMT0xqajQxczJEY3JqLXJvXzNNb01wV2J6a3R3RzJZODMtWjl1VGU4SHJWNzQteEp0TXA1UDRON3VMc1BnRDZiYkRQcWZMZHlCNmVmOFU4OXJpSG1oMkdZVmpEVE05MFJtWFROQWZDWE15bmlWOWZ2T1V1Z3B1ZlRkR0tPb1U3c3VrWDhyRWM1WkhGaGpwU3JWb3R0SzlYdktwZGg3VGNhQ2REdFhuTXJ4ZlBEeE93VENNS1dfTlRTdVprMnRQOTY5ZmNGRDBYanlSdklkckZjZ2M?oc=5) | CNBC TV18 |
 | 2026-12-17 | [Lupin launches India’s first low-emission inhaler, shares gain nearly 4%](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnk4MGdxOWpZVFlBR2JCNU5XTW90dkZ2V2NBR1FuZ2szenA5TUtxcjlOVERzZWJlNjhLUElITXFvWEY2dHB4cnNjeXNDamhLMnY5SnYxazBsNkZDNWl6MU5UMUhtSGpWOUhad1NkdlJFMXJzMjR1cDAwX3F0d1FXTVBKSGdfTldhbXlpaTBFYk5ER3pib2NuMXN1ZW9Ddk02MVRQUFdrU1ZmdGRyWkx5N01JWdIBuAFBVV95cUxNa0JfalNWdklsQWFjbVhuSEN2Ry1IRFZoYXpBT0Q1VEt5ZnRmN0lVaG1yVVAxd09rTmxYYm5OWXZTOXpkeGNYbWNMZFNEc2V0T3ZVTU92Z2pKMjhUMF9JMWRFTU1mdzgyV3UtZ3o3UDZfOE5RRXVDNUo0SElvaHFCMlJvMm5Wa2Vma280b3RlOEtrYk9GZHF1Snl4a29rOHI2SDFHcWlwOXhpbTZkSkwwQ2Q4elRjVlY3?oc=5) | CNBC TV18 |
