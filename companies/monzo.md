@@ -12,14 +12,14 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-20 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
 | 2026-12-18 | [Revolut UK Credit Cards Launch Challenges Monzo, N26, And Bunq](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEd4NUNlRFRsUFBxRG1BWXhaYU1MX0ZLSFlGZU8wT25SVXV0MG1lQTlWbTNTR0hqTlp1NUJKX20zU2U1T1laVVBGUFlNbXRieTZIYWZidnNDNGo5ZmdDTWM3QkRwV3MyYlBuMkxBTklYUXRQS0RoQnlldFIwaDMwdDdvb3Fob1UxWXE3X1V6VlpyQ2R6WEIteVpEcDVQVjB2QnY5ckRGaFhycWd1SGc?oc=5) | Crowdfund Insider |
 | 2026-12-18 | [Monzo Business Account Review: Plans, Fees and FX](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkNqc2lUcU5GeTc5dXBrU1N1Z0ZGMXRnaTE5SmxubGtIZklYbVprRTFnVnBpZ2pLbkd4b3hpa05DXzBWTEZUSW5fSU1CazFwbkd5XzFCem85ODJ3TDExZjQ2LVhWcXJJc2xJS3ptN3lDa3Y3RzlTcHlzY1M1SXc0aHdSZFF5YlpSRk5PTDFPUQ?oc=5) | WorldFirst |
 | 2026-12-17 | [Investing with Monzo Investments](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdmhaSndqWmxpRG8zQ1dwU0NpaUswMEpucDY5S2x5N0lpaGN6dEstZW5pR01pcnptbGk0MHctODRHXzh1RWJkVW1ObkNxQWw1NFljOTV2NEdCTUpaOXc?oc=5) | Investomania |
 | 2026-12-16 | [Slaughters and Latham team up on Monzo’s $500m raise](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHFaX013MFpMRTFIUnFvWmx3aDkxYUdCN0J4RGNXam5rV2h4SDVoVUQyNC1hOEY5cm1YM2hhRHZxUllfUmZpdnZKS1NZRnc0NXBqby1jbl85ZDJzNWRnOXBIZW52T1JYbU1zSno5djhCTF9PUE83MXlaTWM0U3EzX3paMm9Ed3pIemdCdkZydw?oc=5) | Non-Billable |
-| 2026-12-15 | [Monzo secures nearly $500m in fresh funding at $9.4bn valuation](https://news.google.com/rss/articles/CBMie0FVX3lxTE16bld2VDVackhWSm42dTRxUFJYLXVUSVZ0c1ozZTQ2ZzdDN2Qzd1R2QnY1NjJzS0lwazEwaHpITXJnaDkxRndtOGFEZ1JadVFkUHYyREVLenh4VFZDdmFXOWN3dVMtMTBnc0xjS3Y3YWdKbmFTLXRfWFIxQQ?oc=5) | Retail Banker International |
+| 2026-12-15 | [Monzo secures nearly $500m in fresh funding at $9.4bn valuation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3pLQWR3SHNnOVo3VndqVkoxZl9mZ2x4MGZQZ1RVVDJHSlh0RnJFYVI2bDVPREZwVnBycE9OUmlaTXlVZnRWNm1CZ0MxUGdXeDJIRldYT1d3V2E3bDdWRWM5c3ZtbFZzX1VRbW52RkJmVmhWZkxjVGJpUVV6cWZvUk1JUQ?oc=5) | Yahoo Finance |
 | 2026-12-15 | [Singapore's GIC backs Monzo in $500M funding round at $9.4B valuation](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUN1VTZJNzdRZVhMbVhwTmx2SEtPX3lFODdNUmpON2NWRjNVcExrUFBPTFVjcHUydlNEaGp4ckktWDRTSDBQcExHa0NrbXRBU2lDd1BuMU94U3VJSFdMajY1WEVKdmpIRlhRUk95NG9DazFHbS1uYmpRaFBNbkgySGZOQUpzX2hZczBldldWc0V4ckp0TVhBbXJYcGxzbkpQanpZdA?oc=5) | TNGlobal |
 | 2026-12-15 | [GIC backs Monzo’s European expansion in nearly $650m funding round](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRE56M2RMcFZpWTNZQk1Qal9oRUQ5SllFMk5JUWpzaDZWUGpNU0xpOGFyWDBvNXh1QnZaTEpCRmZ6ZklMOUh5dzlwTWFKX2lUWjBVMHRIX20wM0NSTzZjWTNYMzZzV1FtXy16T2tTblF5dlU3ZGdxNlpuX2xfWVcxcVpwOG9ERDVXN09wVTJYdHpaZw?oc=5) | Singapore Business Review |
+| 2026-12-15 | [Monzo Funding Round: A Powerful £378m Win at a £7.2bn Value](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qNzZOOWdvX3M5cFM0V1k4V3QxY1dteDRZSFE2VTd3Ym9Zc3RVSUhsanJqSk1wT2xSWWxCcnRuT0xkWXVSb0N2THNYT1dHdWJtTzNkSVFROGRGMmI4d0tLUGVhMWoxS3ls?oc=5) | Global Brands Magazine |
 
 ## 📰 Latest news (last 7 days)
 
