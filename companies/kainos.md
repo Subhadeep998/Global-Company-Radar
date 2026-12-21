@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-20.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-21.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-20 | [Know Your Mining Rights: Counsel Kainos Gwisai To Unpack Mining Law In New Series From Monday](https://news.google.com/rss/articles/CBMixgFBVV95cUxNa3pYa2dOcEZRUDJiUzJkWFpFOG11XzIycjV4WTh4S29keHBfSU9GY0E5bVZCT2E3X3M0MnBaa3RaMURMLVZQZXUycHZPMXdqUXZhMUMtdFVLT0cxMG1Ld2Q5XzhjcjJCVVFjaVhFa1dreE9wdTFwcV9FeF9aLTJOd3ZWdmktTVJzdTBOektQN3YyVy1mYXFwVVRyLThIc0IwRTctUjliMGhDR0xnNVd5dl9kNTc2eXE3U2xYeEJRVnEzTHdGRXc?oc=5) | ZimEye |
 | 2026-12-19 | [Live Kainos Group plc (KNOS/GBX) Technical Analysis](https://news.google.com/rss/articles/CBMib0FVX3lxTE1oeUhMd2RUSHlrRmhjRkNwaVJDLVZDT3BRZU51WFcwSEQxLWQxbFNRdHdiUHVZS3Nqc0ZQeU9sM1BXVmtoeFB2ZjgtYnNtM09sUE9wb2dnUnIzbUdDaEtNeGYyeGNXM1JkOG56T3diWQ?oc=5) | Traders Union |
 | 2026-12-16 | [Kainos Group plc (KNOS/GBX) Stock Price Prediction for 2027, 2030-2040](https://news.google.com/rss/articles/CBMiZEFVX3lxTE41dDMweTFzQTF5WHdTdTBnbkR0aDJaeTgzVmJUWi13ZjIxRFZLRG9kZTNBd0E3Z18yMlZ2ajBPMUVJVzdQVUo5czhsNGtQQ2lpUG8zY0dwekhBeFFvN2xvbVk5OUY?oc=5) | Traders Union |
 | 2026-12-15 | [Kainos Development’s Amaji 2 Condo Project In Squamish Placed Under Creditor Protection](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MNDdrb25rampMQ2RhZERRUDBoeGQ0YTRydDV4TFplSTVzSENCbXpZVmJTek1jWElFZTFuaG1MM1RwQ0NWRU1Tb0ZiTURNUVRPSjBmdlhHcFA2a3JnbjRPaUZIckdzejYz?oc=5) | Storeys |
