@@ -8,12 +8,12 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-21.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-22.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-21 | [Wise launches UAE multi-currency account after central bank approval](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSTJITVJTQ2xqb2RYSzFRbWhmMDVIZC1BZzZXdWcwWDNGY193eHNmWjItSUtJVDhjTlBRM3VHY3F3MVdpU3loR0RRUmdhci1xVGRlTVlYRUF3TFAwOXFxQktKSS1qNGc4YTFoTWpTTENIQ2VjUDhqcXdPeFQ2ZE9BMWg4NVhiZ01rbkRVTG9QTnlWNG5kTEtlaTVZSEU2M05Ba1VVT3h2dVdOOGs?oc=5) | Gulf Business |
 | 2026-12-18 | [WhatsApp’s new features could change how you chat, travel and stay safe online: Details](https://news.google.com/rss/articles/CBMixgFBVV95cUxONGlhM1kzQzR1aVVoNjdvNDBORE1SR0pDTF9QcnpjVjRxT1g0NG5OOWMwOGF0WkhuSUptaVRYZXU1SUxUdkJwV1RGZXAxTWlqX2ZaNmZmaDBDZGdfTE1fVnpGb2JraEkwaENYNGVyLTdqeVo4TENEeWx1YXdtQ1ZJWlBJNzNTVmE5cVhPdkxJSnhGWnFRbzQ4U1R5QnJWOVBqZlJkRnVJV0p0V0o4QnNzQ19hN1B4dzdTMHlzajdteWdISlJYcnc?oc=5) | Gulf Business |
-| 2026-12-08 | [Wise launches UAE multi-currency account after central bank approval](https://news.google.com/rss/articles/CBMirwFBVV95cUxONDYxRmMtZkd1SmxCenFCbjJPeEM0bWQwWksxdExuaVVtUTF1aVUtX3FySzVOSWxxUlplbG9QR3RPN3lHamFJMTFrd3lNUWtSMUdXLW9LN0Y1SGFMVHJ3ZzcyemZZTlo3OWljSEhtUlg1aDRiX29ULWc3Zl9ZUlFyaTFYQ1YwcjFEQzQxcjVQQjNYVjVtU0lOekNxU3UxU3M3SGsyYkRHVUV6aXR0dFdJ?oc=5) | Gulf Business |
 | 2026-12-08 | [Beyond oil, gold and trade: How India and the UAE can build a trillion-dollar economic powerhouse](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdUVXdFJ6ZFo1ZVd6NXZBZ3RxRUpLVjh2eUtiRjZiVkxvZzNpUmlfN2laa24xckNqWWpYa2xIX2RfYTJsRWRnbmNQcDFvbFJCeGhqZnhMd2FNbW4yUmQ3dFVMSC02VDFGT1RRNGpuenZWbktsdDFUMWkwZ1J2SlZvUmM3c3hmeXFBSC1DLXh4MlpKU3FGTlU0aGZ5ZnVrS3YzcGtoUEk2d0s4cnlGVjNZenA4YnVPNTZ4WjVSSDR5akFCTWpLbXpqYjZFZFFYS3BI?oc=5) | Gulf Business |
 | 2026-12-08 | [Dubai Crocodile Park drops exciting free-entry deal for children this December](https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1FRSUt0Nzc1c1lncnN3QndqZURtZFBLRkVKSDFrQ05PdjJsNV9ibUR6d29kZXFIUExweTNrUlJQWFV3MzdieUh2TzRrRE9tV0dMeF9qY3llT1Y5V2l2X0VxVWlxcV9NUGV2NThXRzhReFRJbTNZSnE4NE92LVFGcjNEUTQwTVU4YkMxTWRpYy14S01nSDQ4NkRNYTNCWWpPVWx4VEViaEd0Qmx2Qkl2NGhkS3NhODRYQmtlZUdXTQ?oc=5) | Gulf Business |
 | 2026-12-07 | [Fintech Wise looks to crowded Middle East payments market for growth](https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWtjSEQxc2Q0MjZmWm9JOVJsWm8yZ21oTy1lQnM4bmtoRWxHRkZCQjgxXzN6MGIwSEY3d21FV2VDcmhNYXY0R2N6XzRzNko5NkJCUmxqUGsycHpNSHdzWGRrTVBqRU9lUEpWNFpYRE1kZlJFNXV6QnF0TGFaTzZJdmNra3dhY3NXSHRUcDVhZ1Y4SDRPQUVCbmRhanBkd2hZcDd1QnJlYVJ4Rl9rRDVQVzZVRWVycGZtUUFNMEhHZ1FHaENLM1RR?oc=5) | The Business Times |
