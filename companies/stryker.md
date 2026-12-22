@@ -25,6 +25,8 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-22 | [Stryker, Match Group and more dividends 2026 • Vienna Stock Exchange](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2RoRk1JZDh4RWUwUVczd1BkOG43eUFmSkNqWWZEcmpVb2FTMHFybnJvVDZqUDkxeTRxSTJOR09PTEtyVkdJRjhnOG9rbmxidm5LY1N0enhpdlNaMTY1aF82VzlKZ3RlNThvODB2UUZwTjZMMGkzLV93N19CNUJ4c05yOERwcWQyNHI2R25faGF5bGpMN3Fkb3M1ZldyUGFuNkJvaFA1bEttbEpJWUk0ZmI1bk1fcE0yQ3hHZmxxWkI?oc=5) | Wiener Börse |
+| 2026-12-22 | [Fairview girls basketball topples Stryker, Coolman scores team-high 16](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUUxRVTdZRkVNMHlwZDEya3RSOUt4Sk9rc280Nk5VS2hwazJ2SFNWTng0Tmk0Sm5fMTB0M0tLNG9YLWNnVXh6d2ZfTlpZSFRKall3UFdrRDhNS3UxX0lwcU15TGw4QThoLXhRUEQ2RXNySHlJZmJQdHFsdGhQc19nTXJ2Q1V1WGd2QkRXbl9RZzd1WS1MWV9qN1VzYUdJM09ETU1KczFNRDlOelBYQTNvRFIwZXoxYWtCMF8zM0lGS3F3NDBwYUx1THJhdTdjNFFxaU92dUtkRmRkcjFKSU9KSUF6czFyOHJV?oc=5) | Bryan Times |
 | 2026-12-22 | [Everett Wilson "Smitty" Smith Obituary (2026) - Glendo, WY - Montgomery-Stryker Funeral Home](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmpuWVNKOEFMc0ctNTNMN3pRdVZ3R2dUNWJsV21WdTZ2dnFhbVJkRzFaYmpWdHEza2ZVY2V2V05SZzdJcXJ3LWxZWTd5Umw0eG9raGF2QWJJREl4dHBYejRJQUVrTlFsTlpFZ3pQbFkwcTFMbklBeDB5dkIzZzBabTZ3?oc=5) | Legacy \| Obituary |
 | 2026-12-22 | [Pat Stryker's Gulfstream G500 N56PW returns to Loveland after 6-hour flight](https://news.google.com/rss/articles/CBMibkFVX3lxTE5mbDhMNjV1SjRoZGY1MWMzbFRINFM0NG8zNG9xYzdEaU12TnVELV9hbFQxcUNFbmhPOW9KaUx5RzdBanUyYkJ2T0ZsYXZhNkNXVnhSMzB6cUZ5eHRlcXhFSmMzb3cxa21HeDR2QlJB?oc=5) | Celebplanes |
 | 2026-12-21 | [Stryker Receives FDA 510(k) Clearance for Amplified IVL System](https://news.google.com/rss/articles/CBMibEFVX3lxTE5rUWcwX0lJQWZQNVFfSDJtcWZMQkQ2U2x2ZXNCR2hkd3ExTXFWYVhtcHIzM2Z5WnEzUHFKREdUZTJjeVNrUG9Rbm03SG1KMG5laUVEeXgzMWt1VENSSHRsQWpkWEh4aHhYb3ZQcw?oc=5) | MedReps |
@@ -33,8 +35,6 @@
 | 2026-12-21 | [Stryker's Global 5000 returns to Kalamazoo from Casablanca after 8-hour Atlantic crossing](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mbi1PTHRsZHlFSDVjQzhOT3dyRzJPZ0FfbVFpeHFVNW5IR2I2bV82S0hGdGpiWlVIcXVwZzY4WWozUjVGa0hxRGhodWhRWGplS0lxRnkwcTdZUlVFY3I2REVsQUp6UVhq?oc=5) | Celebplanes |
 | 2026-12-21 | [Stryker Local Schools Golden Claw Award](https://news.google.com/rss/articles/CBMie0FVX3lxTE5NNF9YTUhGelBlNVVBVEw3Z2hHUDI5UUZpUVZSUVNXeTZmWGhYdjU5LWlRMjYxeDVPTDF0OHNuaHQydHVJN3BTM1psRmcxNHBEU1o4ZjcwRXBya1BBYVVMYTF4NEpSU1JBZnRGcjBfOGdvTGVJQm9IQTVtZw?oc=5) | The Village Reporter |
 | 2026-12-20 | [Regulatory roundup – December 2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ3pnUkc1NWo1UE1TM2FrRHREZjNVSFAwZ2Q4NW5Ob096alhCN2g1cUgzOFFPZ3ZUblpYUFpvN21jcnk3TFVUNklTZzFjeGxBSmtuQU4zV2k5YWRaSTBMOFQ0eFVFQnJyNkV3aHJVUFdqVVlwWWxndXF5RHlCOUNrNWNkLVJkbjg?oc=5) | Today's Medical Developments |
-| 2026-12-20 | [Bradley Stryker](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUHoyV00xZ1oxdUZOazdjTGN1QlR1R0hIeXNsR2JsTW94QUd5VXVTWXM1OWNnWnVtX3JYdy1jYi1Ma0IzMEZQNzluMElMZGtVbVF1c0I0S2VWc2lhcFRlQ2prRzF2ZXZzWGZnZnE1eWNCODEzYkpVSFVodk11UzhPQnk0WWRtZw?oc=5) | IMDb |
-| 2026-12-20 | [Stryker Corporation (SYK) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiYEFVX3lxTE02OVgxYzFkc0lkVHZIN2pJVzlIRUlTQ3NNcmphcjIycHkwVnRqUXNvWHBQOW1KclVCUjFtSWg2UDA1OHluMjUyV2F6UHBIVlRhTmJoc3J2TGNXd2RJV1NvdQ?oc=5) | Yahoo Finance UK |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

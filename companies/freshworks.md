@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-22 | [Hippo Video](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ULWVIbktYaHo3WGVZMklTLXdIUlNsNm83Q09iTFFyRmxQZVM5cEdmbFNYbS1pelVWNGRfaWVZNFFxd0ZSN2c?oc=5) | yespress.io |
 | 2026-12-22 | [FRSH Rejected at $10.88 Resistance](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTW02bEtFS2hQREt2Qm5Ta2ZOTVFJQnJFLTkwWVJqcnpjZ3NMX1k2dkp2aE93ZlJ3TU9qYVR3RTBDUGZPLTFOQkp6RGtDb0R3LXJhazhZaWx0SHBZRVd0eENQS0dGYUtqWnpqRm9MVkVaUXloQUxBNzhaZXlXQl82eXhDYURXcVg0UVByQWw5LTZCOWdYbW82Rmt4b0RCOEpMOXZVbHkydnBFcHE1X2JyRG1SU0R1OVJFVFBRaTR5b3lfekE2eC1RSW1qemQ?oc=5) | Stock Traders Daily |
 | 2026-12-21 | [Tom George Joins Freshworks As Director – Product Marketing](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmpmbGhVbUp0bnFiNUo4LTdFNGRYd3hRMUtmM0w3bXZVdHdPOWlfX3ptTF9pMzZsYndzWEdGeS15RGwwMldqR2ZZZnk5RDFULS0wRFI1OUh1emllZGxiNnQ3bUVsUTZHUkYwOXp0d2FvbHBucHZpeXdlYzJZU2toTURreGw4ZEQ1YUxfUkpWcXNiak5YVnBHN2wyUDhlWDcyN1g5UFlMVHc?oc=5) | BW Marketing World |
 | 2026-12-21 | [Freshworks appoints Tom George as Director - Product Marketing](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTgyemJCZmtHYU8zekQzRkZpbnBkTWZkcFZUcmxYU0o4Z05nU1d1LUVHNFdYcXZzeno1SUFSQ0dwTWJkSUNjajF3Yndyem9RRXNxbURuM0ltTDV6NmM5RzhvSFVZWGItZENnWTU0UUVPLTI3S2NCMkQtcklBbkk1QS1qVW1zbG00U2ZNZnZrMjRGQnRDNlo2ZmhWSG95QVNXc2NXRjNqOXdOMDBDUWJ2ZzU2Tm5JOWpueWY3bE10b21nUQ?oc=5) | Exchange4Media |
@@ -34,7 +35,6 @@
 | 2026-12-18 | [Freshworks officer Ryan Manning sells $364,785 in stock](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdzJlYUNBLUNUUk1ncHJMbDF5czhrZWt4Y1lHN080NG5IZG1TaTRzTWxwbkZackZocG5SOHV0dnU2OGxjcFB5Z1lEb25VeTFNYjFzTVEyWl9GX0tsV0pRYUhUMTFLWV9PQXpoRDhGdDhSdkhRcC1JS1c0YnVXRVdXbE5XXzZNZlcydnZoWTIza3M3VUJXclhEWkpaVmtvQ0ROcWNYRFRaUzkxMjZVb280cEItLU1Zb1hzTnc?oc=5) | Investing.com |
 | 2026-12-18 | [Freshworks (FRSH) Chief Product & Tech Officer Ryan Manning Sells](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSkViUWNWRDBQaE9EbUpzVzRYYU1OMmNTV09ZTFRWNTJRRFpWX1lDOUQ3M0VJMUY5NlJGWVI5Z3ZPU0FCNXM0Z1o5T1JFMmFuQktCb19vVUQ4eFRoR0FDSFoyMTFPTS1zLTZuSzJsM3gwLV9ma1FkT1lEeDlqMHRCTmVOSjk0Z2VXVl95eE5hOUU3VURZRHpoSnlqd0JDV3RCQWc?oc=5) | GuruFocus |
 | 2026-12-18 | [Freshworks Chief Product & Tech Officer Manning Sells Shares](https://news.google.com/rss/articles/CBMirAFBVV95cUxQXzFZX0NkaUpmVVdLR2puMm9qbEZEZS05MVJWamtTVVBmb3VIcVNqZ0wxRXJFS2wxM082OUg2YUtXUVVRRDNHTU50WmFWTUxhbHpQVWhPSEdrbkotRVd1b3BFd2IyazFMRjdqRFk1bFh6WEo4WUNzeGJOd3dzOHd5QTlnYVRhYmpRWlRxbVBrZjRnNTJOd3kxZDNuWHNfU1I3ZDFWZTRHdHNILWgw?oc=5) | StockTitan |
-| 2026-12-18 | [Freshworks Inc. (FRSH) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSkFsbTFyWjIxcFdudzJOOGZJQVh1VVRQbkVDSHQwS1otRkpEU0V5anhWTHp4UFZaTW1Oekx1Z0hyZjZ0VEt2MFhiY1hzWjdhQ19XWWNERzZTNjhGTU1MZHJRckZXVE1pVmd5STFwYnNqaF9oTlcwTUhaUXlIV1Vadml1MlU4a0owVk0tMXRwMXdaVWs?oc=5) | Yahoo! Finance Canada |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

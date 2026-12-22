@@ -18,7 +18,6 @@
 | 2026-12-08 | [Dubai Crocodile Park drops exciting free-entry deal for children this December](https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1FRSUt0Nzc1c1lncnN3QndqZURtZFBLRkVKSDFrQ05PdjJsNV9ibUR6d29kZXFIUExweTNrUlJQWFV3MzdieUh2TzRrRE9tV0dMeF9qY3llT1Y5V2l2X0VxVWlxcV9NUGV2NThXRzhReFRJbTNZSnE4NE92LVFGcjNEUTQwTVU4YkMxTWRpYy14S01nSDQ4NkRNYTNCWWpPVWx4VEViaEd0Qmx2Qkl2NGhkS3NhODRYQmtlZUdXTQ?oc=5) | Gulf Business |
 | 2026-12-07 | [Fintech Wise looks to crowded Middle East payments market for growth](https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWtjSEQxc2Q0MjZmWm9JOVJsWm8yZ21oTy1lQnM4bmtoRWxHRkZCQjgxXzN6MGIwSEY3d21FV2VDcmhNYXY0R2N6XzRzNko5NkJCUmxqUGsycHpNSHdzWGRrTVBqRU9lUEpWNFpYRE1kZlJFNXV6QnF0TGFaTzZJdmNra3dhY3NXSHRUcDVhZ1Y4SDRPQUVCbmRhanBkd2hZcDd1QnJlYVJ4Rl9rRDVQVzZVRWVycGZtUUFNMEhHZ1FHaENLM1RR?oc=5) | The Business Times |
 | 2026-12-03 | [Public Bank Loses Trademark Appeal Against Wise](https://news.google.com/rss/articles/CBMickFVX3lxTFBMcmZBVkxOdWlkb0Y1UmNBV0NobVBTcVl5MXV2WXJCWGZwbmthT0tvVERQY2dtYl8wbjVoMWtKVXEzTkNucWlMeFo5cUF4V3NiMnY3cUtWNEk4ZWh5c0pCOGtuT3k2QWhGOFBNY3RILTREUQ?oc=5) | Fintech News Malaysia |
-| 2026-11-24 | [Payoneer secures OCC preliminary conditional approval to form PAYO Digital Bank](https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTJNMkY1dXpjaHBJWjRLZXZKX2V2ZmlBbks3T0tmRmR6VUZUdEstM2QzNHdNODMtcVh2UC1qN2YzSlJrckVwcDhwbXNHOVFJczJFQXdodTIwcjNoWGIyMXlvY0NwaFVTQVB5MGIzQjA1NGtGNzlxaTNRZ1duTGNaQk0wbDZHZkJFS0hLeC1KUkkwblFyVnJnX0hDTFIzMkp0ZU0w?oc=5) | FinTech Futures |
 
 ## 📰 Latest news (last 7 days)
 
