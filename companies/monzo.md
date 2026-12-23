@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-23 | [Best Free Business Bank Account UK: The 2026 Guide](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0poTE4yYWxGVmZVWXFKazFPUmhWeU5oa3RYczFzaWI5MGJqaHI2VW5UdnNIbnVuelQydUtRTjM2N0p0bkd5V3d5S3lGUlMzaXJhTWJNZ3BFU1lreU5DOGxMeFRKdWxETUZYX3N1YksxT0lIUDJDSDFzem9MczU1SloyaFdINHFBSGNRQmktZUJUSlFzd2c?oc=5) | WorldFirst |
 | 2026-12-22 | [Which UK Banks Will Refund Your Money After a Cyberattack?](https://news.google.com/rss/articles/CBMiekFVX3lxTFB6dzlUZHM4RDhBdG9ER3hkOXdVQXpxNEUzMnk1WDN0cXl0X1ZKM2dFcUdlVTV3ZkFFREtrNFloZzNtNzZRVm9CR0h2T0RKUUVyRmxpVTVzSjRtbHEwWjZEVnJKWVRnWFFsY1hER2lHTDA3d3VScVhQd01B?oc=5) | fish4news.co.uk |
 | 2026-12-22 | [Wales cinema spending surges 198 per cent during Dunesday week](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmQzekJoS3hXUVpRZDVVWE9ZZTBHVFUySGZ3M09VcWVtQjVGNVdYOFE2VlR5ZmdNNmc1d2szeVdFdnUzYmFBVERTU2t6eTRfdXgxaEVEd1dlQnhDNk1Wbl8tb3BkVl9YMXJnM3BGbm5GZWYyeGs5cl8tdDVITUM0SmVyV1hNaGd3VkVmS2ZoX3kzZ3Z0ZHdRTFhR?oc=5) | South Wales Argus |
 | 2026-12-22 | [Dunesday sparks £1.4m cinema spending spree as 2026 emerges as a record year for film fans](https://news.google.com/rss/articles/CBMiX0FVX3lxTE83aVVTTHhkYzNVTFU0ZllZbUJhZmlHZGRjU1l1VWZsR2RNeWFiX1VfWjBKajFXWmRxbzJ1bndaNHo1OGQyelR0Vm00ejhkNmFJclMtVnVXak1JWWVlRnVR?oc=5) | ATV Today |
@@ -33,7 +34,6 @@
 | 2026-12-20 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
 | 2026-12-20 | [incident.io - Reliability After the Alarm](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuZmhfRm5HMTF5cFp6WFA2SHd5eE4tU2lQa21xVzB2U3AwM09LLUVxdHhfVUZnMk1QMEUtc3VYR3o4cEx5Smc?oc=5) | yespress.io |
 | 2026-12-19 | [Monzo raises $500M, PayPal weighs Zettle sale, Coinflow raises $42M](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNktHYWlzYUxmQkE2d2p1MVRqTkFrckpKWmxoZW5pck5kYkQtbk9JSmFHTjQ3TWR0NDZDbnMwbUo1M3pUSmptNXV4M0NpcVFkZEV0TWRVeEl2cE5MNDlaLUpmeURBbVhhWmFTVzBtZl92LVFjeHZCdXplSHg3V3dSY0tKVWpDMHFCNTRfeA?oc=5) | Axios |
-| 2026-12-19 | [Gemini read 9 private screens on my phone and exposed 5 pieces of sensitive data](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnQ1Y3pjUV9VUTJtQjZnUFpfN2hSampiVzRGSjR5NmllWWxLaDYwdVBfdk5rQml3TTl2UUh6WlZlOVBPUkMwQ1puNkxBUXN3OVFFV2g2THYtc1Nad1Y5cWNzY2tpaUxNNlRUYlhydGxneFB6blZjdVh3dUF0c0szWDl3b3JwLU14NURnTnZSN2E?oc=5) | Android Police |
 | 2026-12-19 | [British fintech Monzo fundraising with CVC Advent](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT3NxNHRxdDN6N0ROblRJdExMcXhQTGRkVnZkLXAxOWVtRmdIT0lEMV9HSW1Ydkpva21tMU1aX2ZJTzJxVkpyZ3B4RklZa1JHaXFYT3ZyTGFhSElKbGhxYWQxMkk2Szlrck5iMG82enhrM2M1dlZrd2MwVm5wMkRVWDZXXy1EaFNj?oc=5) | Startup Fortune |
 
 ---
