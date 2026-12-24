@@ -18,8 +18,8 @@
 | 2026-12-18 | [Monzo bags $500M, 1KOMMA5° takes EU to court, and meet Europe's new startup-led lobbying group](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXlqQ1doSkc3djhYbkxKWm0wczl4NUFzY1daSHBUNERVbkJ4NGJ2TC0xYnlUYmlOODJyMzRfWEZOUG9BX2NiQzBNSWFPODRHaXU2UGdqelNiZEJwTnpwdU5pRUhnMFdDV0JLbjZDdkh4aVptbC1MeW5nVlY2NTh0bUZSOGR1a2pqUXo0RzhXbTFSblFfcnRMX2FzRTY4RWJCR0JxbHZVcFJ6SXpZOXdxZDROcDkyM2d5VGc?oc=5) | Tech.eu |
 | 2026-12-18 | [Monzo Business Account Review: Plans, Fees and FX](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkNqc2lUcU5GeTc5dXBrU1N1Z0ZGMXRnaTE5SmxubGtIZklYbVprRTFnVnBpZ2pLbkd4b3hpa05DXzBWTEZUSW5fSU1CazFwbkd5XzFCem85ODJ3TDExZjQ2LVhWcXJJc2xJS3ptN3lDa3Y3RzlTcHlzY1M1SXc0aHdSZFF5YlpSRk5PTDFPUQ?oc=5) | WorldFirst |
 | 2026-12-18 | [Monzo Secures $500 Million as European Tech Funding Tops €1.8B](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHlOd2JNZUN1TUpjLXFjZ29KcnRKRmp2b3Ntb1VNVTd3cnJ5SDRHd0YtYjF1ZVR3cEh4ekFKblN0YkhEaFdkMmhwV3A0THItZ0tKd1dYQ212YktMOXppN3IxVHhiLW55MExFb0Fib0lCaGRqQXc5UVhfZEJNSDcteF9RTktuYjhmMUlmX3h0Vm1JQXhfSzdTeHp4dXc?oc=5) | n24.com.tr |
+| 2026-12-18 | [Revolut vs Monzo: Best Digital Bank for Business](https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkNST0FqX1p4aFY3NURGNndzNnZPYTFUY01RTXlSRU02RFdLUHk3ZFYyeER3RjdBdGU0MDRXTUhUVUVJT2hvUm5QSEhQbHZsd1Y4dUlGTXhTWF9GbGgyVVFpbzFrMmVyUFJGQmEyRHdPQWV4bWpWZXlCbmZ5bzRWbTlzeGM?oc=5) | WorldFirst |
 | 2026-12-17 | [Monzo and Google Cloud Build Real-Time Fraud Defence](https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTcxTFA1Y2IzQWRUNjZIdl83NEhzZ0gwb1VaSUxTVWt1Zzlad09WZzdoRE8xNm9kV2tLZUxLS2VzWHNRRVZ6ckFudVNYc2tWdXlJX1FoX2xoclV1NnBfNUdGUzZLeUNUNkU3dFBYS3MteXN0YXJTcE54MUIzMkdUNjYyTlNfMkx5RjAxcG9R?oc=5) | FinTech Magazine |
-| 2026-12-17 | [Investing with Monzo Investments](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YdmhaSndqWmxpRG8zQ1dwU0NpaUswMEpucDY5S2x5N0lpaGN6dEstZW5pR01pcnptbGk0MHctODRHXzh1RWJkVW1ObkNxQWw1NFljOTV2NEdCTUpaOXc?oc=5) | Investomania |
 
 ## 📰 Latest news (last 7 days)
 
@@ -33,8 +33,8 @@
 | 2026-12-22 | [Dunesday sparks £1.4m cinema spending spree as 2026 emerges as a record year for film fans](https://news.google.com/rss/articles/CBMiX0FVX3lxTE83aVVTTHhkYzNVTFU0ZllZbUJhZmlHZGRjU1l1VWZsR2RNeWFiX1VfWjBKajFXWmRxbzJ1bndaNHo1OGQyelR0Vm00ejhkNmFJclMtVnVXak1JWWVlRnVR?oc=5) | ATV Today |
 | 2026-12-21 | [Monzo Bank, Ltd. Stolen Credit Cards: 14,809 Recovered](https://news.google.com/rss/articles/CBMiekFVX3lxTE8tLWFuYVR2ZjNTai1KQ25UMDRvY1Jld0FVUFRmQkRxN1RJOHgzTmIySHJramtjMkJNaUpIdmJDR05DOUNDcWhvLXF5WlZ3YkhWV3NjdzlZNUF6ZzM2QnZmV0FJQlZpRmQ1dzRPdmZ4bWhjWkdURDhyZDVn?oc=5) | SOCRadar |
 | 2026-12-21 | [Stolen British Credit Cards: 214,715 Recovered](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DMFd3LUdxTXlsOWVUckZvUWJfX0RKaTExVmIwYVB4UW9xZkhVTjExTHBTU0d3SkVzczU3N09zQ3J0UkZtaWNPeEZTa3VWSEIxWF9JMkcxd1BrUnFOVmZNZE1lVVF3QQ?oc=5) | SOCRadar |
-| 2026-12-20 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
 | 2026-12-20 | [Monzo review: is it right for UK businesses?](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ScFJBZWFualhVNXZTRWkyUnR5T1BOc3luOHIzb2swSDBxTXU5SVdHbTBjOVNhQ09Zdk9YLUFxMjA2ZjFWdDZsbDFBNEUyNlktVnBtLUo2eVhqbWRMbjNWUnNvUTVnSW95OTNZZC10dzBnRlpaUXlyOQ?oc=5) | WorldFirst |
+| 2026-12-20 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
