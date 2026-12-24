@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-23.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-24.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,14 +25,14 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-23 | [Fortis Healthcare Ltd. Market Cap – NSE:FORTIS](https://news.google.com/rss/articles/CBMieEFVX3lxTE9sR01ESVZrVUxjZHNnYlNiTzJMaXh2X1hYUGIxd1V3anNjdmZmbDdHLW5hS0V0bWJUMS1HQ01nbjhRYi1kRF9UN0xjV0JvYVhtYkp1WGFpSHhDRUtCelVrWF9zenZYUUUtRGZjS29VS1ZOTENIbXY2eQ?oc=5) | TradingView |
 | 2026-12-23 | [Fortis Healthcare: Binding Pact With Manipal Health Prevented Fortis From Engaging With IHH](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONldXS0xyVXE5Q09sQkpyYUVrZE41R3FEQkRLcWVMSkJsVm5jaXpNZG9vWG5QdGFFUi1zaUZlT2dkRjg0cnYwY1Q3RFZPM1c0aFpkOV9VNzdwUXNlY3dULWs5clIwRGNzanprYlJ2QU0tV3EyMGlxa2piRUpEdGItYUJ6Y3dCRmdDT1k2NlVQOEl4R1IyQmw0bWc3dG52Z29ldGk0SERyWVpDWmFxYlR0V3hOaU9GOFMw?oc=5) | NDTV Profit |
 | 2026-12-23 | [ABH Healthcare Ltd Share Price Today,, ABH Share Price NSE, BSE](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWRKNl80TmEtMWRPT3ZOanVIbnZTYm0tcnloOTgzeVdRY0drRTNEUXlVRWctX2NDNFRJQUYtdE5GNDU0S1FJWlBuSkhicEhFR09kNnRmMk5rTmVHT1BzNjBUMzIwYWdXNy13MnBEdEhiNkF5ejVEUmUtQlJsTTFMeWF1dw?oc=5) | Business Today |
-| 2026-12-23 | [Nifty MidSmall Healthcare Live \| NSE Nifty MidSmall Healthcare Index Today - S&P CNX Nifty MidSmall Healthcare](https://news.google.com/rss/articles/CBMieEFVX3lxTE51eWFoUVRjODh4aEVDYlFMbmtKamhaVGpuT2RadUpMQUMxcUNfNWtYUHYzYm92QVZOSi1rbWcxWXYxTVU2dVdfeU4tT0FaQTh3U2ZsUlU1SzR3c1Y5M3lTaEJyT3QzbzZlSjAwQUo2LXhuaG10eExZUQ?oc=5) | The Economic Times |
+| 2026-12-23 | [Credent Connect N Care Ltd (CREDENT) Share Price](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUFIZkpEeGFRdEx0ckZxTUxRVTZyeGhqSjJBUW5kekpVeFh4SWlyVlJNNFdJUVBuUzdPcE9ydndtWW01bVJrYUVxSU5jT20teEhydzVXVVB3MnJaWGU2UHg5Q1VUaGZ4R200YVV0ZFhpR1VSTHJtSFBMbEFhOG5hVEhUcmZGWWtWWmNJcUVWYi10REU?oc=5) | Business Today |
 | 2026-12-22 | [Fortis Healthcare Trader Analysis \| StockIQ](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY21tZ21XQTVTZkNSY2NXOVdOM0hiTG5NemhYckdGeFQwYjZkUXJTSm9zRWVKeldtMTdqS2tvbUFoczFqaWhVWFUyc0tleUQxWVMta2tvRzNudFN0Rm5NTXpnVUJ2UHRhX2VNUTFuMUNrWU1tX1VjMXI5ay1EVGNiZ3ltZWJVblB0eElxSjAxQTQ?oc=5) | The Economic Times |
 | 2026-12-22 | [Fortis vs KIMS Share: Hospital Stocks Compared in Q2 FY27](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOampESnB1N19RQXlsYllwM0tGUHExMHkzTjFnLUprWjdXMGFlRXdnZlhVbWxJMmxxSEJfVHBPd3JJeEVpZThvSzlQTHZSWmFGeWdiZG5mNEcyaHppZ1JTcUdrZEpjbHpCUE5ET2tnenNPSzZnU3FFeGFZVFpLUTVCYXBpYmViREdhQkgwZEthTzQ2c1VlNWdaU21rR21xY1VfekREa0MxYTQ?oc=5) | Univest |
 | 2026-12-22 | [Fortis gets BSE nod for modifying terms of its ₹1,550 crore NCDs](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMjhhR2tZeTRjamNPQnA2aXZVZ3RxWERXaDd4dGxzMXlfUWhNSF82Uk9ramhjOFVnV2ZzR0ZyS2R4TllmRFVwYklNbzg2WnhzOVJWclprVC1KU1RBaEpBdTJlMFdGWEdsNDdhQ0hDMkh6SmhEQS1KYk4xYVN2SjdtMzVFcmFBU3Y2Z3EyQ1RNaV96VVZ4V09aQkw1dFRHMEkz?oc=5) | Medical Buyer |
 | 2026-12-22 | [Brokers Digest: Local Equities - Consumer, VSTECS Bhd, Sime Darby Bhd, IHH Healthcare Bhd](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XNXRxYk1fR29BZ29XT09jVGRkNDdRc09QUjhKbmRBSVdyS0NYZmxUNmc2ZWlneHEwS2lncWZFWmVqQUdMc1hmWUtHTFV0WDRV?oc=5) | The Edge Malaysia |
-| 2026-12-22 | [Credent Connect N Care Ltd (CREDENT) Share Price](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUFIZkpEeGFRdEx0ckZxTUxRVTZyeGhqSjJBUW5kekpVeFh4SWlyVlJNNFdJUVBuUzdPcE9ydndtWW01bVJrYUVxSU5jT20teEhydzVXVVB3MnJaWGU2UHg5Q1VUaGZ4R200YVV0ZFhpR1VSTHJtSFBMbEFhOG5hVEhUcmZGWWtWWmNJcUVWYi10REU?oc=5) | Business Today |
 | 2026-12-22 | [BEL, Morepen, EIL, IIFL Finance, Raymond, Fortis, Motilal, KRN, Pine Labs Share में क्या करें?](https://news.google.com/rss/articles/CBMiQkFVX3lxTFA4dEhUUWVVVXo3cmtvQ2Z0anZud3JzZlo0RXN3ZjJreGpUekR4X3VIQlJZQkJUeWxhdHp5YkotX2N1UQ?oc=5) | YouTube |
 | 2026-12-21 | [ABH Share Price Today - ABH HEALTHCARE LIMITED Stock Price Live NSE/BSE](https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDlySS1yVDFiT0UxdWhuRG5kQm9sVzVPaUd4bi1nVnBPbEQ5TFdmNndncWNWZUc3Tkx5azdUS0drcUNWTjhpdzBxbTBiUXEzMkRZOXRtM2xhTkViM1hyNDFqYWdoQ2l1Ti1OWWxWNkhOQzBLWGhxWFRB?oc=5) | Univest |
 
