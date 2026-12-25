@@ -13,7 +13,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-24.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -22,9 +22,9 @@
 | 2026-12-23 | [RELX PLC (LSE:REL): The December Turning Point Investors Cannot Ignore](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3RhZWphM1JSTGVCNmR1dDBLcTBpWlAzVGJrZ3p6Mm1HSS1HejdXRHo1QVJxZ21ncWdpMThDb3NPbjBCSU5nNjItblVNTVByU3U4b1dHanc1bWx3cmMteWszend3dDVqT3NSckdYOTh3bWF0eHN5bTYyMEZJdVVnSnptLVVqNEdzQU0xLTlvTmRnejVxRXJQSWxFUTRQMDBCMnBmNVd4WQ?oc=5) | kalkine.co.uk |
 | 2026-12-23 | [(RELX) Volatility Zones as Tactical Triggers](https://news.google.com/rss/articles/CBMivwFBVV95cUxONXQyMk50MVFid09fdmJncENYSzdsTENWQkJqRllXY1VyYTFocXlKOTF4U2hwS1Y0bUV5LXM2X21LZHM5UjVDckI1dGx4NHp6b285T3VwaHBOY2NwWDBodzdxRWNTYTk3NloyRzVMcmJHalU4QUtUTDlDQlZ6bFBhLTg4MnhXM18tRzhEVTdnOUhwYlltTk5MODZDcGRUVHBnZXgwT2t5NlhHX2pWNEVxY1dueUx3aUFpRXBBREhGWQ?oc=5) | Stock Traders Daily |
 | 2026-12-22 | [AEX Daily Analysis: Shell Catches the Chip Slide](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSjY5STRIbUF2N3RwSkRwam1STUstLW1Wa2hQeTZ5U0xORFp3R2ZramVaSExBeDdqTU9xR01iNE5qUnNtNnJFZFZiTHFZZEYyRXU3NUtCM3ByS052bGVWWVMxOTVTNXNFYWZWdnJabmRLWDZOdmc3eV9ub19VTFJhd25fTXpnVHpWd21yS3U1ejFGTGJhWWhURUVvOHlBenhxYUJ1UnF3?oc=5) | AktienCheck.de |
+| 2026-12-22 | [RELX (LSE:REL) - Stock Analysis](https://news.google.com/rss/articles/CBMie0FVX3lxTE9FTS1mbWVLVXFic1pHMlNVTGhzRDB4b01JTVhlYmdoN1RmODUyenVrc0JNajQ5Y0lUUVlkU3FwU1JsR1A1ZXJ2bFE4Z0RXWV9YMG9zaXZOVkpXOXFleV83Y0tWS1RfY2N5Tzd0eHFTY3E5TGtOS19mSEYwYw?oc=5) | Simply Wall St |
+| 2026-12-22 | [Pearson PLC Share Price - PSON, RNS News, Articles, Quotes, & Charts (LON:PSON)](https://news.google.com/rss/articles/CBMibkFVX3lxTE9pNmd2X24zVExudHlRdUdTUng3NEQyaHFxazB2bk5iMUJVUWMzSWZFSWd1WW4zdmFVUHFDWUdBd0w4NGxQS2tmY3lpYVJWdTdLZmFOSE5QQ2MtaEVNY3dDdVJ1dXpaaU1Oc28xUTdR?oc=5) | Proactive financial news |
 | 2026-12-22 | [RELX (LSE:REL) Launches A Fresh Non-Discretionary Capital Return Ahead Of Results](https://news.google.com/rss/articles/CBMixgFBVV95cUxOTHlfWW4zM3I5ZjctdDlqUHF2M2dOUFdQdTl3QVdIa2czVGREYlVQU1FHNzJBWk9xZDlZakxxajZRakNSLWtVcHMyNUtsSXVyMmZ3YmFnZmxCLVpWbDZMczVpYTIzaDRRdWdDeTI1bWV1WGhEX0c0WmpUaHRoOF9QdkE1UkRLbHZDU183Z0JQTmppc1dNR040WGEza20wOFVYV2lWektfakNnLWFySTczWTZ3ZEJzVUl5YjZsOE5tWF9RcVdaN1E?oc=5) | Kalkine Media |
-| 2026-12-22 | [PARK CIRCLE Co's RELX PLC(RELX) Holding History](https://news.google.com/rss/articles/CBMickFVX3lxTE9lWmZRTVRSWFloeWFVRkFyQlNqRTRKVDR3MGVDSEdtc3Y0QkdndmpmVmhvcE9jMFYzN3hQSHdfWUpmUW53RjFPbUVyRGh1dHE2b0RPblVmQWRHcjd4Y3h2SHZaVm83YWRmcXRZOEpmaHEzZw?oc=5) | GuruFocus |
-| 2026-12-22 | [RELX shares gain more than 2% in London trade](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qeGRBOXg4TmdGZ1lHTUd4WG1kX2JlZVZHZk1WcWVCby03Yy1JTkZUSS1YQ042cS13OUl5UC0zZ0dxUnpuU29oaGVaTDNDODNyQjBTMzVLT3VEREFDWkdab0F3?oc=5) | 재경일보 |
 
 ## 📰 Latest news (last 7 days)
 

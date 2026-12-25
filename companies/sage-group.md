@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-24.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -17,14 +17,15 @@
 | 2026-12-22 | [Folhamatic é uma marca do Grupo IOB](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZd3FWN1RJdXRvemJvMmJPSmVOazNsN25rLW9DMUdZRl9Ya00wUVJuWV9SVUhMTkNMS2tWM3ZEQXltR1pjNTQ0V0lUUHdpRXVkVlc3eGQ4ZXlyMkdNYzhpY3NCMA?oc=5) | yespress.io |
 | 2026-12-22 | [24 Seven Acquires Ursus In 15th Acquisition To Expand West Coast Technology Staffing](https://news.google.com/rss/articles/CBMipwFBVV95cUxOc0ZzQ0Iwby1IcEtvd3NUdHFJYUo1ZDVXc1VPa3dRdFRGbUc1UGtLLUd0UHJMNDZmUVEwRW04aEktXzRwOGZydG9JMG1sTU1iZ0FxMDlpYmVyeGxBbkJ2ejYzWWs2c1QyYWFfSVJ5VlJPZ3g0ZmpwbE1RLTFlNk10ajZVRlpUbC02QjFNdlpWdVU3blRNa3JMaHBpbW9MOVFaemVuVmdnRQ?oc=5) | Pulse 2.0 |
 | 2026-12-21 | [Sage Group (LSE:SGE) Sets The Tone For UK Software Ahead Of Christmas](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFFCMW40eTU3Uk5OTE82aEZ6ajgyVm1pTGdIVG9EUld2REFxZWc5MHFBRmFzaWdVUmN3OUo2UF9XSkhNV0ZlcmJSd3VJcUFIOXR0blNieDJsZU1UdGoxbkxsNFQ4cDFoM0JvREdMWXhsVndENlg2UUhMeDF0QUNMcHVxU2hwczJGTm1NUWRTSDF4eG13dmFBOFlkWUZLejY2bHRUMDhkaFl5b0Zza21jQjVB?oc=5) | Kalkine Media |
-| 2026-12-21 | [11% growth, 8% more dividend: Sage Group (LSE:SGE) posts fastest revenue rise since 2018](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdLSldsY0Jxai1xWHVWVG1reFBCMTdHUDY5UllqeHd4M0toNTk4T3IzSUk1X3VmUXFfaUdERGxXZV9tYWZOVGo1YnNuaU9CdmpSdmE0QmFwOTNid2FXc0JkLUx6aW55aTBUOFM3MGV3M09jSEU1VGJ3bS1wZXRJSG9VZmpBQVhDLU05VmFVd1RRRFBfTUljaGRTZWVoWURuTjhORWJiSG1aUWQyUEJpeWVsY2RjSndqR2xF?oc=5) | kalkine.co.uk |
 | 2026-12-20 | [Is Sage Group (LSE:SGE) Reasonable Or Stretched On Cash Flow?](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb2UyYzQtcnRCVGxnV09ydzJlWnc3Ty02V3E5dGZQaUkyZVBic25QM2p6anZXa3I0QVI4eFlpWUNMbjBsQnFjaTlfS2xZS1A0NUFzeVpTLU5HYjc3VlBwX0w3dzl3VkhCdDFCODRLT0QwdzNGVmRJY3h1X00tSU1XdHNSU055dVB2NTJLZ2NneE53TjkxUGJEVnJFN05HSlN2X3ZVMUZUaENRZlRjWEg4V2wzdEdfZU1iQm1OSUFrdGxRbEhOMVR2bdIBzgFBVV95cUxOekpFWlhBYndOWXZGakMxMm9OYVhxd0xzelhhVlozemtsLWVISVdidmFYR25NWDZnY0dmdVF1Mm1MRnFmVDhrbC16Tml0Y3c0VkoxdXRNME5OUUgxUThWYlg1TXJkbm82eUdlNWdVbFdHQmFkU21PVUthM01RYlo3MVpoQURfYUpUS0U3UGJVNFN5R0ZicGtySzNsOVdIS2VTSzNvd01kVjVaMkg3eTBiZGxPWC1LNHB6WUNnZDhyQ2dTcEhLZExqbGtZdXBDZw?oc=5) | Simply Wall St |
 | 2026-12-17 | [The Fashion and Beauty Deals That Defined 2026](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlg1OWVLN3BsWVR6MllKVm5kZUptNnlKTkh4WWF6RGJUQmxyUU5UcHlTaDlCMkVzWGt2aE5ud05BWnJyRXBIVUZELXRCWlZxV3BvWTZnS0ZCUnpDMlhjSFNIb1RFeFhUbWdwZXR5d1NjNkJhNnVDZlJwQTRyQkZMdkZ3?oc=5) | Vogue |
+| 2026-12-11 | [Julie Knight-Ludvigson - Chief Marketing Officer, Smart Communications](https://news.google.com/rss/articles/CBMiVEFVX3lxTE55UU1tYjdCSm10ZEFRVHFBSXJXU0xvOFNnNWMxZGNNelR3SHRITFB6MXFOTVZMakd5YWlrcDVlTVNIQm9sVnZkVExrdndQQUplZkxtRg?oc=5) | yespress.io |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-24 | [THE SAGE GROUP PLC (YY31) Bond Price and Quote](https://news.google.com/rss/articles/CBMif0FVX3lxTE1JanBPYTNZWnJveWNCQ1BoT1RkSHd3emR0Nm9kRlNpcEZmX1JzNWc1TnlDUEp0M3J0Zzh2bEhFWnJQWEVzbmJSNWhHckE0Nld2MEVBY3ozc29lel92VFVydmtTS0FYWVpmOEc0WnRNRGluNUJJcHZrMjc3d2w2M2s?oc=5) | London Stock Exchange |
 | 2026-12-23 | [Q3 2026 Sage Group PLC Trading Statement Call Transcript](https://news.google.com/rss/articles/CBMibEFVX3lxTE9NWDVjaGVpZ3Y0QTFmQ0RQeHZhcXV6YnFiV2RBUi1tc2EtbkJaMGwxbDIxTVRGYzBkUzB2UUp0eXdLcWpYQWlUWVdMVUk3ajVkVjRLOWlVcFBTeGJnYnlmS1ZkNzFaaW80WG5fZQ?oc=5) | GuruFocus |
 | 2026-12-23 | [Sage Group in Focus: Can Recurring Digital Revenue Sustain the Growth Story?](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWmF3eVBWQnUtUjNCazN2bC1aVW14ZF92SnlCNTM5YmswbDJPYnFSVFR2ZWdYOTNYd2VXQWVuVWpLQmU3OGtGeC1icG5TaVBVd2tuMF84VkZIUFEyaW1pcHcxVTFZV1VtekpxcHEwaUZPRjdBeHpaTGJvblh0dUVNMFJ4c19pSTVLTEZ4czBlakJ5ZnFqTGhnNTYwaE05TDlQZloxOTk2LU5XYUR6OW1hdjN3?oc=5) | kalkine.co.uk |
 | 2026-12-23 | [Sage Group (LSE:SGE) Climbs Near FTSE 100 Yearly Highs As AI Uptake Lifts Growth](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeTdERDhPUVZKME41VnBFaXNtanZhazFEaUZBdmdyd0JEWVNibzJpM1RSWWFjc0ZoVVlQOTZrUFNjMXVEbTVCS1dab0pBZThrdTE1QWd6bnB6cjdqTWhWMEJFbTM4N080OFFqSkdGSGJyZ0xVMGY3WV9Ub1lYQXV1ZkpDYUpWYk9ITE1Lc01VZlVOVzZoNDZZaDFDQ3N4RGNvY2V6V3d2X0l4NzlVcDg2YWZjcmlxN0k5RUlQSzZHa2k?oc=5) | Kalkine Media |
@@ -34,7 +35,6 @@
 | 2026-12-22 | [Folhamatic é uma marca do Grupo IOB](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZd3FWN1RJdXRvemJvMmJPSmVOazNsN25rLW9DMUdZRl9Ya00wUVJuWV9SVUhMTkNMS2tWM3ZEQXltR1pjNTQ0V0lUUHdpRXVkVlc3eGQ4ZXlyMkdNYzhpY3NCMA?oc=5) | yespress.io |
 | 2026-12-21 | [Sage Group (LSE:SGE) Sets The Tone For UK Software Ahead Of Christmas](https://news.google.com/rss/articles/CBMisgFBVV95cUxOeFFCMW40eTU3Uk5OTE82aEZ6ajgyVm1pTGdIVG9EUld2REFxZWc5MHFBRmFzaWdVUmN3OUo2UF9XSkhNV0ZlcmJSd3VJcUFIOXR0blNieDJsZU1UdGoxbkxsNFQ4cDFoM0JvREdMWXhsVndENlg2UUhMeDF0QUNMcHVxU2hwczJGTm1NUWRTSDF4eG13dmFBOFlkWUZLejY2bHRUMDhkaFl5b0Zza21jQjVB?oc=5) | Kalkine Media |
 | 2026-12-21 | [11% growth, 8% more dividend: Sage Group (LSE:SGE) posts fastest revenue rise since 2018](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdLSldsY0Jxai1xWHVWVG1reFBCMTdHUDY5UllqeHd4M0toNTk4T3IzSUk1X3VmUXFfaUdERGxXZV9tYWZOVGo1YnNuaU9CdmpSdmE0QmFwOTNid2FXc0JkLUx6aW55aTBUOFM3MGV3M09jSEU1VGJ3bS1wZXRJSG9VZmpBQVhDLU05VmFVd1RRRFBfTUljaGRTZWVoWURuTjhORWJiSG1aUWQyUEJpeWVsY2RjSndqR2xF?oc=5) | kalkine.co.uk |
-| 2026-12-20 | [Is Sage Group (LSE:SGE) Reasonable Or Stretched On Cash Flow?](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb2UyYzQtcnRCVGxnV09ydzJlWnc3Ty02V3E5dGZQaUkyZVBic25QM2p6anZXa3I0QVI4eFlpWUNMbjBsQnFjaTlfS2xZS1A0NUFzeVpTLU5HYjc3VlBwX0w3dzl3VkhCdDFCODRLT0QwdzNGVmRJY3h1X00tSU1XdHNSU055dVB2NTJLZ2NneE53TjkxUGJEVnJFN05HSlN2X3ZVMUZUaENRZlRjWEg4V2wzdEdfZU1iQm1OSUFrdGxRbEhOMVR2bdIBzgFBVV95cUxOekpFWlhBYndOWXZGakMxMm9OYVhxd0xzelhhVlozemtsLWVISVdidmFYR25NWDZnY0dmdVF1Mm1MRnFmVDhrbC16Tml0Y3c0VkoxdXRNME5OUUgxUThWYlg1TXJkbm82eUdlNWdVbFdHQmFkU21PVUthM01RYlo3MVpoQURfYUpUS0U3UGJVNFN5R0ZicGtySzNsOVdIS2VTSzNvd01kVjVaMkg3eTBiZGxPWC1LNHB6WUNnZDhyQ2dTcEhLZExqbGtZdXBDZw?oc=5) | Simply Wall St |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
