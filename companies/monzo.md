@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -31,8 +31,8 @@
 | 2026-12-24 | [Orange earmarks €50m for startups in Africa and the Middle East](https://news.google.com/rss/articles/CBMif0FVX3lxTE14SnlLU0lHOWZwSXJIQ1czVF9pWlp4c01Gby03WHJkV0R2WGVVY1dtTVRRRHBubzQ0Z0t5YVlqaVlTSjVkUVJ2enUyVDZNcEZ0RlBiZUhKRTZQQ0VxNEpGYWFrR2hTOTlGZDNiZEJXdmJmVDA5R2ZHZVJwWnVXMWs?oc=5) | Africa Private Equity News |
 | 2026-12-24 | [Anabel Martin Monzo Obituary (1941-2026) \| Houston, TX](https://news.google.com/rss/articles/CBMie0FVX3lxTE5BNWZpOUpncG1QdE1LbFl4ZkZKSWR6cHVZZ3FLaW5lRndsYzZ0bjUwLTMwanctNW1SU1JOdG1iemdPdUtUZ0t4SFVkQWVvMmgwOEgtRnNBbGpGS1FvY3B1WGNsRzdfQ0FnMUdpZ0RIXzFYcUNaZlk4VEdJOA?oc=5) | Echovita |
 | 2026-12-23 | [Nu Holdings stock analysis: time to buy a growth company at bargain prices?](https://news.google.com/rss/articles/CBMiygFBVV95cUxNY0RiTGVudE5MdVd5U3U4ZGlwZkpMZEhQU0RfbGtrdVJlLVdrNUx1VzFRdmFUZzhiRzVsWUFjQ2xCMVhoTkVCNnNOaFlrd05xM1VaR0txdXFPQy01LUJXVGVwUkwtM0lqdjVzN2w1NVlLRmJyTEdOZ01yZ0dXQ1dXMDJkeGFMeDdxUWRKdHYtRnpCRjRlNHhTN0N4U0I5OG84bDdOUG9OUUpCR19sLWtlQ0I2VW1ybHZlMXhIZ21xNVRzSXBYS0VYRmZR?oc=5) | TradingView |
-| 2026-12-23 | [Best Free Business Bank Account UK: The 2026 Guide](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0poTE4yYWxGVmZVWXFKazFPUmhWeU5oa3RYczFzaWI5MGJqaHI2VW5UdnNIbnVuelQydUtRTjM2N0p0bkd5V3d5S3lGUlMzaXJhTWJNZ3BFU1lreU5DOGxMeFRKdWxETUZYX3N1YksxT0lIUDJDSDFzem9MczU1SloyaFdINHFBSGNRQmktZUJUSlFzd2c?oc=5) | WorldFirst |
 | 2026-12-22 | [Which UK Banks Will Refund Your Money After a Cyberattack?](https://news.google.com/rss/articles/CBMiekFVX3lxTFB6dzlUZHM4RDhBdG9ER3hkOXdVQXpxNEUzMnk1WDN0cXl0X1ZKM2dFcUdlVTV3ZkFFREtrNFloZzNtNzZRVm9CR0h2T0RKUUVyRmxpVTVzSjRtbHEwWjZEVnJKWVRnWFFsY1hER2lHTDA3d3VScVhQd01B?oc=5) | fish4news.co.uk |
+| 2026-12-22 | [Best Free Business Bank Account UK: The 2026 Guide](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0poTE4yYWxGVmZVWXFKazFPUmhWeU5oa3RYczFzaWI5MGJqaHI2VW5UdnNIbnVuelQydUtRTjM2N0p0bkd5V3d5S3lGUlMzaXJhTWJNZ3BFU1lreU5DOGxMeFRKdWxETUZYX3N1YksxT0lIUDJDSDFzem9MczU1SloyaFdINHFBSGNRQmktZUJUSlFzd2c?oc=5) | WorldFirst |
 | 2026-12-22 | [Wales cinema spending surges 198 per cent during Dunesday week](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmQzekJoS3hXUVpRZDVVWE9ZZTBHVFUySGZ3M09VcWVtQjVGNVdYOFE2VlR5ZmdNNmc1d2szeVdFdnUzYmFBVERTU2t6eTRfdXgxaEVEd1dlQnhDNk1Wbl8tb3BkVl9YMXJnM3BGbm5GZWYyeGs5cl8tdDVITUM0SmVyV1hNaGd3VkVmS2ZoX3kzZ3Z0ZHdRTFhR?oc=5) | South Wales Argus |
 | 2026-12-22 | [Dunesday sparks £1.4m cinema spending spree as 2026 emerges as a record year for film fans](https://news.google.com/rss/articles/CBMiX0FVX3lxTE83aVVTTHhkYzNVTFU0ZllZbUJhZmlHZGRjU1l1VWZsR2RNeWFiX1VfWjBKajFXWmRxbzJ1bndaNHo1OGQyelR0Vm00ejhkNmFJclMtVnVXak1JWWVlRnVR?oc=5) | ATV Today |
 

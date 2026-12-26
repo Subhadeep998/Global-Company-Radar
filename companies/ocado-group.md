@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -27,8 +27,8 @@
 |:--|:--|:--|
 | 2026-12-24 | [What Early Ocado Group (LSE:OCDO) Buyers Saw](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQnBfa3EyeG1BU3VDOG5mZzhFdVBZWC1rdlg1TVphcEpiTHU0TjFuMEpOaWpSdE1oX2lyd09LR1Z3M0hBaG1vb1k4UGJXTzdTbThkemVBYTJRcjZFUi1qVkpyRUZkUnY0NEp5TUFVMlUzRjZnaVNFT3RxclZ0QUlSSGhLWGlGdTZRcmlaQUJMV0lhcjZkdXc?oc=5) | Yahoo Finance |
 | 2026-12-24 | [Pigs in Blankets, Baileys, Smoked Salmon, and Yule Log among Ocado and M&S customers' festive favourites](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZkN0THU1c0JpN2laTnoycmo4YnFPdkpVajBiNHU3b3AtOXZISVlHeHlQa3lVODRTcXducUNNY0lCNW9XVkJTclB5cFdnc1F5UDVVckdkUnZlLWQzYlZPX2FvU3lnZVAzYTRYbnFXUzFWTVNud1ZuWE1pS2hTLWxjUUlJbkkwWVVxMExkMmlrTThoX0dTczhOWHd2dFo2QVBYMzVmSFg4NDBiWWpXcnVwSzdyamhPQldsQmUybUl6dV82TnlyWjhuT0pjSWtud284Unl5ZjZsR3hHNlJKVUQ1amt5Qm01dw?oc=5) | Retail Technology Innovation Hub |
+| 2026-12-24 | [Ocado Group rallies Thursday, outperforms market](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOTJkR3E0RWctaEE0cmJ2TDNDeEdreE9Sd0JaTGhpYmt0WUp6Nm1xSU5hU0treXNoeTg4eHk0Z2xUMTNxcmpWSEMzQWJUdXhCLXJrZXdJaWZtdVE3QjlrRU9aeWdzdWtBRkM0V1JJMDR4U1hncWRrODh2b1JfSF84TEpWVG9pRTMzdFVZYXZacU1zUGVZc0tsekZMMGRQRi05N1JOdmZKZHp0VGNnUmVndG5ZcmNGQkVuSm5QblhoT1FyYmc?oc=5) | MarketWatch |
 | 2026-12-23 | [Ocado Group plc (OCDO.L) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GdUFuUFNFNXd1emVvZjV6TERMRFBiZDJKbThWbjFlbWlpZjZmS3llUENyckU0bC1WTUFtWGZFVjhzSGxOSS1fM2t5QjdkUkhoYlNTeA?oc=5) | Yahoo! Finance Canada |
-| 2026-12-23 | [Ocado Group (LSE:OCDO): The Outlook Question Moving Into 2027](https://news.google.com/rss/articles/CBMimwFBVV95cUxQT29tQlFYVFNJVFdTT1RRd2p2RWZ0aVlmdEdZZ3I2SnhQQmFvdHRRazI4RlMyQ29xRzk4VlQ1OEpXanFLTkg3UlFvOTJwbTFqRFRSbmFQdk04ZWRRV3JGS0RsVE5qaGFYWjBfb3NDX2V6X0JkZjN0M2hQaFp6bFExczY2NUg5N2pMbEJyLU10UEVveEJtYW11WE5iWQ?oc=5) | kalkine.co.uk |
 | 2026-12-22 | [Ocado Group PLC Market Cap – LSE:OCDO](https://news.google.com/rss/articles/CBMidkFVX3lxTE9RQ1k0ZlZTNG1Tb3pfM2Nzdl93eXN6SVZHYzRnOHc1d2JBeGVTR21zeTUxeFdKcEMzcTU5V185clA1alg2NU96SjhISnd6RFRKWElSTnllTU1OQVFsb2ZyYkpORWlJV2JKNW00VTNLQng4bC1yU3c?oc=5) | TradingView |
 | 2026-12-22 | [Ocado Group slips Tuesday, underperforms market](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWE9GZERCcktRWTZCMlBTeWZ5X09uZVlGRktxT3podFNsdi1JeHN4bld2UzdaV1lWUlYzb0dwbU9uLXptdEl5Vm1Oei11am9kNElUaGZEUVFETm96blNyV2lIWC05djZNV3F6bGxhQmw3N3BvNHFPbjZoNmd5bDRpaTZoeldWaG8xOXNyTjBIX2xMZnY2aTZ6U0puRGRLZzYzN2M0RDhWNUsydw?oc=5) | MarketWatch |
 | 2026-12-20 | [Is Marks And Spencer Group (LSE:MKS) Undervalued After Its Ocado Retail Reset?](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZXdkOGc5U2V5QWd6NUNwa0Z6S1FCZ20xUTItNXBwNGl4UkZqY3hxc0o3emdpLXBkdlJJVGdxSmpmdXRFNXc3Ym5wQ2VmZWdJeXNUQ2hCSXFYNnJJYm91aGJ5cTBHQzE2cnZ4MnhOd09DOV9TOW1vOWVNbDJiZ2lDTklxLUxLRXNycllVUHdBSDZieXlCX0R2YkpYMUd6cVlJNUlzVmxEWGx1OURncVR2MmRPcDM3NzdwbVAwWkR5NjROQUVQT09mdm50SG95dmQyaENsWmRTZzdxVW9uWk12OGE4eFkxMDUyQ2hB0gHwAUFVX3lxTE9lLUR1ZXdYUTNlbmVSVzNIS3ZqdE03OVRpSFBNcEppMldKMTZaWmVrVmFDQlF2YTJZNEt2RXJ3YTYySmx4Qm9kZkpCTnFoV3RqUWtjUC1mQmREZ1JTME9VNndSOFR2U1hpR0FvSmZmbnE2bm1YLXRtSnVLZm5tVUdUdnctVm9hZE5aMDRDdEpMblV5UzVnOVZOVG9rNmJwY25kU2tQcS1HX0NWcHRoUVRpLTV5VWc2MF9PeXREOVZfYnh3SERLdzFwS2hWcTFJMkxZTThJdFZ2LTdCMlBVLVpWSVk1d0FRUm1ydnNXdkNaNg?oc=5) | Simply Wall St |

@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,8 +30,8 @@
 | 2026-12-23 | [ConvaTec Share News (CTEC)](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR2I5WWNpREtsLTRSV2ZtMmtKZWxLN0pCbHFoX1ZqQmo0SDVGeEh4d0RZN2pqX3BGcEZUWHpBcXhsU2VLUE1qVm8wRk9IMnhwSU9Cd0FybXNBOFJON2hPcTV4SFpicWk1dmthbHhkMFNvWm9YVl9OS3BwQVBSM2c2Zkg1Sk0xQlJvakRrdXI2ZE1GMmFWaDM4cFZrOGhIbFQ0UWNuSlRTSGRUX25kbk5GRFFxS2lPWWM3UlNSWWN0SUhOekFNSGk3VDlvSEJsQTc4?oc=5) | London South East |
 | 2026-12-22 | [Convatec Data Breach Exposes Health and Financial Information](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RS2hRVV9lSzhaeU13dm55Q3RoYW4xSjNnTjJFTXFWaUZJTHJQclZjNVpiZm9zWEJfX0VlQm9FNXVHT1FIMS15cWZxYUQyRVNFcGk2OFJWX3dBRmg0WWQxRU5QeFEydw?oc=5) | Claim Depot |
 | 2026-12-22 | [Convatec Data Breach Lawsuit Investigation](https://news.google.com/rss/articles/CBMidkFVX3lxTFBtWEtJQXZLSV9aQnZHeGUyb2dHTHVNMGVTQTh0SnBra2JRbTdSd2Rrd3FXeWUyS2FqWTdFZDFqVXJwQkJhY2pTeG1weU1hNjIwYkJEY0RxZU44QTl1R1dIZnZTWjdVMWZfd0pQaGRyX2xHbFRZbFE?oc=5) | Claim Depot |
-| 2026-12-21 | [Convatec Group PLC (HAM:2CV) Valuation: Fairly Valued](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wODN4MXBpd0lrZW1PeF9aTmpBcjlIY1pCSXllZngzZnFQRHdHRE9tYTViRHBFSEZWLU1tczhaMXpLOGQtUEZTdGhidzcyelFBNHNQOGQxLURvb0NzaUE?oc=5) | GuruFocus |
 | 2026-12-21 | [Convatec Group Plc (CNVVY) Seasonal returns chart](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRW9oX2VRVnlNT1pyQlpyUmtIaGt5dkZ4QnJBYm5XcTViRVlJZlh0MXFzT2E1UXNzb3JqY3FZMlJBUG1rV3N1WnJRYkFuMURkZkZVeWtndEYtdG91UDBaZFYzOA?oc=5) | Yahoo Finance UK |
+| 2026-12-21 | [Convatec Group PLC (HAM:2CV) Valuation: Fairly Valued](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wODN4MXBpd0lrZW1PeF9aTmpBcjlIY1pCSXllZngzZnFQRHdHRE9tYTViRHBFSEZWLU1tczhaMXpLOGQtUEZTdGhidzcyelFBNHNQOGQxLURvb0NzaUE?oc=5) | GuruFocus |
 | 2026-12-21 | [The Present-Market Narrative Around Convatec Group (LSE:CTEC)](https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzhzTVNVTmN3Q3hBZWVpeUVyU09ZS2xhWnNzZHNRWGJOazRfb0staUg2cDR1Si1zakhkX0ZLbkQtbUM4LUhIcnFVVzZOU0M1akxQemZwNy1Tc01vR016NkxRNDBobEVEOFdSV2FZVjJOSG03bGs5b2lsc19HYmNzdk1TZmdXRnJjcEZkVlJFdEtweEdxclBoNmNCODBjaXlQTmE4RURBUQ?oc=5) | Kalkine Media |
 | 2026-12-21 | [Convatec (LSE:CTEC) Upgrades Its 2026 Revenue View With a FTSE 100 Payout Ratio Above 120%](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORFNvSXFhTVBYYTVxbmlMOVZ4Z3VieGMyZk9xOEp3NV9RUnRoUHV3WjJQeWdKckh3QkdLd1ltdVlZUFRWZWFna1QwWnFPbW1SRVRxYnBXRFlpQXVselFRNHU0VzZwWmJBQ0Q4blhOYW1HcWQ0ZjBSY3pYbDRkWG13WUhmUTRnS2oxbGdBSm1CSjFNS0dFSjlXTWFFelpNYWdvQW5rUlhRYkc4clNwOC1DRUtsNjFDNlQxSS04Qk43Tmo1VXRiUFZVRg?oc=5) | kalkine.co.uk |
 | 2026-12-21 | [Convatec Group PLC Stock Warning Signs \| HAM:2CV](https://news.google.com/rss/articles/CBMib0FVX3lxTFA4VUtqZmFXb1E4bjlMZk1qVWVxakJzNXpBV3pwRy1od3ZQMUltSkxRS0Q3ZFVyVmNlRktNSi0yTEp0dDhuN1BicEg1MDJuWGpZUTg4NDdVYTFaamN0TzYwd0JWNFpvalBQQ0EyRC05UQ?oc=5) | GuruFocus |

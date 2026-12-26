@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,7 +25,6 @@
 |:--|:--|:--|
 | 2026-12-21 | [Stocks to watch today: SBI, IndiGo, Aditya Birla Real Estate and more in focus](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFdtXzg0Umhzbm12VXlqTC1teXF4YW9nc3VVbTg2M3lERTNmQXlYZHJnZTQwM2RFRjFINTE3eTlBZDIwaEg4aEhYS3RXYmMxYmg0UG05cE9hODVZNnNSZ2J5VDlNbWNkTFZ5LTFsQnVMQXQ2bzdxenk5TXFicWhTWEpIZGJJYXlkTnotMzktSkpTNG5MaDRJTGJMUXVSX0NVeFVDWDE1aTF3bmh2QnBqbW1EMWlkTlhJMGJkWGs4emdxVTlr0gHKAUFVX3lxTFBJdFJJWTFzRTlfNmY4V1g1MnptZ2NwNmtkZU5wbi0zZEZoSldPNThKSVJNSUFHUVBJbEpZM2J1MHVmcWxEanBhN0ZfNkY0N3FQamgwaS13ZTBPMHJKbXJyOVFlWG9HX2ktTkhjMU81LU0tcTJ1MnNVcEluZFlsQjJSY3VxMGlhTHBaTEE3cEhjRU5tVU9iNTJ3VVZCZ0xRV3dISmFoSWt2Z3dMSmg5N1RiN0lZX3d4blNTRW80OWRJOHlNRUhCaVBoVVE?oc=5) | News9live |
 | 2026-12-20 | [Tata Memorial Hospital doctors dial back claim of papaya leaf boosting platelet count](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYjUtM2VuYVphQTBUT2tRc0VqVVkyYnI1TEhXTk5tOEZwY1BjZi1SdFU3SGlCTmZkbW4zY1B2QlBwOF9QeXlObFlLRTN4elBUbm1URkFXTVotZ3J1WGM2Q3hWU3Q3d20wcGJWOVNvLXdRbXljZFpoeGdNUzBGOE93NFRuVTBLWEFoNlJuZU83UUtXZlZTdng5S2ZGTm9SWVJ6UjdKN3pUSlNwZDlfSGNaVk9zY1VBdUktMHhfeU9NRzFlMVJ0QmZpQXJUMmxFVzNidjI3cnVNNGxjM016bXJYMTQ2T2pfQ1hPajgxMHA1cjPSAfYBQVVfeXFMT1diLVY1RzBIbXNBbWoxOEh5bTZUdURidFdITE1vLWhQMGxrMDFNTzZxT05KWmNxYVN3WVNPYUdSWEtabDRyd21fZ2lUdWhYS2s1YUJhSHJsWW5wei1saXRGa0VCT2lINmwzaUYxS290am1PMUdsUU9Da3Nyb2JXTlZXOG5HVldJVEFmMlBnZ3hQVXA4ajBEU21EWlpNbEZvTHprN0JfU05hZ05lUW81WnZNLUlLYlEyblRaVEhCQVVhTkVDdHFRSm5qUmIxQUFWckxMRGc0aDJtdjhEbVFVT2VaYUxmeG5IRVZPZkdRQWZ0UXJqSEhB?oc=5) | The Times of India |
-| 2026-12-18 | [Lupin to sell Brazilian subsidiary MedQuímica to Biolab after 11 years](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSXZuWWp5el9qWTZfY1pDTktjc1BOdjhWbGhlVWxiTm1nbXEwMzM1UVdOb19FS0ZsVW12bFZMT0lzUGpMemJ0YXZPUW01WDlZczVMNWhvdVNQclVWbWU0UGhHMEdiQkxkVDJZMFV4VEttRE1mMno0dU4zUDR4X21GX2JPQUw4d01HdURjR2JZUkNmQ2JJVXRmRFg5OGd0S3JQNGNiZWxiUzM2Y25oOW9McHVCNTNwbXJSVGRpTUdtc2lQQmNfR1R6cV9NYlZaZnBFVzRHT2F30gHbAUFVX3lxTE9oeDI1eUk1LXBSNEJJU3ZiTmpCWVIyRGJyek1FWjRZaHJJVkV5bVdJdElRbmk3cjhiNGd3eUY1M25BN19kUVRFYnpVMmFWclVNeURXVXk3Q0RfaEZyUnhScWhMbXVxd3JXVXVpTjNXdHB6cV9xY3JJWVhaWTVBMXNXNlp5QWZXdWRkMVN3SjZuNERkemxRZi1qVExtM18wRVlXQzd3TnNWdUdSYmRnVHFVZ3hzZ24zV01KQ2VhbDkxMFpQUnBNNFBaT3lHQWhTajNSMkF4SnRNR2NZQQ?oc=5) | Business Standard |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

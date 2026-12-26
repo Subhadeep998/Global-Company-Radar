@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-25.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -26,6 +26,7 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-23 | [IT Industry News & Trends](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OU05oMUs4bVJHend0dFMxTzhjdFNFYmh0engzX0JTczlVUUZEUXZuNTZONkhpanJ5LVR1c3pWanJoZGJRb3hEeDh4RXBNR05uYnVyUU1rU3ZEZUNoTUNn?oc=5) | IT Brew |
+| 2026-12-23 | [📣 Boston Sales & Marketing Jobs with Multiple High-Paying Roles](https://news.google.com/rss/articles/CBMiywFBVV95cUxONWo5VDRWN2FMR0FTamliODZzaXRRQzNTTHNya0JzbTBGbzFiNFByN0tkLXZfcm5PbDhOZ0Q1TjdSSDdFY292OVM2amtiZE9uM0l0T1gyODhGZW5XNXA4VTR1TDA3SFB3Y2RHQWo5QlF6N2xfTWJXZHBJRjNHeTJqWDFoRHRHMVdoSWJmTHcxTlgzZTlkRDhLWFhxejZaN1ZfeE9pazlyN1dnbzNFN21SUUUtV1B6ZjZuSnkzZjMwSUs4S3pseFpRZC1mSQ?oc=5) | NewsBreak: Local News & Alerts |
 | 2026-12-22 | [Former Darktrace CEO joins InsurTech CFC](https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5) | BusinessCloud |
 | 2026-12-21 | [Hackers are on the offensive. And the sporting world is taking precautions](https://news.google.com/rss/articles/CBMiswFBVV95cUxQOHFBVEJPQUp1X05FT2JFSjMyWjhmZ0JhT0ZWOTZKZlFLMkV3LWp3LUNsQTV2V0tBTlRzNGJld2x6SU5IUzFLRV9ibl93WHhueTAzaVBKa1hTci1Yektqa0VRYTY1LTcwR3VlejBUVEFhangwajFGOGNmdGFpb2RGb0U4SzQtVVpiWFJQQjZtYUFncTEtYTVfNGVQd0dIV0VBYW9RYnRKc0xrck1BSnhTUEQ2TQ?oc=5) | Il Foglio |
 
