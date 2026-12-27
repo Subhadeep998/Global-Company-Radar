@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -26,6 +26,7 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-24 | [Kainos Group plc (KNOS.L) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiVEFVX3lxTE85eWFqV2hjelZEUUhhSnVneTNrQzA2V2hPSHl4dHVIdFhkRklGZlBHWm1fV3ZSM3UyZ3doUlpHVDlMVGw1NHNDS1oxd3hsZG81ai00dw?oc=5) | Yahoo Finance UK |
+| 2026-12-24 | [Kainos Group plc (KNOS.L) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PMU9icmpGdlFxNTF1Z0ZZTHRzQkhzNllqd2d3VzJXRGRoYW4tYTdUbVkydU9fUXpWNDRaR192X3dST2MwM3l5S2hQdDZOQ21sUV9MQQ?oc=5) | Yahoo! Finance Canada |
 | 2026-12-24 | [Institutional Reform, Arbitral Independence and Procedural Fairness: Reflections on Asia ADR Week 2026](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZnJ6dHJScTVFWGIyX19JNU5xZFdJYlgzaFFvT0ZudTlCbWFHX1dLTkZ2WmxNUUM1V0lmc0RueGZSc0VXckJyNksxcHdDWGtXY2VaUEI4elZfQVlKejFoa2pjQ0hBcmRqcy15M242bGlLQVlWeWs4YW8yVGNRdVNSVGtPQzNlRkkyS2JUSXhYVWZzSkFfcE5SLW9hN2hJR296d2hKWHYxT2ltLU95YVhoWFdsaVlqRmNwX0pkb0k0YlRmbWRCSkdXWWNxc180UVBlZ3ljelA4VE1ya2JfUDIyMDBsdFAzeDRBQlYw?oc=5) | Wolters Kluwer |
 | 2026-12-24 | ["Bwana ainuliwe": Victor Maestro announces Australian concert in January 2027](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZW9EUTJqX0hTaVhDblZrYnVGbHhKTmRNMGpSNkdQMzVOenJobi12dWtGR0RmclM5VmgwOUZOQ0tNcU1zSEdIcU45bFJETlFmOG5OcG5aSFhMdDkwbF9NWGNia3RMNEFkTDUxSGtOdFFoUzk5QlZZckV3Vi05SkxHNndITjVnUy1yNUVxckxpWEpjOE45S0MyMlF0TXJmR0l1VGpTWHRlY2tQUGRfdDRwaEVXaU9tLUNIUWc?oc=5) | Tuko News |
 | 2026-12-23 | [KAINOS MEDICINE INC. Market Cap – KRX:284620](https://news.google.com/rss/articles/CBMieEFVX3lxTFBTVGJsRHJucTF6bzQ0MUx4WjMtTEpMN3VFalRpN0RGWDh0VmRIcUhuellWenhYdmFCYy1aRkpQX0NqeTVIdVAtRGxqUERmcG5kZ0d6cS1mcWYtd1JneWl4QnRTZGZWVHFCN3hNamFMOWRZbjRycEVkaw?oc=5) | TradingView |

@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-26.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-27.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -16,10 +16,10 @@
 | 2026-12-23 | [SafetyWing vs Bupa Global: International Private Medical Insurance Compared](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ET0l2OXphYkJkOHljLWRuQkg4bFo4NlFNOGpHQ2VidlVLejVnV0NZZDR4SFNlSktJVEYtbk1MT0pIMjVibERtbjFrZnU0UE5adElWbkFZM0xBTFVkcnlIT3lZdTJVQQ?oc=5) | Justin Plus Lauren |
 | 2026-12-21 | [Invest+in+niva+bupa](https://news.google.com/rss/articles/CBMic0FVX3lxTFBZc1ZIN2J6YTlBdlE0ZlI4ZXlUcldPN1RnakY0cG5zLTh3SVZIVmFoLXlFMS1RRGhkLWM1emhiazB1bGk5aGtGa2FYUmhCdEthcG5sd3NYRWNmT1JrTmtrRkt2dXl2T0dSQ2JFblA5QlRGbzA?oc=5) | bfsi.economictimes.indiatimes.com |
 | 2026-12-21 | [4 ‘Buy’ recommendations by Ambit Capital with 13% to 39% upside](https://news.google.com/rss/articles/CBMirAFBVV95cUxNY1NtMEZpYWdqdFF1Nzk3WV9KQzNOekVhd1FGWnpNakUxVEZaeVRoVV9MV0JlcXB2WU5PdnhsLXMyZ0cwNEVyMVV4WVEzNnJWd2JsQUdIcHQxSkxxdG9WYXRZY3VJQXNxdGxVRzRTb0VGOGF4M3J1UXdCYkpzZ1JPMEFDWFpLUTBxNEY3NzU2TWZ0SlM1cHVUYi1zZXIzV2l0RG5VWk1TSlV3NFpZ0gGzAUFVX3lxTE1aeXlybVZEMUFKNUd6ZDBSdjFmUEI5LThQMHZBU2JlanhNS2ZIdlZUenZpT1Qwb2h0QnN6U0hWVzh6QWtIVFdaRjRTbk0xRG1pZDVLUWppVXZGd3g0UG5QdGhuTVJmSTFrNTFiUWdSZlBiMmdlZ1ZpX1lHNkVYNmNtdlBETDdFQWJPQ3dnbXNZUnotdk5KQS1WakpzYUt5eHE1SWxBNTBLX3hNSlNXUzVKdF9v?oc=5) | The Financial Express |
+| 2026-12-18 | [Bupa Arabia gets approval to sell Saudi visit visa insurance](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVlkajJhZ1kwOVZVOVpURWs0OU9RbGRweXJoQWxHeVVQY1U1YlRiU1NyZlljOTQ0ODRUUloyWWlVY2djSjBLeDVIZkJDMERnbFdpeFhVdlFPbzdxZ1RHZWt6NUhCckNCMkVWTlJ5emZMRXBYem16SHhYcVVVeFpLRUx2YkVYWWZWV3lNSUljUQ?oc=5) | https://houseofsaud.com/ |
 | 2026-12-18 | [Vitality launches patient outcomes pilot across private healthcare](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHp6bl8zb1RVY3FuNWF5SnVCRjFja3dLZW5qOF9OcjJCMlpWTUQ1ckp0eEJIWFN3cVpic2lOUGlDamRlVUVLM2g2RTNYei1meWdPZnpkRGNqVEZlb3JOaHpKb1VreHE2NDB4bUFPT1pKRjlfVHkteThsYUZiRFlvdGFaWUpScnZfbUY1V2tJS3RIMGFGaFpYUEhWckJaNGNJQXBHOE5B0gGrAUFVX3lxTE5Pa0VscXQzQ2VmTzl4MThYLWxsMVdzQm5oNUNyc3gzS0MtcjlrOEFvN0pSc3d3RjdDN2hUSW52c09PLXoxeXV5dlJkb0tyNllLTzJkUFNGWEhiOUpVS0pINnlpM3ROOVBfcEhubU5oSkdxeV9mUmF0OEY5SkRQRzBmd091UFJWV1BzbEpnYVVFOWtwbjdCS2RoZllPaFFDbzhTVmpPckJ2dWQtaw?oc=5) | Health & Protection |
 | 2026-12-18 | [Where does capital see the money in aged care?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY005QnBtcUVXcGpzS3hReEFETi1pVy1fTzd2T1dDTGM0OXVTQ2N6NElPTVpiQUQ3cTdkcVBQTUp6bHVnVzc5YkU3ZDFNZVpQSkFXTzhPNl9MbTNqaE5HVnNpOGt5eE9ZYkpNZjBBVDIwZlRBaVh2bE52NHB6Xy1STlRrdWZHcDBP?oc=5) | The Weekly Source |
 | 2026-12-18 | [Regis Healthcare stock linked to reported Bupa home bids](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZWhZME1wcGJUNFdBZTlEVXNQQ0NhMm0ybDdUVGc3MnRDU1V1VldJNVJkVGdvZHhsVlprYlFmTjFoNmRuNEFzMUszTDRxT3daQU5lcDZsaEZRUHQwaXdDVXFfcmdTVnNzdXdGWVZ4U0stZUlhdGN2MzRQd1VUeVZlY2xxWEozOWxVRGVEWWMzeDVlMGd1NkUybERFX1dHTXdReE1WWjZGRTBseV9vSkRaMFlJN2kyUQ?oc=5) | AD HOC NEWS |
-| 2026-12-17 | [From steps to trees](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iUWdmM0JGOVE0b3lDRlVMbnE4VHlKQWNCWkVWVXR0UkNhc21iR1A4dXNhVi1wVmR2ZjhFci1QbklsOGFTS3BVLWtzbWpRVTZ3SXprWGNsTGgyMzFMVVprT0p3?oc=5) | Stuff |
 
 ## 📰 Latest news (last 7 days)
 
