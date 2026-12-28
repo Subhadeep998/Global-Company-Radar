@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-27.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,6 +25,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-27 | [Gémo, MisterFly, an Airbus subsidiary: their Freshdesk customer service software hacked](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkVETEl2UVVCblAyQS1yRFo1LVFNckNpMWdkZmJzVVdSUXhQUklZcGdlY0VEbzFtQ0ZmSlFSb3Z3dVl2bHNHNDdRTWxFVlMxQ3R0eUlpdXJMUUpZUVR4bnN6QTBvdk5aaS02aVlJLUhHeExiVFQxNVFFYVpORzVuUHI4SW56WldxSjZXR1l6NXBYWWNMemItbw?oc=5) | French Breaches |
 | 2026-12-25 | [Freshworks Inc. (FRSH) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tT1dZa2VDRGJjdDlUZ3h1b3hIUXgzMzM1VW5lVlFPQXZFU3dOVEl5a1JndzRsUk9hUFkxTElSOWFOcUZyYU5YVzctVkhfWGU0aEE?oc=5) | Yahoo Finance UK |
 | 2026-12-24 | [Is Freshworks (FRSH) Stock Reasonable Given Its Earnings Today?](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTJTYmVFdWNFZkxvTG5SWDQ5ZWZLdzFFeXhsV01nbmZoeGt6V0pkSTh1Q3NBY0lNckZYalVpY3FXQlFSNFU4M1RuLUJjRHVuN3luaWF3b2dzYUxPeE5pamxaSk8wNTdra3l0b0N4VF90MW5sLW5XSmFVczRGWWY2bXBEeF81eWxITUtFZlpDN3E5dGZvM3dtRUREMUNaMEpIbEN6NWVn?oc=5) | Yahoo Finance |
 | 2026-12-24 | [Freshworks Inc. (FRSH) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWczc2JBMVA4YkVqZy1yV2k3SVJJWVJ4b3loVTg3N2s2bE41M2ctbWdERGVNNHJsVVNnZThwSTFEeGNXeVFGVDBmMUJNcWJ1T2RoR1JxRmh6dlB3c3NlZXpmTmpoNDZWTzVQZVMyS3dxaFB3RkZMQzAyRU5yMW12aE0wLWtxRkI5NVBwa1JzZw?oc=5) | Yahoo Finance |
@@ -34,7 +35,6 @@
 | 2026-12-23 | [Freshworks Inc. (FRSH) Stock Forecasts](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXJLb0duSVlrSWdUU194OUl6SDZ3Zk9IUWpBNFhrQkRxd3d4eGJHX1hNTlhBQ3JZQnBzVTN6VTRMQXFyeTdzaW1XZU15QzNOVzMtNmxmVW1DTDZVQ2lJMFB2czhOOWthSDRZSVhoWVlBX1FDZVhHTDBsRE5jZDkyUTZuLW9wZzFxVzN1V0VROWcyTTQ5?oc=5) | Yahoo! Finance Canada |
 | 2026-12-22 | [Could Freshworks (NASDAQ:FRSH) Be Up 2.77% After Slipping Below Its 200-Day Line?](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmdoTEg1eHRRSzN3Ml9QTjRuS08zMHUyUEVoSDFnNmZMTTFRbUt5TzVLVXdxQzRxNm9SanpoclR5M1ZzVkN2RE55eVBEN21GMlFwdTFQbG85TFJJT19Nd19nMGZDSjAzZm03UnNEWjViUWw4TkhwenpkcjZQWXVNLW9lSE5IeV9rLUoyVlhWRVNKTkIxdUFjdnJOcFl1VldDQW5lNTBqcktuaktuOUZIMVpmQWY?oc=5) | Kalkine |
 | 2026-12-22 | [Could Share Buybacks Help KE Holdings (NYSE:BEKE), Freshworks (NASDAQ:FRSH) and BJ's Wholesale (NYSE:BJ) Keep Climbing?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaHlXRUR3TkZHX0lfTUc1T2ltd1hXVDNMUmU0Y0l3LTh1TTBFX3R0RlVVRTI4bS1YTzdxSWRJQmFGR1hIdHJpXzlzWnpkN2FQWWpJaHBhZjlUa3VTRklQNHVyanl5dnA3bkgtWlZZR1JPQkJKQ3VQLXVCOTlEbEFfR3Q4M3FsOUFxY2hyVEYwdU0wQW55QmhuY1ZjMm1oM3RDN0JSbFpjS3hoYTJSbThtRHVQVWJwUUFRbk1tci1sS3l0Z25scVJHclY0aHZBWk9hUXo2QVRrYw?oc=5) | kalkine.ca |
-| 2026-12-22 | [Can Buybacks Keep KE Holdings (NYSE:BEKE), Freshworks (NASDAQ:FRSH) and BJ's Wholesale (NYSE:BJ) Moving Higher?](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVWluUkpMY1ZySXBnQnE4RUw3Y2RyX2hzTkNESy1sSlhTdzRvMWozTjNWLTZVaDZwUW5wSjYzM1FpMVE0X0ZCT0ZsdUFPMWFSMW0xYlU5eHk4NER5NHZKZkFQdFhIdk1RZUFULW1zMDVsamt4RjdzVURJRXh6cURmTEJieDJxUFNteEZDODRTalhoY3Q3X3dKT2JrT21sQUFqR1FZclBRQWxFc1JVcUpBTThZUkdYX091VFRiV0ZqNTlHbm9xZk9BMjJ5M2U0UQ?oc=5) | kalkine.com |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

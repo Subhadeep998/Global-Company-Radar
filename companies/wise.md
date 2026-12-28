@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-27.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -23,9 +23,7 @@
 
 ## 📰 Latest news (last 7 days)
 
-| Date | Headline | Source |
-|:--|:--|:--|
-| 2026-12-20 | [Beyond the ‘zero-fee’ illusion: How hidden remittance costs quietly tax our ‘bagong bayani’](https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVZIVUl2UGxmdEwxaDBteG9zSkRoVzJfd1dQRTVyd0oyUW5QeV9WZHhTX1ROSVg4ZjhiWFRqR2RfZjdDVkVMZGRKZ1lLLVhpRHdzYTRvYXhYQkp6dV9XbkN6MU01YkZ0RXdaVHduT2dSRnA0eGcxV3hhTFVBTmtmUjY2QzBvQ3lEZzVocmdTdG92TmYwUTl4UXF0Y05LbEsxb3ZRX1dpQ1BNeEVrRXBtZEtzNnFsdw?oc=5) | Manila Bulletin |
+_No major coverage this week — or the feed populates on the next daily run._
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

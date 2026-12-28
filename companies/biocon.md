@@ -8,11 +8,11 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-27.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-26 | [Top 14 Pharma Stocks To Buy In India December 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5) | Samco |
+| 2026-12-27 | [Top 14 Pharma Stocks To Buy In India December 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5) | Samco |
 | 2026-12-24 | [Biocon Share Price](https://news.google.com/rss/articles/CBMiY0FVX3lxTE10QW5TTVZ2ZWF2MG5faHZpbjFGc2tSdjBRbmlyYVQ1RGo3WDlqYVZEd1I5bUZCSEN6QlBic3pOdmhWWkpuckxoZG5vanlOUzZtZzRxcUNWMTRMZURNSm8wdHRqVQ?oc=5) | Upstox |
 | 2026-12-24 | [Pharma sector stocks today, December 24: Biocon falls 1.46%, Lupin drops 1.30%, Indoco Remedies gains 2.31%](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYmNkX3BCYzFMSllfUEJfWHkwSkxGTUZXVk5Ia0dZZ2FaMmNRaURXazI4SW1Za0dpUEg5eGVSQkFIM3c2TmNXdXhWTzI1dFJxdFFJM0lsVkJ4b1Nhdm1YMG9yZUdHT3FOOFk4TjJ6RDk0S0hDU2ppYWNWb2RYdEMweC1qeVBmLXpGY1I5YVhLaDlaQm5PUjdPelUwM21hQjhiY0N0VWV5aU1IQkFuNThQbmphU1FtTzcyc3c2LWtIMkNHTGV2b3JxSXExNmVFaEFSWWoxLTk1X3RQaXRORnJNSHRqdw?oc=5) | Business Upturn |
 | 2026-12-22 | [Biocon Ltd. Downgraded to Sell Amid Weak Financials and Technical Setbacks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYkNFVHJISWwxMjJ3UEF1Y0xlWXdwYTVmaUNGT3F5UXdZYmMyZ0FHMkFkc0FtR2YwWXJJbkQwZHE3bF9GQlZCbVZ2X256YndLel80aUtlNXdqYUR3S3lnbnFoTDNQZEhVMloxamNLdTdhUmk1Q0FVdExYOFItQkhmM1NwckxwWi1OMlJkdjlJMXRZNE9UODZpZ0FIT005YjVYSUxRSGZCcE9Ta1JOTmdoY2dwamtUU1pRNkpRYjNKVUFIV21wQnlhR0hwUlFXQk0y?oc=5) | MarketsMojo |

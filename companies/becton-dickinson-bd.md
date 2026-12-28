@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-27.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,14 +25,14 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-24 | [Becton, Dickinson and Company (BDX) Stock forecasts](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTHl5MHpMQ09nYVQtajFMMkp3aGl5M0MySnd3RTdqLW1Qa0pjNjRadEMxZ080QTczZXBoQUdUT1ZpRnZ1aE9ldWpnd2xpZ1lTQWdENVRFcE1VLUxtNU1CT3JPWWVsTndPcTJPX2NITHhET0xHbE1TZW4yVnZacmVQTDJ2Y3FzQWlqVURYXw?oc=5) | Yahoo Finance UK |
+| 2026-12-27 | [3 Health Care Dividend Stocks That Don’t Depend on Blockbuster Drugs](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnBFMVlPYlcwVVpKc3BhN1BOLTA4REk5ejRRam40cWRGd3BwVm5OdTExWFRsZnYxRkVnQjhDSXlrMXN0WVhtZHNubTRlbXFnbUJmQlJrSlk4Y2pGMEt4dUlsdm5yNnVMMXR6Y0ZPeGdaZDJvMzRJb3ctOExJVExhOFU0N1AzYzlDMVNvWWdLSmdZTmJJd2NFMi1jTTZkZ09GM2VSSEd4cm4wd0VDU2RVcQ?oc=5) | 24/7 Wall St. |
 | 2026-12-24 | [Becton, Dickinson and Company (BDX) Stock Forecast & Price Prediction 2026–2030](https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Z0lRaG9VR2tKalcya2hqNUVVTzJBdS1XOTR5YkRwbnlhZU1uQXFxNVlvaUUtOGplYk5uRlM5TUtnWkQ0WTJmTWMyVTJaTk1rRlVjOUtfRjBzTVhaMnc?oc=5) | CoinCodex |
+| 2026-12-24 | [Becton, Dickinson and Company (BDX) Stock forecasts](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTHl5MHpMQ09nYVQtajFMMkp3aGl5M0MySnd3RTdqLW1Qa0pjNjRadEMxZ080QTczZXBoQUdUT1ZpRnZ1aE9ldWpnd2xpZ1lTQWdENVRFcE1VLUxtNU1CT3JPWWVsTndPcTJPX2NITHhET0xHbE1TZW4yVnZacmVQTDJ2Y3FzQWlqVURYXw?oc=5) | Yahoo Finance UK |
 | 2026-12-24 | [Becton Dickinson stock targets 4% organic growth through FY30](https://news.google.com/rss/articles/CBMixgFBVV95cUxQenhDa1p2QXM3Ti1sMFJ2bFU1Rzl6YWszZHp6NmRSTjdQQjQzc3AwRzJCM2F2REJ5emVQSThVMUM0NVM0YmhIZHhwT1BfbUd5VDR0UDF6ZGhXSmdGeFhvMnBaOUtJT1FHVUtpWktLYXhhRXdOb2xrZFlDUk9mRDFSbnllakJiZ2hIY3dIeFQ2d2FVcW9YbW1KcWdEaWNHbmx0VUl6N19wY1huQVNFX1RPZnN6MnFhQjJwelZTdkJaUWV4S0psSHc?oc=5) | AD HOC NEWS |
 | 2026-12-23 | [6 big medtech divestitures in 2026](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnF6Zy04S3Btd3djUVpDOTg3dXVCMHJyM2Vwd0NyMnFoRVo3aDZwa3RJaW9pZzJiLWNJVzZSRnhVemFYWU1QaFptZDdxZTliSVVwR2kwVXpETXc5NF9IVXkxcjhsQUZERE9BOWlrNkJST3JMQUhKMTdHMzNjemJxcVh1S00ta0lwaTU5Y1lCT2NWNlp6cE5SeFkzcS1uX2E5TVlBMUQ0bVM?oc=5) | Modern Healthcare |
 | 2026-12-23 | [Becton Dickinson & Co. stock outperforms competitors on strong trading day](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU19keDZCeVJRX3pub25ZV29aNG1LQ3FnMGUwS1QwLVJucDV0cVh4NUJvZEU3VjJtU001T29YSUs4VU94U1JYRVA5SGdmc0lsajVOZ2hhcGUxemZzZldUMlRLMlZzeXdOQUZHWDNBZWxxMVNkci15T2hZbzIzZ3RhWjJhZFVvUWFiQndHSllha1ZaRmFxQXNfeURob2RnWUp0ZXluV3ZjTDF5OHpNSEtJdklKTUZGcExiWDAwZElGSDZlVjVXNXh4TU1MTEZnczlKYktIcVNTRmx1b1paY1VyYjdVTQ?oc=5) | MarketWatch |
-| 2026-12-23 | [BD Deepens WuXi Biologics Partnership to Advance Drug Delivery](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmY5NWQ3c25vV0VtUzFrR0psbzhWaHRFU2YxWS1YSFdjWm5hSEx5a1JzUEI1dnpOQ21HdGlzSUN5MlA4dkNXTDZLNUJMNHlvbmRBRFRSTWlQNFRDa085VmF5NnFSX1JyUU00cGd2anY0YjRWbUJJRTRXcnJWRi1PaFlxTzZuV2FEZk9YejBLNTlxWE1aTVE?oc=5) | Nasdaq |
 | 2026-12-23 | [Becton, Dickinson and Company (BDX) Stock Forecasts](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmltX01LWWxMUzVBcFZOZGJsSUZFRU00aWNvLXhSTXpia0JPem4xTFNVZXBoREE5NTlrQW85R2pwNHhtV0ttbk1YVjljS0oycHBTajRDYWtLVWZNdkhlN28xQS1HNVFNY0h0STRqcVNwbTJhYXlkcjJNUFZVZkc4emlzX2pRYlBvR1VsWQ?oc=5) | Yahoo! Finance Canada |
-| 2026-12-23 | [Becton, Dickinson and Company (BDX) Stock Forecasts](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbFBNeVhTaWFueU0tb09veFF1ajEzLTRYSWIybk5OMWdoQnhWZGhnUllXbjJqaWgwYlFSMzVmZ3g3R2w1S0F3ZktPVTlxMEdmSHA4NlV6b3U0MFRYLWN3bEpHazB3bHRoeUFxdHdYZDE0dDlJN0k1ZzcxX1kxRzN4VGtNWWp4RTRa?oc=5) | Yahoo Finance |
+| 2026-12-23 | [Becton, Dickinson and Company (BDX) Stock Forecasts](https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JpdV95MERvRGRFcnlPbXBDNU1pZ2Y2bmZDR0lENTRycllfTExHRHlKUmdLX2xiMFc4eHNqQlVTY2tLSlJYbU9nd0xTRFdqY1pYdllnWmlyTFh3MGhBWmdQaVIwYlhobUFRcGJhQ3JOYWZWcnpzNU9zeW1Wa3dvMl9JRlcwRkVCMnc?oc=5) | Yahoo Finance |
 | 2026-12-22 | [Becton, Dickinson and Company Market Cap – NYSE:BDX](https://news.google.com/rss/articles/CBMidkFVX3lxTE5VNXVjRkhURnk5MFpqdFlkN2VpdU52NFY1bUt4dUhUTndfRjJSQ0w1NWthNDJiSzBrby1lYmZhVlB5OE8wWjVMWk1JWHJxcmQzX0JKbmh5eUhvUUZxR1ZVX3hOeG9lSDIyMkdfaUxaMENBRnctQWc?oc=5) | TradingView |
 | 2026-12-22 | [FDA Approval for CHLORAPREP ONE-STEP issued to BECTON DICKINSON CO](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWVqcTNESHlKTW1IMk5IVGJlNEFXeWpVVVVYbV81V3lHaTgzR0RhWGZTcGV2SDhKcXdjak5lQUdobEJfdzZ3VTJzcEwwYkJUblRJcnBwbWRYcU1GNkJacGh6WnpPS0ZPR3FlVTh1VU44dkVScWtXVUpVQ1NlM2xSYTRKT2ZQV1V5ZzdHQ2htVEdjX214aWZlaVVJbktZYXZoYUVpbUdZUDl3UlBfTmc?oc=5) | Quantisnow |
 
