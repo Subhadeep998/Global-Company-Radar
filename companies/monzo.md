@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-29 | [Monzo customers handed chance to win £250,000 in 2027 Saving Challenge - list of prizes](https://news.google.com/rss/articles/CBMilgFBVV95cUxOSFoyaFdQb2xEeDFISGVxWTRrdzhQMFdwS0hIYVVXanNEMnRqTHJWY3JZaDB4NjFTN0V2ejloY3loTkxrSWlHM2xWRURSMGU1SXg4cTF6aGRYVTJhU0pOd1BGS3dKdExUdFFHVl9lNzRqaldaa0ZvQ05mZ2pJcGdkbC03WXI0Zjk1MlBRdHk4ak10djRlU3fSAZsBQVVfeXFMT0ZoVHo5OHkxRDhTbXBlNEpyTjFZc0tYZm1la2FqNjVLNy1jZTk1WFAtZWZ3dS1qZU15eE5qQXNCYXZ2WFFuME9mVlhfQW42dWxFcGNRN2l0NEZGcXNDcUk4Zm40Q2VKTjl0cXNlVXI1U3VJcl9iWktYOVExTFg3Q1NxVi05VHQwVjhVVm4tbVBDUzE5X1VfTng3UmM?oc=5) | Daily Express |
+| 2026-12-28 | [Revolut and Monzo draw a quarter of UK bank fraud complaints](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ3pYNlY1NjNjRlJfcFNXVFhkV2FsOU5UaHFRb0FCUlZQVUdKWEVfS1VRTmZJYXhUdFByUzBhQS1Hb3RoeFNWSWlKdDJaNjNkQnhQMlprQWJSMTQ0QUtOR0NCWnYweUVFenhTeXFWOHZmNFROcGd3TExQSDhLN3BEV2xXVGttY1FmbE5uUkJ6S0M5ODFEdExDalZB?oc=5) | Dealroom |
 | 2026-12-28 | [Revolut and Monzo Account for 26 Percent of UK Fraud Complaints](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VR2RzZV80aXEtSUZ2dWYxeE1PeWk1b1B3ZVZHT2gtR0x0dV9pWkhmZ2QxSDhUVy05ZVV6N1M5THotZFA0bmZMS1JrMGNnVEt6NElLS1lEV3VaV1lMSzROeXZzQUNCWE0?oc=5) | cwibc.co.id |
 | 2026-12-27 | [Revolut and Monzo Drive a Quarter of UK Bank Fraud Reports](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXFFdUpGbTlPSUlaWHlOTlpGcUxUODhLUkI4dERRdmhFSjZEdmJud0NQWWt1aUUtYjlJamhpYVBaVXFaRF9QNmN4ZktEMjByY1dQY1BNVm5tQlFIdlpYV1lsV0ktOGlRTkRDMXEwY3lLV3piSGN6aWlvRkNWYmxSUVVrZjdmb2pFQTQtNVF4di1hdlR3Q2hyZDJqNUNoQ1pucjZzS2MwbDlCMzBHOGJYWC15cw?oc=5) | PYMNTS.com |
+| 2026-12-27 | [The 5 money challenges to save up to £5k… from pinch-free trick & envelope hack](https://news.google.com/rss/articles/CBMiekFVX3lxTFBPbHhEbmo0U3BOcDAxRFRkMXNuM042d1gzMWpwOGdFNmhPYkgzeU1NTTVmV3hMdmZxQTIzOXFzVkhkS1NENHZIVjVlSklhQllXLVBLbE1xOUtpNzVXR1NUYlV1N2lfWjd3Vk02c3F6WWNHdm9SWkpfc1Nn?oc=5) | The Sun |
 | 2026-12-27 | [Ladbrokes Deposit Guide UK: Methods, Minimum Deposit and Limits Explained (December 2026)](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jOFY2ZkI3Q1B5QTctczl0czAtWGhhbWJDVFVzTFBiZjI5QTVzWEx0MlYxakJpRWw2eFppeGNJV1BLT2RQYXVtQWh0SlZpanRIQV9jNldpcw?oc=5) | ToffeeWeb |
+| 2026-12-27 | [Revolut and Monzo Drive a Quarter of UK Bank Fraud Reports](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVM2aUM4SkZ5YlFFbHJCMHB0bXpYeVBlbHBOVTdaWEFDaGxVREdoc2UyOWFZN0pFWHZtcWlubWE2c3hIaGVFa2ljaS11Z2JOOWc1Yy1hZnItTUJSc1d6S01ETVNXTk5YVWRSYzRBVzQ1WWRGTGdmcUVEU056MjFvdEZZMmk4Zm9VZ3h1TmpUbUlFV1VUSlY5UTB0bGFjbW42OHNaTDlxREtnYTQ?oc=5) | NewsBreak: Local News & Alerts |
 | 2026-12-27 | [Sewersydaa – Monzo Ft. Kitu Gani Gang](https://news.google.com/rss/articles/CBMie0FVX3lxTE1DcWoyRWh4dzBlUEVLYkRaSzc0ZUtqc21aMGdxUmJ6dldBSEw0UDh4aWI2V25UVkx6THo1MlI5Tk12Zzd4bnJ5dzhXOUFGTFNob19FYTc1cGt2QkpKa3JuUUM3RlVoQ3ExOGI2ZTFZSVFnWnFubTYxQkpTVQ?oc=5) | TrendyHipHop |
 | 2026-12-27 | [Barclays and Lloyds Close UK Bank Branches in January 2027](https://news.google.com/rss/articles/CBMid0FVX3lxTE1kTkVWeEhPZmpqYnAyeDdPMUM3dVpCMnYyRTJPQ000N1JmcEVDdW14dVp2SjdyUTlXRHRmbWdTTEtSbEpTeHVfcTZxS0IyZ1h2Sm1tMzVTTFhTTHpId2ZIcEhvSGNtMFhvVXpPdng2ek5NRnV3Tk5N?oc=5) | BeritaJejaring.co.id |
 | 2026-12-26 | [Revolut and Monzo account for a quarter of UK bank fraud complaints](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSFJ0WVlHY05veUlDelNLcUZSQ3BOZzF0TlBUaWtlMWhWOTBTcmRDdU1oM0o0a2QwTTFERHkxRzNuQWQ0S0pfejNHQ3RSZTNhd2UyOGg0UFYwMERWLWhhZGZLbkNJZTJuOFo3SlNsV1JrT0NNSnFmVEI4bkJySW50RU1XMV8?oc=5) | Financial Times |
-| 2026-12-26 | [Revolut and Monzo accounted for nearly 26% of UK fraud complaints escalated to ombudsman](https://news.google.com/rss/articles/CBMingFBVV95cUxPdXZ5N3NCU19jdEhNSFp1MGR4MVAzNkQzZXI4Vk14OHFnbWZwOTc1REV1NVBROWFFcXVmdXpfUXBscXdaZW8yU21WOHhPS2lFQXpJZjFjYkg0dkZuU2x5TDV3cXJyYUxTTDJ0cWR3UzdBSTl4Rnc0MDdOVW1sSkxRM2x5Qjh0RXJ2WUZPa05yNXZnejQtTkEyLVFQYXByUQ?oc=5) | Traders Union |
-| 2026-12-26 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
-| 2026-12-25 | [NU Stock Pops After Hours: Monzo Deal Scare Meets Company Denial](https://news.google.com/rss/articles/CBMixgFBVV95cUxPck12bmdtM2VZaE1yMEdpbm84dngxemxaYmtuNmRjUG5VamQ4SFVBbXdQM0tCbm5KazdKS3JKYUJOanVOOU9lcWZWNkJiNklpQlBUTDZPcVJpdHNBNlc1MzE3MmlPelMxV1BqSVdTVk13TkJ2VGc2SVV6b0ZzRC1lWnVhbVdBclJkbzd6OGpEVS1relhlMFJrbmFYX05QS25TSG1HUW42WVg2ZXVRTTlvb3dzb25CcWQ1NVVKTVZZWEtKMkpEc2c?oc=5) | Stocktwits |
-| 2026-12-25 | [Bears Secure NFL Playoff Berth With Win Over Packers](https://news.google.com/rss/articles/CBMiaEFVX3lxTE13MlZObkwwcEdVODRmUDA4cjVVQUw1aEU2WmJySjJjUDJFeDZ0UTlzWHAzclJTTmVMcF9ISUhjQWxueUZXUmdFM3UzWnNFd0VqQVBUaTBtSWI5ZG1IbkpRc3Y2dEphb0Vo?oc=5) | cwibc.co.id |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

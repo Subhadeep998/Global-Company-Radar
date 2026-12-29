@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,11 +25,11 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-28 | [How to Contain AI Attacks Without Disrupting Business](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeV91bzBoZWNNcWhDb1MxWEdwWDZGR0NRcnZpMUFRMXVtOGVzd1E2YUFOYlY4RVN1OWR5N2dmUmxjbEZfeTViSEEzV25CaXRhYXpDNm5KSDdlNlhVa29mNW9DV0hMMHFsbmNIT0gwU0UxMGxXUElJTF9lZEpHTnR5UmN1ZWNnbm96Z3MwYUpLNDdZU1pMdXlNTURR?oc=5) | BankInfoSecurity |
 | 2026-12-26 | [🚚 Arlington, VA Supply Chain Jobs With Multiple Openings](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTjFMYUM5RkpXYWtGMDNpS1cyaUhmZGVWcFRLNndVTFk4UUNZLUYzbTFWM2RwZHNWS1dVVFB1RHRGeWt0dTNzNkxEaTRveTRsamhPWmFFRlFsWXkzZU1mYnVVU3hrRGdYUG5uU2hYcDRqUHlFWkthbU1Dd3d0RGdnTnhJRVBHZ3FRZDV5VGFrRndxcWpxTXZOSHBNdGs4dW95OWxndDJlQjY3eWlmZ0pVODZQWm5QTUpCdGJmb3dVNUhYZw?oc=5) | NewsBreak: Local News & Alerts |
 | 2026-12-26 | [A Fish Tank Helped Hackers Rob a Casino - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE84bDF6SEIwVGh5aHAwQ0daOWtFcDJfWDd1N2VYdk5NS3lOeHJjV25ZbWJmRFFTSW5hZE0w?oc=5) | Howl.link |
 | 2026-12-23 | [Darktrace and Fujitsu to lift cyber defence capabilities](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnFPOHNZSDBMS0hXR3NNdE05QjhWU1Nvc0MxbGJkdmdzQk1xMjVWak9rdlUtaHlpQllLbWh0bDlxcDZoMW4tVzhhTjRzbkxZd0FIZnRzZVFlTkhlNWEtemNleXh3WFRNZ2UyaG9hQ0NPYXh5TWpQNFR2UC1ialNJVlo2SExXaGgwd2ZuMEJwZG12SlNkWlJUNDNFQkgyX3RfT0drcnNiN25mWDR4NkIyWWI2UQ?oc=5) | Australian Defence Magazine |
 | 2026-12-23 | [IT Industry News & Trends](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OU05oMUs4bVJHend0dFMxTzhjdFNFYmh0engzX0JTczlVUUZEUXZuNTZONkhpanJ5LVR1c3pWanJoZGJRb3hEeDh4RXBNR05uYnVyUU1rU3ZEZUNoTUNn?oc=5) | IT Brew |
-| 2026-12-23 | [📣 Boston Sales & Marketing Jobs with Multiple High-Paying Roles](https://news.google.com/rss/articles/CBMiywFBVV95cUxONWo5VDRWN2FMR0FTamliODZzaXRRQzNTTHNya0JzbTBGbzFiNFByN0tkLXZfcm5PbDhOZ0Q1TjdSSDdFY292OVM2amtiZE9uM0l0T1gyODhGZW5XNXA4VTR1TDA3SFB3Y2RHQWo5QlF6N2xfTWJXZHBJRjNHeTJqWDFoRHRHMVdoSWJmTHcxTlgzZTlkRDhLWFhxejZaN1ZfeE9pazlyN1dnbzNFN21SUUUtV1B6ZjZuSnkzZjMwSUs4S3pseFpRZC1mSQ?oc=5) | NewsBreak: Local News & Alerts |
 | 2026-12-22 | [Former Darktrace CEO joins InsurTech CFC](https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5) | BusinessCloud |
 | 2026-12-22 | [Golf Australia cyber incident affects 4,405 golfers across 38 clubs](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnhxQm85cllhUGcxdE52X2xmUGZST0pzaDFjeGFyY1ZOcWhkOERDdGFoTGdJLXlOb2dCenN4UzU4NWJuV1FFZHBDUG9MV29WTGhvX0s4SUJuWmtvWUtEZC12TkNqdF9xSV9ONUYzSjFfbWdNNkRXX0JjcjdzanRoUDlGeDBZTllZeFJCd21hQ0JuWEg0RGI0ek5FOXJUQzJXUUFn?oc=5) | Australasian Leisure Management Magazine |
 

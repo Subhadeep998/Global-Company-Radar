@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -18,8 +18,8 @@
 | 2026-12-23 | [Oxford Biomedica (LSE:OXB) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMimgFBVV95cUxQajRhaXduLVpXVkk3ZW9BSW85YnJ1Sm5FMWxJN295TktOU0RENkoyVmNEUjEwUGo4X1ZRZmJYdGxpT29zTW9tQjFlNVp1blJqQVVycUpCa1lPUlVleFBHNjZzMURfSWM1ZXU0N19VVWNqalJsNHBwWXY1ZUg5eUlHNS1vb1FOZHRYdzd6WE85b3lvODk2cWJLVTNn?oc=5) | Simply Wall St |
 | 2026-12-21 | [What Oxford BioMedica (LSE:OXB) gains from its Aura deal as the FTSE 250 CDMO reshapes its board](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUI4cGxzV0JSZjdyNFZqM01ZaUVyOGhCY2RaVm9lejN5a2hJSE8wMl9hSWFJYTk2NmNRdWZBaVN3VDJ1d1FvZm1QbGkyTDYyaXZYX2hTOEJFcF9mLW5GVGQzdC1NRzRqTHlxSU1MWXd6aHJ5elFyYmtEUGp3UFBZRy03U3dod0Q0TWNNVE5qTi05RkNGZmppUThTbXFlVHktV3N5UzBzSzhVM0ZTOG5UWVA2Q3hFNXNUMTdRNnF3UUp5RlB4NTQ3djZPaw?oc=5) | kalkine.co.uk |
 | 2026-12-10 | [Oxford Biomedica Fell While Sales Rose](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcTIzNnJRQnJxOFluSEhQZXljV0tzWElaZTNCS0RYRXBRTzU0QS1ZcHpuZk9UQ21ITDZPVWRlWElSejBRaUx5WFlBelN1dWRsZkxlcTNGVmZvZm5FVi1QemRMbEt4bWFhRW9XamxwSXNpdlZUT2ltQTZrbTlEZXFuOWJfVGRjR2JuX3lhM0dkbWFyMXZfWDctUDJR?oc=5) | Yahoo Finance |
-| 2026-12-08 | [Oxford BioMedica plc in Focus: What Is Driving Attention and What Comes Next for LSE:OXB?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFlKMWJpU3FKb1RpMjFyVXFDVmVScUNGdm5NeEtsNzZ6S3pNSER4VXRycGJhUFJvYVBPQ3cwMnFVc2N5Rm9FUzluTFpzSE5kcHM3OWZZMTZtUnM0aEMwZ0ZEVTNjWUZtOGdPZ2tBMjBfdUUyc1FGYWxhY3lEOTg0b0VZaWlYR0F3a1NSeFdabTBNM2c3ZW4waTZGWldHRE5DUVVycnBObnFmQnNFTXcybm1WWTdPV1FEZ01aTUVRU1ctUQ?oc=5) | kalkine.co.uk |
 | 2026-12-05 | [Oxford Biomedica Heads 3 British Biotech Stocks To Watch](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkx0SGoxQ25HTWJBcG9RNTdaeGNtbjBnbS13UDNaSExXdXZFY2tXanloRzBURk84ZGFFZEY3cXJmT1NDSnlaUmw1WUZWVDdOUm45VEIzTkZQR3dTWFN0TElyVDI4RDR2UEFaVlZWaUlYSWVSUndEYUthcnlQeEFmQTYtNDdsSHRVVFNvXzdXZHdtTl9fVjBWTA?oc=5) | Yahoo Finance |
+| 2026-12-01 | [Oxford Biomedica Gains Fresh Attention as Cell-and-Gene Therapy Contracts Build (LSE:OXB)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1NXREloX2pNT1hva2k5REZyeFpGX3hiYjhYNFFvalFhR21nSUgtT3RvRm14NnljSDdDQlkwM2h0V2pFdl9SY2c3RE1ZeTFTbF9UbEJMUlI2VWNrdmNYdDBWYnpfMWJHV0t1YzJNbkRQRzdrWXktaHl4RndURUhPUDdZN19BRkduZ0Q3TXVNb0s3c283UWg0RjJiemVqSWo5eTkzTXRPd05mQUdJT25TM041dnhEb0NUVW5xLWMzS3AwQQ?oc=5) | kalkine.co.uk |
 
 ## 📰 Latest news (last 7 days)
 

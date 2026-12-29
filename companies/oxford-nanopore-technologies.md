@@ -12,7 +12,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -36,9 +36,9 @@
 | 2026-12-23 | [AI Drug Discovery Boom Creates "Pick-and-Shovel" Winners as Global Lab Equipment Makers Add Nearly $270 Billion in Market Value This Year](https://news.google.com/rss/articles/CBMidkFVX3lxTE9WM29jWlVmSnFFaUVSN19WWEZlR2ZTdGdXeXNTVHM1a1REakpsakZISGpwdlM3bFlYcFVDTEl3c0JTOUZHRmFPWGFvRnF2aTVmUjducG9kWFlsb0F4MXBvODVMdzhGOWpqaTZETGlYbWxSSDZYOUE?oc=5) | BigGo Finance |
 | 2026-12-23 | [Thermo Fisher Scientific launches new same-day, high-resolution HLA typing assay](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVhjUjgwUWpadG5JNW5qbG00YTVFZGdKSm8xSFRxSEFXTkxINTdUT08yQzRIb1Z2ZFNjTG10WldnX0ZYRkVrQ1NuNEFzdVhWZFhZbmt5OV9fXzlNaWxYaHJUemVXQmJTM0Y0d2FqUUxTaWtYNEJfWTh1YkJfZHFKZU1KTGNYcEFKb2JwWExoVXNJcjAyRk11MERfWEVOcFJKUVBvNUcxY2pyUWt4bHVr?oc=5) | Scientist Live |
 | 2026-12-23 | [Oxford Nanopore Technologies R (4R00.F) H1 FY2026 earnings call transcript](https://news.google.com/rss/articles/CBMikgFBVV95cUxQNkFCa0pnVElxdmtsUmZSMm9XOXNjaGdRSUphTEs2ak9qU1FxQU9HeW9vQ2J3S1lSOTdUTHdLb0lzQmpxTUZHYlRuWDhOckFldkIwOGJaVkdGQkZXUGV0ZlF4NE5YTGQ2cmtOY3RuSndTWTdDU3A1U2JkY3cxckc4LWxONTRmb1YxNmRqMUFmNFhFUQ?oc=5) | Yahoo Finance |
+| 2026-12-23 | [Nanobiotix SA (5NR.HA) insider ownership and holdings](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54Mmg2YS1VR1VuckljbzhhMllpSm1td0wwcDdyZi1PUnpWVWRiem10Z3lWSzlZMmx3Wk1GWmRabWpsVW5jbVh5dEl0SFNRakVZWm83REdRajBUQmF6VUhQN2tmd20tS0lq?oc=5) | Yahoo Finance UK |
+| 2026-12-23 | [Nanobiotix SA (5NR.HA) Analyst Insights, Price Targets & Recommendations - Yahoo Finance](https://news.google.com/rss/articles/CBMia0FVX3lxTE1vRWthNmFzalRjUlZoMjZjVlJkRGY1aEg0Y1pVRGZiYjNTemwwdF9nOS10R2RmMUxiTlZlNGRfOTJLSlI2V3RTUFdyTHJHb3pyZ1JSRmE0ekJuU1M5aW4ycjE1UkdydVg3VDlv?oc=5) | Yahoo! Finance Canada |
 | 2026-12-22 | [Oxford Nanopore Technologies Plc Market Cap – LSE:ONT](https://news.google.com/rss/articles/CBMidEFVX3lxTFBGcWhhTndfc2gxT1lYMi1XaU5teVhUaVR0aENYTjRBU2h3TTJjSUFQTE5zY1JBbjdzR25ZUFE1T01saFczR29BeVR4SDRlUG51dVNpZm53d2tSUTU1eFR2a3NfTEJ1emxpbnVwLUJKZXZqdVVS?oc=5) | TradingView |
-| 2026-12-21 | [Singapore National Research Initiative to Study RNA Biology](https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXRGTHF2N1VyR1kzS3hOVWNZRnVhWDFwR2ZpdDZ4S01sSy1nOXNCXzU1eGlNdDBBYnpfT21LNTY2TEg0cFNpbWpnYXhSTlNFa0hQTUExa3I2RUxfeTl0bTVkbEFXTDlDUGtLTmxPZ3VTU2diMVg1YnRJbjZZUmRzWV9jZVhWSnoxZkprYm5iSkdlajZhYTZFTTJNWmszMHg0OWVaWGQ0VWlkWDFoTTVfZm0wZzBwQQ?oc=5) | GenomeWeb |
-| 2026-12-21 | [Oxford Nanopore (LSE:ONT) chases $700m 2030 revenue goal as half-year losses narrow](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUFpxck50ZGdpcEdDX29rVTAzM0RpMERSd1pzR3RyQWZoU3Q1SzFybGhpQkhpN1l1RlN1bVdtd1RzNmZNOWpTa0RwelpfTVNEZVB4TEdqRDR5TmdYcWVfeVUyNXZWdjhqQXRvano5NWwwMFo1Mk5CU1lKaGpqeFFCM0N2akI1dVd0dnQ4R1M4QXVIX3BoUjVUaFRzeldpekpmVlphV3JjMkVvVXl5bXNsUEs5N2VtMFFi?oc=5) | kalkine.co.uk |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

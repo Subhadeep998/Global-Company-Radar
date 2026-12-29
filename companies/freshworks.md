@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-28.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -29,10 +29,10 @@
 | 2026-12-27 | [Gémo, MisterFly, an Airbus subsidiary: their Freshdesk customer service software hacked](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkVETEl2UVVCblAyQS1yRFo1LVFNckNpMWdkZmJzVVdSUXhQUklZcGdlY0VEbzFtQ0ZmSlFSb3Z3dVl2bHNHNDdRTWxFVlMxQ3R0eUlpdXJMUUpZUVR4bnN6QTBvdk5aaS02aVlJLUhHeExiVFQxNVFFYVpORzVuUHI4SW56WldxSjZXR1l6NXBYWWNMemItbw?oc=5) | French Breaches |
 | 2026-12-24 | [Is Freshworks (FRSH) Stock Reasonable Given Its Earnings Today?](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTJTYmVFdWNFZkxvTG5SWDQ5ZWZLdzFFeXhsV01nbmZoeGt6V0pkSTh1Q3NBY0lNckZYalVpY3FXQlFSNFU4M1RuLUJjRHVuN3luaWF3b2dzYUxPeE5pamxaSk8wNTdra3l0b0N4VF90MW5sLW5XSmFVczRGWWY2bXBEeF81eWxITUtFZlpDN3E5dGZvM3dtRUREMUNaMEpIbEN6NWVn?oc=5) | Yahoo Finance |
 | 2026-12-24 | [Freshworks Inc. (FRSH) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWczc2JBMVA4YkVqZy1yV2k3SVJJWVJ4b3loVTg3N2s2bE41M2ctbWdERGVNNHJsVVNnZThwSTFEeGNXeVFGVDBmMUJNcWJ1T2RoR1JxRmh6dlB3c3NlZXpmTmpoNDZWTzVQZVMyS3dxaFB3RkZMQzAyRU5yMW12aE0wLWtxRkI5NVBwa1JzZw?oc=5) | Yahoo Finance |
+| 2026-12-24 | [Freshworks Inc. (FRSH) Stock Forecasts](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXJLb0duSVlrSWdUU194OUl6SDZ3Zk9IUWpBNFhrQkRxd3d4eGJHX1hNTlhBQ3JZQnBzVTN6VTRMQXFyeTdzaW1XZU15QzNOVzMtNmxmVW1DTDZVQ2lJMFB2czhOOWthSDRZSVhoWVlBX1FDZVhHTDBsRE5jZDkyUTZuLW9wZzFxVzN1V0VROWcyTTQ5?oc=5) | Yahoo! Finance Canada |
 | 2026-12-23 | [Freshworks, Inc. Class A Market Cap – MUN:7DF](https://news.google.com/rss/articles/CBMidEFVX3lxTE1nN2l2ZDA0aUtkVWFJczBpTUFDbktORFgwdGRybnd0MDhDN2lsOTJzOWk2eGdQQ1RwLW8tWjhTdEN5WXNnVXVYSUZ0UjdNMU00V2xfTzR4b1V1bTQ4cTdmY19mTUVEaG8yTVBoamFUMWFjZExm?oc=5) | TradingView |
 | 2026-12-23 | [Is Freshworks (FRSH) a Bargain After 4.1% Drop?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVZuc1BkMjBnVDRzVnlnQ3ZyLUpiUkdHcGN0X0FOMW9lZl9hYnhWeUdmWE9BOE1yZkNuSm01alZVSGp0Zno5NmZJUGltMnYwR3QtYVR2aFRvMEtTQ3ZpOTdXUVlRa2NyT0lPQXVPU083ODhaa0RGYy1SUDdFWGZuMDNPOG9kaGU4?oc=5) | GuruFocus |
 | 2026-12-23 | [Freshworks (FRSH) Stock: A Hidden Value Trap? Unpacking the Risks and Rewards](https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0lyZEFKOWNkOVgyUVRfRC03NmVweWlpVWxmUV9EeE5MVU96VmR2ZVdlTy1RYjZFR2YtQWNrRXd6ckVWV2hvek8tTG9jWi04c3l6RVFLd0NUdVYyV3ZUMU1xcVZUY3JKRmt5LVo5bjE3S0phYkpsR3BQY0xXMEd3WndKelR0SWJhMnVsN0hEWjFMUTBNM3N3WC1HOGdYTVZvSVNJQUhIN2NXbnVNMHJwOTlR?oc=5) | GuruFocus |
-| 2026-12-23 | [Freshworks Inc. (FRSH) Stock Forecasts](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXJLb0duSVlrSWdUU194OUl6SDZ3Zk9IUWpBNFhrQkRxd3d4eGJHX1hNTlhBQ3JZQnBzVTN6VTRMQXFyeTdzaW1XZU15QzNOVzMtNmxmVW1DTDZVQ2lJMFB2czhOOWthSDRZSVhoWVlBX1FDZVhHTDBsRE5jZDkyUTZuLW9wZzFxVzN1V0VROWcyTTQ5?oc=5) | Yahoo! Finance Canada |
 | 2026-12-22 | [Could Freshworks (NASDAQ:FRSH) Be Up 2.77% After Slipping Below Its 200-Day Line?](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmdoTEg1eHRRSzN3Ml9QTjRuS08zMHUyUEVoSDFnNmZMTTFRbUt5TzVLVXdxQzRxNm9SanpoclR5M1ZzVkN2RE55eVBEN21GMlFwdTFQbG85TFJJT19Nd19nMGZDSjAzZm03UnNEWjViUWw4TkhwenpkcjZQWXVNLW9lSE5IeV9rLUoyVlhWRVNKTkIxdUFjdnJOcFl1VldDQW5lNTBqcktuaktuOUZIMVpmQWY?oc=5) | Kalkine |
 | 2026-12-22 | [Could Share Buybacks Help KE Holdings (NYSE:BEKE), Freshworks (NASDAQ:FRSH) and BJ's Wholesale (NYSE:BJ) Keep Climbing?](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaHlXRUR3TkZHX0lfTUc1T2ltd1hXVDNMUmU0Y0l3LTh1TTBFX3R0RlVVRTI4bS1YTzdxSWRJQmFGR1hIdHJpXzlzWnpkN2FQWWpJaHBhZjlUa3VTRklQNHVyanl5dnA3bkgtWlZZR1JPQkJKQ3VQLXVCOTlEbEFfR3Q4M3FsOUFxY2hyVEYwdU0wQW55QmhuY1ZjMm1oM3RDN0JSbFpjS3hoYTJSbThtRHVQVWJwUUFRbk1tci1sS3l0Z25scVJHclY0aHZBWk9hUXo2QVRrYw?oc=5) | kalkine.ca |
 
