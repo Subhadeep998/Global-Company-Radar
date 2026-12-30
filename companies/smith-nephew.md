@@ -23,7 +23,16 @@
 
 ## 📰 Latest news (last 7 days)
 
-_No major coverage this week — or the feed populates on the next daily run._
+| Date | Headline | Source |
+|:--|:--|:--|
+| 2026-12-29 | [Smith & Nephew (NYSE:SNN) Shows Strong Technical Breakout Setup](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWJLclBGQUhQS3BtRUtObTJzN1k4VUgxeHUzbUhlWUUwQ3paZzRzUlpuMks3VWZmUmxGY2JBSHBRZ0VYYzh2dkQzSlhnYVlNNW9felAzOXEzTWRRaC0xcHJRX05paFFRQ0QzM1lMc3ZJYXF5YlVSSkZ0ekYyd3F4UEYyOFBJcGd6bTVBdkEtaUN2NVNDNFVzR19KLUFyVEJlb3FURGtTY1ZBVk5kUWc?oc=5) | ChartMill |
+| 2026-12-29 | [Smith & Nephew (LSE:SN.) Launches RENASYS ABDO SHIELD As Fair Value Sits Close By](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbkZRa1ZQYWdWYVhMUnc3VGRZZHd4OFBOeTQ5S2RqTlkxSmVVRGs2SUtvUEZfaGhPYjE5eGlDWDZLZ0pzY2wwdzRYdHRuOHJOUVBwclNTQmxrV1o4cVEwM01iWDJrWGhFZm5TcFlPenZBRFdIcHduR282ZDlqejFiOFhfSG11djRnelM2UnhEa0RsQ1hVU3d3XzRTdkJCNThMcFVwRzVURmpURVpueXpMcXB6RHo4bUQ4aVAwd250Q3ZyMzg2UHpfYUNYQ25oaUVQMlHSAdcBQVVfeXFMT2FzVTM2V1RubUdVTnM1U3haTmJQRzVJTXhWa0MtX3VuZ0xKS0tyOWhzVnhMc1RhdkFsREg2Mk9KSDBveEdvOTNQR2MtMUhlOUQ5c1hpbDVwU0Z5REtGc0pHVDd4dmlEUWVSSmFCY0w5Vm16N1hBRWtZUFRZX3hiSC1zazhvTUJIZWRieVhnbTdyU1JDM1dRWXZ1WmFyYVlKNDJQVzdSUXVjXzIwNkN2aEJrWnBXNGlhdUUxNThSR3FlNURwbzcxVmFpUWVTNllRbmktNHloc1E?oc=5) | Simply Wall St |
+| 2026-12-29 | [Smith & Nephew Plc Buys Back 332,515 Shares Between 21–24 December 2026 Under May 2026 Buyback Programme](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUHU1Ym1VTlZLaUlfY29WcnNlOWVlSWNwQW9hUXlmQ2h4OHphU1JCemQ0TTJ2V3VJOFBWT0lidEpLS05yNWNjbmhWVFhENndkcnZ2LTRKQWNDOGRnRVBUcllKOEdhWkZrXzJwQU03OXFZZ0ZkWm1nTm5OUzg3T28zRnpOQ2JyOXp6cVZ6cERVUHZkSzVMb2t0ajZLejFaYms5dlNsUEFiOVIxT0R3UFYtWjRFOS1IZGNFOEpPNGM0c09tcERlZzhXTEQyUW5NN3dnYzJqZ3k2SGg?oc=5) | kalkine.co.uk |
+| 2026-12-29 | [James Michael Smith](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2phMExOWXl6R2ZjbjhzeGNTRGhQLVJGWkJ5dGVKN2I0MlJiSWFQektuaV9MNzE5UlhOd2NIeklzb2pYYnY3M3FrNUxPbUVaR28xeWhrUXZHeUhrRWg4Zk1aRHd5a2hFYjhVUm90WHlhdDRiQ3ZfdXNXNkxNaVZMcQ?oc=5) | The Press Democrat |
+| 2026-12-28 | [Erin M. Kelley Obituary (1977 - 2026) - Aurora, CO](https://news.google.com/rss/articles/CBMingFBVV95cUxQTzloQ1czSENzN1Jmb21GdEJlLVB1dkdSbWJkOWtyVDAyTVBtcmVWWEVmT0VzQUYzNl9yZVVfZzFMRTVVT01UV3EyaTJFenZFZWFFUC1UaWJuZkppN2cyZjljSG55QVZROEdnUmFGQVlHa3E4dWQteW5JVVdmLWRJOGdiaFp5NmQ2TllJQXN6V0M4bHdOVGN4YmVXOEhkUQ?oc=5) | Denver Gazette |
+| 2026-12-26 | [Jebbi Marie Campbell Obituary Dec 26, 2026](https://news.google.com/rss/articles/CBMiX0FVX3lxTE84ellhSHJuREdYVjlGU0RLUUxZVnE5WmFTOFhsRGpDVnBEY3FLWHdFQmh0VEpFNUVwVjZ3UmtFN3cwVUhoTUNLcFkxMGVKbW10cDRrQUtxZDBueksxMnMw?oc=5) | Mynatt Funeral Home |
+| 2026-12-24 | [Smith & Nephew plc (SNN) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pc0JFSThiQTFMRERlV3hJbXZpQjdmaVJnQi1hV0FTUmhsQTdWQmdxaWZVRGx0SGVUbGNVa1pVN3NYNnllaW1fNmdNSW1KT1dy?oc=5) | Yahoo Finance Australia |
+| 2026-12-23 | [Joint Effort Pays Off: Smith & Nephew (LSE:SN.) Edges Up](https://news.google.com/rss/articles/CBMikAFBVV95cUxNYll1YlczaG44QW5pOHpoTm5fTlJzNkFhYUYzQWNYenQ0aFpHQkN4M2Y5eVBJSnREaGhUNExkaTVpTkZxWlpUODhORkVWYURXcE1kWlJCb2FjR3pKLWRkeGdVdHVQY1ViTldkM0FaX2RwLUVPMGVfWkdoM09YNUpYQlhfb0VjcFc2UlZtZ1ZTdGk?oc=5) | kalkine.co.uk |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
