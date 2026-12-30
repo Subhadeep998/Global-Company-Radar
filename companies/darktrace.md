@@ -8,30 +8,26 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-23 | [Darktrace and Fujitsu to lift cyber defence capabilities](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnFPOHNZSDBMS0hXR3NNdE05QjhWU1Nvc0MxbGJkdmdzQk1xMjVWak9rdlUtaHlpQllLbWh0bDlxcDZoMW4tVzhhTjRzbkxZd0FIZnRzZVFlTkhlNWEtemNleXh3WFRNZ2UyaG9hQ0NPYXh5TWpQNFR2UC1ialNJVlo2SExXaGgwd2ZuMEJwZG12SlNkWlJUNDNFQkgyX3RfT0drcnNiN25mWDR4NkIyWWI2UQ?oc=5) | Australian Defence Magazine |
 | 2026-12-22 | [Former Darktrace CEO joins InsurTech CFC](https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5) | BusinessCloud |
+| 2026-12-16 | [The Year Ahead: AI Cybersecurity Trends to Watch in 2027](https://news.google.com/rss/articles/CBMijwFBVV95cUxNWVNNVUlpQTREMDBlejNuc01RaHJQQWpUdDRHLVp4OUdJZ2ZsSE00ZHJUQ0ozaHR2eFcya1A1Uk0xSDllZFo4eHhxNG8wODUtQ1NfbzlRZ19PZFY1THFGVXdMaVZVZ1UtRnJZZjJEQzNXcW5GdzdsUFBZdTNVNy1zV29ibDhhTHNHaEpPRTBYNA?oc=5) | Darktrace |
 | 2026-12-16 | [Former Darktrace boss joins insurer tipped for £5bn London listing](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1FZN09zSTc2N1I3ZFpPa19qay1VX0VPTThJV2g3T0duRGQyMW51ODNFSDBKalZnTDdjRUZObk1seVd3ZFl2YWM0dFhETmowWEItXzd6eXRyeGtCenVHYU1Cd0pQMmJwZlVMNHZXU2prX1QtbTd5SnliTlVZdkdPS0RTWUI1OXY3Z3ZCSmFDV2taU0hEcGtENmFTM2U5M3E4QnVXbGZYazJBZmZiblNXQVdFTEc?oc=5) | The Times |
 | 2026-12-13 | [Darktrace - 2026 Funding Rounds & List of Investors](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWNkQnZWZmNEM3RIdjBieHBsYWVuRVNvSTdaQmlaS2xodVBGOXE4aFBZREtGNFFXVVVBQ3FZSTlKVFVOd2g0bzFZckR6YXgtd1Q3WDBfUFdqYnI4OTExT01tYmxZZlpOaEtCTm14amRrcFpXTTdBYWRRRFlZTlpFOU9UbXBzM1hOZmFmNU4tR29mS3ZvMnNvU2drbXdRaWFFWUdCSVRHaVhCWkRn?oc=5) | Tracxn |
 | 2026-12-12 | [Rita Abaskharon](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oSTBwNGx0a3JTV1FXa1hCRHl0ZDBYa1dxeGlHcll5U0dodXlQQUtsNW5LYkJrY3ZQQjBucUxYaEp3SFo1MnM5cWJkSQ?oc=5) | yespress.io |
+| 2026-12-08 | [Cybersecurity for the retail sector: The threats facing retailers in 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE0tT21zNHAxQlZBLTZ4OEtCWGFZUXA3Y2ZqR0FnS1UxQVVORW1iY21xTzk5amJjTlV2NGt0M01nVUZsRUJzd2czREdtRmdpb0RmSXM1QzhXX1RCTFVrZ0RzYjRIdHAteU5KblVCNmhpUDZjOW9ZTXB4amFKcHJWeWhkN3BKV1I2M0liY09ieGpHZHo5WGRxS0J3YnZXeVZKbFpSelhB?oc=5) | Darktrace |
 | 2026-12-07 | [Poppy Gustafsson recruited to Cycle Group Holdings' board](https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHFaN1FxdEdXMnpwQWw1eFN1djNVaHlPYnhBeG9FQ2pBb1RnNGtjU0FGZmhEMWhFVFFOTlZoZUtsRTNJTlFpcFhBR2RVNE5lNFd4OE5pQWlCUFd6MEpnR3Voa1R6Nkh6VmhRNEpIR0l2eS0xam9RNWVoQUVxdTVnTmRFczZRZ0J2ekRRMGdURlNLRUhPWFJtODdRaw?oc=5) | Business Weekly |
-| 2026-12-07 | [Supporting Post-Quantum Readiness with Darktrace](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmhxVmlxSnhFVTIycXNlNnYxaTRpRU5aN1VDajRWVzE0VktDN0p0MlBsY0dmU21hdldoUDVvenNocEVzUWtybFpmWGF6R0h5VlNtV1RGNjk2VHhZblBWSVRKRmZ3Ym1pcE9GTXhjaFI2U25aMWJWSGFNSnNfNXRVRF9ydU9nZw?oc=5) | Darktrace |
-| 2026-12-04 | [Agentic AI Attacks: Testing ARTEX Against Autonomous Response](https://news.google.com/rss/articles/CBMiggFBVV95cUxNYUlfS0xicVJPSEtSRzNHTzlwdjVwMHVZa0drRjdjeGY0clphT3hoRF8ybUtIU1FmWVFFZllXQWlpbTd0LWJJQk9kQXJmN254UUlJbjhjUm8tMG4wRTRDeFByNU5oUkRlUmJsOFQ5cXdScGZhZDI1SGlZWm5XaUFMc2tR?oc=5) | Darktrace |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-28 | [How to Contain AI Attacks Without Disrupting Business](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXlhbjVSWml4QzhYdVVhMUdWVzVaRVk0QU1vSHE2bFdlSGZuMnRUb21La0lPd1FLeDJTNlpGTEkxRTVsUnMycGVCWTMxZTVqaXFmWkdac0JZOXh6N1hRLUV3OHM2bHNfcnhDMVNVcWlVQmRiTWR2clVCQ3BudDRSRmdXYWoyVWpJaFE5Q1NSUXMtZFh6UHJlVg?oc=5) | GovInfoSecurity |
+| 2026-12-28 | [How to Contain AI Attacks Without Disrupting Business](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeV91bzBoZWNNcWhDb1MxWEdwWDZGR0NRcnZpMUFRMXVtOGVzd1E2YUFOYlY4RVN1OWR5N2dmUmxjbEZfeTViSEEzV25CaXRhYXpDNm5KSDdlNlhVa29mNW9DV0hMMHFsbmNIT0gwU0UxMGxXUElJTF9lZEpHTnR5UmN1ZWNnbm96Z3MwYUpLNDdZU1pMdXlNTURR?oc=5) | BankInfoSecurity |
 | 2026-12-26 | [🚚 Arlington, VA Supply Chain Jobs With Multiple Openings](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTjFMYUM5RkpXYWtGMDNpS1cyaUhmZGVWcFRLNndVTFk4UUNZLUYzbTFWM2RwZHNWS1dVVFB1RHRGeWt0dTNzNkxEaTRveTRsamhPWmFFRlFsWXkzZU1mYnVVU3hrRGdYUG5uU2hYcDRqUHlFWkthbU1Dd3d0RGdnTnhJRVBHZ3FRZDV5VGFrRndxcWpxTXZOSHBNdGs4dW95OWxndDJlQjY3eWlmZ0pVODZQWm5QTUpCdGJmb3dVNUhYZw?oc=5) | NewsBreak: Local News & Alerts |
-| 2026-12-26 | [A Fish Tank Helped Hackers Rob a Casino - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE84bDF6SEIwVGh5aHAwQ0daOWtFcDJfWDd1N2VYdk5NS3lOeHJjV25ZbWJmRFFTSW5hZE0w?oc=5) | Howl.link |
-| 2026-12-23 | [Darktrace and Fujitsu to lift cyber defence capabilities](https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnFPOHNZSDBMS0hXR3NNdE05QjhWU1Nvc0MxbGJkdmdzQk1xMjVWak9rdlUtaHlpQllLbWh0bDlxcDZoMW4tVzhhTjRzbkxZd0FIZnRzZVFlTkhlNWEtemNleXh3WFRNZ2UyaG9hQ0NPYXh5TWpQNFR2UC1ialNJVlo2SExXaGgwd2ZuMEJwZG12SlNkWlJUNDNFQkgyX3RfT0drcnNiN25mWDR4NkIyWWI2UQ?oc=5) | Australian Defence Magazine |
 | 2026-12-23 | [IT Industry News & Trends](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OU05oMUs4bVJHend0dFMxTzhjdFNFYmh0engzX0JTczlVUUZEUXZuNTZONkhpanJ5LVR1c3pWanJoZGJRb3hEeDh4RXBNR05uYnVyUU1rU3ZEZUNoTUNn?oc=5) | IT Brew |
-| 2026-12-22 | [Former Darktrace CEO joins InsurTech CFC](https://news.google.com/rss/articles/CBMif0FVX3lxTFBucWlyZ2JocEttLV9YNVhWX1ItNDlsQVlxU0g3aC1ETUlDUUowZjNSVTVIQl9NLW0zODE3bWt4Q1o5NW94RlZjWEZlQ29saF9NYnExOWJIQmt2bVhDUHFsbWItQXFRZlNmcHdXRTNKY3lPUzlzUW50VE5KMGVSUkE?oc=5) | BusinessCloud |
-| 2026-12-22 | [Golf Australia cyber incident affects 4,405 golfers across 38 clubs](https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnhxQm85cllhUGcxdE52X2xmUGZST0pzaDFjeGFyY1ZOcWhkOERDdGFoTGdJLXlOb2dCenN4UzU4NWJuV1FFZHBDUG9MV29WTGhvX0s4SUJuWmtvWUtEZC12TkNqdF9xSV9ONUYzSjFfbWdNNkRXX0JjcjdzanRoUDlGeDBZTllZeFJCd21hQ0JuWEg0RGI0ek5FOXJUQzJXUUFn?oc=5) | Australasian Leisure Management Magazine |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

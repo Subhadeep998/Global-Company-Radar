@@ -8,33 +8,33 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-30 | [Treehouse Price: TREE/GBP](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xc0lsVTFZUldPYzhRRnJFZHlsQWFZOGo3M1FHRTlhVXhpRHRSbmJ6ZDAtc3NENjRtSVM3ckdMLVowSjFJdFpRQmJmWnRsNjFjeG5Jcw?oc=5) | Revolut |
 | 2026-12-29 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
+| 2026-12-29 | [Revolut Launches Perpetual Contracts Tied to Private Markets](https://news.google.com/rss/articles/CBMiWEFVX3lxTE40TVpsVGJxM1J4Z1VBSVdyRE04QmZkcnJYd3ZXYUprWE14UUdWdnQxUng0dDJGcWc4NHhXZ0Q3XzdQUXNFRU5LVEJiWWppdHRQM2VKMXJrc0I?oc=5) | www.tokenpost.com |
+| 2026-12-29 | [B3 to CAD: Convert B3 (B3) to Canadian Dollars (CAD)](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BdU9oN0tiV2ZORE5qMUZkc1NlNk8xSDVUelhXUFg0d0lYUmtUYVBRaG1IbzVnT0YzT2wxbzlHelo2WHZrbEdfU0YzZ25XZGlYb05UZjI1VQ?oc=5) | Revolut |
 | 2026-12-29 | [ZORA to HKD: Convert Zora (ZORA) to Hong Kong Dollars (HKD)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yY1JfRC1XSlpUWi1EQWo0R1Y2a2VBXzdlQ2VFcjRTazFsWEE4Q1M3SDAwcHFDR09fWUNPQlhhb1VDWXpKbnhCYW1UNWRZSDRWVmpoX1YxM1JUZw?oc=5) | Revolut |
+| 2026-12-29 | [2Z to DKK: Convert DoubleZero (2Z) to Danish Kroner (DKK)](https://news.google.com/rss/articles/CBMiV0FVX3lxTE16dHZUV3Q5Y0VMSHhPdnBtelNZRGY2Ul9Ja1BXM2p2Y0hKR0tVQ1RNV1ZUTVVSNVJJbjFybU41a3F5MmJlMEctY1o1R1U5NDBlVUYySmdYUQ?oc=5) | Revolut |
 | 2026-12-29 | [ZORA to DKK: Convert Zora (ZORA) to Danish Kroner (DKK)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcmtUVXdnR0ppSU5pVHJvdTAtbkJkSU9GY1RoSWJtdnpta2QxZ18yUFBTOEtYY1ZvQjVoeHdJUUdBbzFuQUhuamw1Q0ZOUWpnXy1EdHpFR055dw?oc=5) | Revolut |
-| 2026-12-29 | [Radisson Rewards Revolut partnership expands loyalty](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXVrR3JRdDRVS01nWU1Vdm9rRXRycndJOUFPYThvdkpYMXRZeEpYLUVLS24tYjFEa0NicTFjSXlfZEVnMWJYcHFqSnJVRC1yMHN3a0dmSnQxWGM1RmN5eG5xcXI5cEgxTVpoTWFMQks4Vi0wVzNhTG9ZbF9kaHNneTlBcjBCZHNF?oc=5) | Travel Daily News International |
-| 2026-12-27 | [Looking at Laneway Tix? You Can Score Discounted Tickets – and Get $50 Cashback](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZNjM4M2hWQTYyR1hpSFpVVHFpV1BENklzbHYtZml2Q040bFVySDN4SkwxVjRpMFRZWkQ0aTIxRXdxc1hMNlpMT3pqTndVVXFqZHhpYmJXcldJQmpZa0o0dXNSTEJUbWV3bkREd3hBZ0prUkczWGtabld1eUhYYjA?oc=5) | Broadsheet |
-| 2026-12-25 | [IDOS to CHF: Convert IDOS Token (IDOS) to Swiss Francs (CHF)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE03bmFBWlRJV1RQNjFBZDhvUFU2TTdrLVpPdk1JcUFNYUlmck9lYm1hT3ZWSEVLMEJicEZuNi13ejdKRTNUTjM0bGdyWHlqRGo2ZFFrbk45R3FYdw?oc=5) | Revolut |
-| 2026-12-24 | [Revolut Crypto Trading Disrupted as Investors Report Blank Portfolios](https://news.google.com/rss/articles/CBMiekFVX3lxTE1teXpDYUk5MFFJZ29zeUkxY1g2SENBTUJHaGlXRXBMOHVNS3JqZEwwQ3BhQlJQU3lwc0RvTllnY25ZSU5uWE1MeHJwamx3V3haTnpHWS1BbWtRYWU0bERvS3oxNlNGc2c0cWhuUGtaYzlfTmlNVUppYXd3?oc=5) | BeInCrypto |
-| 2026-12-24 | [Revolut to Delist USDT in Europe as Tether Skipped MiCA License](https://news.google.com/rss/articles/CBMiakFVX3lxTFBFd2hZb09BbUlaTmpTT3QtclVEVWlYUm55U1JiN3VhX0dyWXRLMUtSOExTR201S2VtekNSMmlmS3BZVWZEX3duTEY5N01OTF9zbmpUbndZbnZTV01talU3dDhRWDVycEtScXc?oc=5) | BeInCrypto |
+| 2026-12-29 | [Radisson Rewards and Revolut link everyday spending with hotel loyalty points](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXVrR3JRdDRVS01nWU1Vdm9rRXRycndJOUFPYThvdkpYMXRZeEpYLUVLS24tYjFEa0NicTFjSXlfZEVnMWJYcHFqSnJVRC1yMHN3a0dmSnQxWGM1RmN5eG5xcXI5cEgxTVpoTWFMQks4Vi0wVzNhTG9ZbF9kaHNneTlBcjBCZHNF?oc=5) | Travel Daily News International |
 
 ## 📰 Latest news (last 7 days)
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-30 | [Convert 1 Canton to CAD \| Canton Price in Canadian Dollars](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wRk9JT1BpRGhOWjZOTUpKUFRTSmQ0WWlrWF95Tlhiem1vaWNHNEs3SFZ6RkZVaGRGalhzRjQweWQtM0tJeFRaZDVXUjhQUWgwTXJkVmJwZnFrZzBJUi1QdmZ6cXQ4UEE?oc=5) | Revolut |
+| 2026-12-30 | [Treehouse Price: TREE/GBP](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xc0lsVTFZUldPYzhRRnJFZHlsQWFZOGo3M1FHRTlhVXhpRHRSbmJ6ZDAtc3NENjRtSVM3ckdMLVowSjFJdFpRQmJmWnRsNjFjeG5Jcw?oc=5) | Revolut |
+| 2026-12-29 | [Revolut finally launches debit card and app in the United States](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QN2RPclVhT2tXTjgzVVBPeUd5bUNGSS1ZSEV1cUtzd1A5ajRveGNvYTFtbFIyeGg1MHJkV1prQ2dPYkRkalFuQXFCaDBtOTJmUHJleHhEX0Z0Zw?oc=5) | Mashable |
 | 2026-12-29 | [ATM Rules Change as Revolut Prepares to Enter the Market](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTk1V3lrUVRRQUZudjVEVnFYU084YURrMkcyaEVfOTl0NklnNTdtNHo4eWtBWlY4Nk5WTmNYN25EVDFNV3hBaGMySy1vNEthcElFb0RFS2dYQk82Z2ZWMi1tTjhlUHBuT3Babml1c0R5VlFoVHBJX1h6Y1IwWHZxOTlVNXFGUmlt?oc=5) | Hungary Today |
+| 2026-12-29 | [Revolut Group Holdings Ltd (Derivatives) Price in Indian Rupee (REVOLUT/INR): Live Chart & Market Cap](https://news.google.com/rss/articles/CBMiekFVX3lxTE40bnBubVNHeXZ1TkdUVFNSZGZBNWIwNVJzN3VwSTY5NVNzUDBPbWhvakg0c0lCQmdFU2tDNmtPYll1NktYZWh6b1JtTW1jUnJHa2hiSFdiUUppVDN1U3dXWFdSNmM1amc4M05nZkxFckU3bmhvSDIyemJ3?oc=5) | CryptoRank |
 | 2026-12-29 | [Neobanks – News on Digital & Challenger Banks](https://news.google.com/rss/articles/CBMiQEFVX3lxTE82OUtOcXVQLUxBUFVBQWZuaENlSFVhWUhieDJEbk9Jb1pUTXV4YzBTX0Z3Wk56QXZ2RU8zZXZPQ08?oc=5) | FF News |
-| 2026-12-29 | [Convert LAToken to CAD \| LAToken Price in Canadian Dollars](https://news.google.com/rss/articles/CBMiY0FVX3lxTE03V2xFZ01yRGRhZGtfcTZRblJOaHVGcHBDMWdPN2VJS0wzdW9OMWRUNTVoV2FkOXJMNUJpekExcVpzTGtEWEx0MTd3ZnVidU4yZC1PV0doZ1NQdEtrSWhXb0k5Zw?oc=5) | Revolut |
-| 2026-12-29 | [ZORA to HKD: Convert Zora (ZORA) to Hong Kong Dollars (HKD)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yY1JfRC1XSlpUWi1EQWo0R1Y2a2VBXzdlQ2VFcjRTazFsWEE4Q1M3SDAwcHFDR09fWUNPQlhhb1VDWXpKbnhCYW1UNWRZSDRWVmpoX1YxM1JUZw?oc=5) | Revolut |
-| 2026-12-29 | [ZORA to DKK: Convert Zora (ZORA) to Danish Kroner (DKK)](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcmtUVXdnR0ppSU5pVHJvdTAtbkJkSU9GY1RoSWJtdnpta2QxZ18yUFBTOEtYY1ZvQjVoeHdJUUdBbzFuQUhuamw1Q0ZOUWpnXy1EdHpFR055dw?oc=5) | Revolut |
-| 2026-12-29 | [Convert Zora to DKK \| Zora Price in Danish Kroner](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wczFNWUhzZm9NTVQ5S29XUlpJVTJ1RlAwMy1VS3dZVTFYWklRcTJxUVBjZzB6bnlUZHlNU2E3YjByNXBySjFHYkxDUEl0WV9LZDFXYXZxMHFhVmlFWEVVZHdhbU9hQQ?oc=5) | Revolut |
-| 2026-12-29 | [Convert 5 Plume to DKK \| Plume Price in Danish Kroner](https://news.google.com/rss/articles/CBMia0FVX3lxTE0zUEVBQU5oR1dSZFhseFJZOFJRTE5lSW1kZE41VnFyV0JlS1Q2VVJiT2F6eFpock1CNlQ1Nm01eGx3SWxvOVlFeVJTVHB6bjNNOUlrZGtZZF8wOUJtNlNMWlNZakZCLUZ6MlVN?oc=5) | Revolut |
-| 2026-12-29 | [Revolut vs Wise: What Malaysian Businesses Can Actually Use](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NbDJDVnh3MGJMTHItc1dJS1BqX0E2cGtBZGozNnZscy11TUNBTTFoZDBWcWFkSGd3amc0V0hzbGdSMTlaeG9PeEpxOEdpWm55b0lkaF9ZaEZsRDBLa0luWjQtTnF5NlRZZGdlU21jYXF2YVlsLTRJcEozX0t5SU0?oc=5) | WorldFirst |
-| 2026-12-29 | [Radisson Rewards Revolut partnership expands loyalty](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXVrR3JRdDRVS01nWU1Vdm9rRXRycndJOUFPYThvdkpYMXRZeEpYLUVLS24tYjFEa0NicTFjSXlfZEVnMWJYcHFqSnJVRC1yMHN3a0dmSnQxWGM1RmN5eG5xcXI5cEgxTVpoTWFMQks4Vi0wVzNhTG9ZbF9kaHNneTlBcjBCZHNF?oc=5) | Travel Daily News International |
-| 2026-12-29 | [YouTrip Singapore Review: Is It Still One Of The Cheapest Cards For Overseas Spending?](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVVrbmpHeUNpQjh4OHFzR09tUTUwRlV2eEhCWm1rS2ZtZ3VJZjZDVjc5bDdkWUJyNmdMSTc3YTBFNmVVVFNycDl1ZkNvMUdoak41SjU0cENocVlOaWNsal82REFXQWhzQVYzZXJodkN1c3ZDcVVFSUJuZ1VkaGtIeDNCZnQtWncyZFhjN04tcHdHX1ZWb2Fybm51dGs5aTZZaGwyaWczWGpsaFp4VzFZczdR?oc=5) | DollarsAndSense.sg |
+| 2026-12-29 | [Convert 1 LAToken to CAD \| LAToken Price in Canadian Dollars](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bjRIYlBMdkMwOEpyQWdXMHRHY2lYSFBNMTZRXzlsRjJNQmFoalhFT2lwREw1ZVlyLXhxQnZJWkltUnFZWHRoWlh0dGFiQlliUlJEbzJKbU1mYjVsdmJxZmNwMDhpQ0k?oc=5) | Revolut |
+| 2026-12-29 | [Convert 5 LAToken to CAD \| LAToken Price in Canadian Dollars](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tNjhTbjFVSkRITEtYZlF1SGdBUUFPVDVVUVVSZWt1akpnQktZcFFPMVlhQ1lUajZTZVRLblVuNUN4bzJtZXVna0Q5U01FN19zVTRfbWtuNUZHbkp1T1pwVWV6alhjbVk?oc=5) | Revolut |
+| 2026-12-29 | [Revolut Group Holdings Ltd (Derivatives) Price in British Pound Sterling (REVOLUT/GBP): Live Chart & Market Cap](https://news.google.com/rss/articles/CBMiekFVX3lxTFBtcFI1a0pMLUQxVE1JcDdFaVFPN0pzbzlraXJVMmxlMnBpOHBZbkhtMXBmMVZOa1JUUWNJVUVLanljVzhmQ0dDVWRRYlhxZTB2N2tEbWpoaEx0cFFwemxXeGlidnBNempGd21XdzZVMV9Yd0dmbUUzQnN3?oc=5) | CryptoRank |
+| 2026-12-29 | [Convert Virtuals Protocol to CZK \| Virtuals Protocol Price in Czech Koruny](https://news.google.com/rss/articles/CBMibkFVX3lxTE5DVTFNVWZHTV9UUHhodXZQVE1EQnhrbWkyY2N2VVdoeEFTUGtkd2hYTTVCQWRyQlc0YlQyTldnVnRsaGM5ZFVGWTh0VXZxczRZdW00ZFhqbnlhd01VY3hTVDZ5ZTZOMkUxYzVqY1dB?oc=5) | Revolut |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

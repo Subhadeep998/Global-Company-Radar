@@ -17,7 +17,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-29.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-30.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -34,6 +34,7 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-29 | [Social responsibility now a condition of purchase for FMCG brands](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVZTdzlhdjZXU19KWTI4aENHYnpNbTFvb3J2WXM0YTRVajIxWGIwdm5scnlad0hMTURVQkpERlNMVzRQemhEYk1SeUhnLThPSnBaMDlPZUhsM3B0X3JpNGQ4aVVod01IdEF4SkVtZk9aUTZwS09DOG13bFZpVlk1Q2xUeVI2LTRhSlFlZ2xkMENxS0xFT3lIWFdEUkxHSGw2ZUpkQlZNWEdkZUdCWS1J0gG8AUFVX3lxTE5zYk1jOEpOSC1OQjNzbm9fMWtPbHRxcjQwZ2hiODhpMVlNQ0pRcHVmbWFZSVVFTEF4bUtPZUNRM1Jwbks3akhTRWlGZXhwMUxlcG9mYnlIclJFWnNVdXRUYkRmcl81aHVaQTNSa2ZEaEh3cnN1MlpCdFNCU0d1RmhRSFRiVWQ4bG8tbnR1N09OR1AyR3FBTFgyemdIWnRrN3NHRDNSM0JpU1gycWhoYzVSYm11NVk3eVl6M09R?oc=5) | FoodTechBiz |
 | 2026-12-28 | [US solar capacity to nearly triple by 2035, says GlobalData](https://news.google.com/rss/articles/CBMingFBVV95cUxQaW1Obk5ncXFNQi1xQ0lLUzNMbE1JeXg5MXhCZ0xkZzNOcVAxQk0tOV9ZQ2RYcW4wVHNqdHJrREVBWDNqaDVyMVcwTHM2VEZWTHMyVGkxMV9hQTk5RUNmdVpBaGpXQmhlaGhza2VfTkplY25pd1U2VFFNNTdTYUc2UWNuSkRjTUZnR19oZ1ZLeFBidThLd2k1b2tQT1NjZw?oc=5) | Sustainability Online |
 | 2026-12-28 | [Barberry and barberry-derived berberine moves from traditional botanical to category innovation opportunity, says GlobalData](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTDNrTnlNendsdDNMUTUtYTRMZHNhUHRxbEJzaFM5enlYWmtaN1YzcjZpYXZianBEb3F2LUxBUVVMTzVKNmlKU0dKTkFqcEtuVXBubkpEOUdzWEN6N3RoSW42ZkM2WjNoWHRRNUZyeGtWVlRPV2s4dUI2XzNINk5pSmZuOGhwVm5ibVVzUGY1b0pqWU8ybGh0V21Gbjd2ZzJBVTdiWW9jdk9IeDBKamx3aFNTZmhWblpHVUduUHpyUi15MXRVdlNjU3k5R0ZMNG1qUVN6S0pBc01jU3R4S09DWGpHdDVRbW8?oc=5) | Asia Food Journal |
 | 2026-12-28 | [AI powered shopping can help retailers and brands win time poor consumers, GlobalData research](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMVl0LVU4QW80bldpQkt1N3ZiS0NQYVN1alZuUXNXNXZDMHU2VEI4VVlUMFBGWWtSdGxYSlN1c3hQcUlSMFhKUG80cUl2by1BMmZidTFCc3didmQ5SzVPTXZsbjh3eGtxOGd0aXlyQTBqUTVPRTZYX2tQYlVRaHFjNlZnOTNLN0JCRWpjZDVCeFVkM0ZXSTN4WllPQ1ZrZDV1bEd6ZXZqVEN3SXZUdXJfTlgtdHRzNERtdkNOR19MaE5VdkVKMlpVRG9Mc3hSdFQySHFIQm5adlFtOVJodVE?oc=5) | Retail Technology Innovation Hub |
@@ -42,8 +43,7 @@
 | 2026-12-28 | [Food brands look to regenerative farming to secure supplies](https://news.google.com/rss/articles/CBMifkFVX3lxTFBMa1dXSnJXdHR6QWJMYzd1TUxCb2wtQTU3ZGEtTkFWSDNaSkdraVpqeGxtVVdCb3YycUJ3R1VSSm55WFZWaGMxQVFkMXRXd3dna0MzNS13RHMwR0puRFNJT3NsTlZIcElkQWFuejJ5RTM5UTF0ZW50NG1uTFhnZw?oc=5) | Business Matters |
 | 2026-12-27 | [United States solar capacity is expected to nearly triple by 2035.](https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ea3dBUHpFQzhVWUNyTVZsWHM1ZUZ5bWFBMEZTR2tzdVByVDA2aXVLM0RmZkRMaUdUdTNCeUJIa0dIaTBBLUROdHJpYlk2M1l6WU9oSVdRd0JOTWt4S3U0WjNuSjNkd1hBRmw4ck04VUVIbFU?oc=5) | Canal Solar |
 | 2026-12-27 | [AI-powered shopping can help retailers win time-poor consumers, says GlobalData](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmRJelFRMjRYTm1HTnY5YU83dmFyR2Z1SVhHM3k1bjhmSW9nTEpiTDRTVGg5bkxCa3pIZXRUOVFFYmU4TU1weVo4Tjh3TVFlRk9fODhWbnhKNWFVeTZGWGtBeUpqOGxsVEZmWW1paDdDTGtlbnFsZFZLLTQ3VWYya3dFSGVwX3BjRnhKd2laSUZSbWNnWjQzSFFUYUcyN0NLaU43S1p0eHJZOFBwSF9UQk5n?oc=5) | Technology For You |
-| 2026-12-25 | [AI Shopping Agents Reshape Holiday Purchases in 2026](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EOWgzR1hyUElVRURiT0NKa0pOaTJVbkZVNWI5amRwWXBSOTNPMmRZTTlQUVFScDRmN1hMU25sSjZUWGxnX3V3RjNqS0ZRdTMyTS15NmZJMkVOdUcyaHFuOUsxemMzUQ?oc=5) | Peradaban.id |
-| 2026-12-25 | [GlobalData Forecasts Indonesia Pay-TV Revenue to Hit $1.5 Billion by 2031](https://news.google.com/rss/articles/CBMiekFVX3lxTE83UWU2S1g1MHNGNWlaSW81SHM1b3V6X21zOG1URnVJekxHc1M4cUtRNEVfeGxGTHo5dFJtMWwxRkpXV1NPWVFGclJUNzY5My1DZGVkTkhkVVlYOWdsLU9MMGdHMUJRNldnVkpTYW1CUWowME9DTjh5ZUF3?oc=5) | JBKlutse |
+| 2026-12-25 | [Rising AI cyber risk: Cyber insurance premiums set to almost double by 2030](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFE2SnZjYnBRSlNLdndmR1NmdFlQclpYaktCUnNucTA4R3E3c3FUalZfTXFkcXF0aldSU1RjejVnYWpQRzVGNVF6NGJQSWdoRmJvUmRiOHBDSC15dkY3dTk2T0dXTUQ3a2ZycEx2QWtEdzhoMWlzNEVVZmlDSkp0N1Z3QXE5eEc2YkVkM1ZMaWJIN2prXzZwTTB6S0RTRnRZWGctdU1kaVZaaTktbWRUNWJnU3k?oc=5) | Cybersecurity Insiders |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
