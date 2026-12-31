@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-30.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-31.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,7 +25,9 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2026-12-30 | [Net margin % of Becton, Dickinson and Company (TAH) – EURONEXT:2BDX](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbEk5aWl0YkNIN3FFNHAxY25UcHdIYjE4cU4tVllwR2lnVlhuclRvdnp2aEFjRDVXOE15Y21meWdhcE1jNXF0OElTS3JQTHliSVVXS3BlRURGejZlRGVxei1ldE9Mdm90c3ZVaDRtWW9tOWhlS2EzakRVdEdnb0E5OC1DWU53SGFrZExSTDZJYzc5YzlWS0JBUGVR?oc=5) | TradingView |
 | 2026-12-30 | [Becton Dickinson (BDX) EVP Michael Feld Sells 204 Shares](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaTA2Y0dUZEdhNi1WTWVHb1pMN2NSWDZWSTlZZlJnX1dPeFFFZDRFcUdPdElqQnJCQ2pvbk1kYTB5OUtBUkp0dUxTNmIya3ljRkF1ellVcFlmSU93WVdfalU5UEJ6SGRpR0Q3LWlQWGVpSTN0QVR1Wmk5OTRJVk96N21xZ05CZ0hGQWllS25nY3M2LU9xWmtFUQ?oc=5) | GuruFocus |
+| 2026-12-29 | [BD to Present at the J.P. Morgan 2027 Healthcare Conference :: Becton, Dickinson and Company (BDX)](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWItak1ubmR3eUU0eWd5bjVKN1U3ZjBQcXhVemp4WW9ubGxQQWcwVUtNYlJpZ1dNYXZFdUhnQ2lyU2p5QlVIdmRUTXhyXzhIX1ZhbnJ3VlBjMEdlalN0MmJNVzVXUHVsU1dtbkxBMkF6cFRsOW96Q242UEp3MnhYSUdkenVZbTVYeFlIQkt4Y204NWhERmFtUDZDajJaOWZtb2w3dzZNaFowUDFfbFJhZlB4ZTRyZ3hLLVVOTERR?oc=5) | Becton Dickinson |
 | 2026-12-29 | [Becton Dickinson executive sells $43,303 in company stock By Investing.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2lvbVRxVDZYMzllNWtTeVdMbEM4cTJGcFdZdERTaW53cmlFSXo1YjU0MTFVNVlDNlJwclNvWVNCbDFwbzhoNmtJTVFMSl9aWnVVYXktbnVxXzYwTS1CU2VTN05NblRaV09IT0hHNjJESWxHd2tjNC1fZHdmNHRHXzZOWXBpUWhiZzgzUUxCcGxqUzBsWnZWaV9LMkMtLXNiWkJnRWpTSkZuMk84cTUtWmZscDlSN0k?oc=5) | Investing.com India |
 | 2026-12-29 | [Form 4 Becton Dickinson and Co: Michael Feld (EVP, Chief Revenue Officer) For: 28 December](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTXNoeXU5a2MwS2tfeWo4ajdzUENPdVJHZXRCX2lrY281cy1IdWtNT1pucTdDbVZiaDdhemZJNXg2TDNPbHdmSUphN0ttMHBNdDkzZk1oWVJVUTBQaTFINDhTTGhJVUlkZGFEcWFZOVpPd25IM1podG93Qzc2cHBWUXNrTk1uLWJFMllpQW5ab3g5YzNHeU5rQUdpX0F3eUkwX1JkeHpXemctclhPY0h4RWE4Q2kxb3UwUnpUUnNMUUxVUTdQd1JwTURoRGotWXF4VkV5NTZfSURPbzlvanNV?oc=5) | Investing.com India |
 | 2026-12-29 | [Michael Feld Sells 204 Becton Dickinson Shares at $212.27](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnpndVFsSlVfX0lXMUpCSHRKUE94VkdJNDdOZnR3M1c2bUZiYUVuXzdGZGlhdllpbUZicHRSMUlHeUhTQnFmT2ZJME8ybFdDaTZLRGxlUHl1WUJDc09CNDBCRDRHTDhsNFZYME9VTXY5WERINUVIcWZfV0RqcWZZMHFJMzY4SzVFSUNYMTZwX2dKc2dtdi1OcDdn?oc=5) | kalkine.com |
@@ -33,8 +35,6 @@
 | 2026-12-28 | [Becton Dickinson (NYSE:BDX): After A 35% Rally In 2026, Can Earnings Grow Twice As Fast As Revenue?](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wS1p3NFVsWnByaGZJZVNKMC1wN1lsTGNhSThQTVNJUmF6T1NPMzhvbjQyZzFFbWE1aFZYM2J5emtFSWo1akpYZGp4MTBlMjR6akJjU1ZnbFJyWEZvZktEcFVDWQ?oc=5) | Stocks Down Under |
 | 2026-12-28 | [Becton, Dickinson & Co. — Financials](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kb3pZY3dpS29mcE5LbHpsMncyUEFfNDR5ZXhzTGYtTi1jOVU5bFNBZVRZbll4bGRtNExSZ3U0b3BheTZkbE4tTks0TDdTNlp6N1BVUnQzd2xTaE81V0NPZXVNU1A?oc=5) | www.sharewise.com |
 | 2026-12-24 | [Becton, Dickinson and Company (BDX) Company Profile & Facts - Yahoo Finance](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OU216aFpYQzRxTElLcFEtcDFTZjNMel92ZTVzaUg4SWhLbHBiXzl1d3VmR2xYazdRMFduVTJ4dzE1Vk5EUVc1YzBXdTlHdGh5VGd1bXVZTEF4Slk?oc=5) | Yahoo! Finance Canada |
-| 2026-12-24 | [Becton Dickinson stock targets 4% organic growth through FY30](https://news.google.com/rss/articles/CBMixgFBVV95cUxQenhDa1p2QXM3Ti1sMFJ2bFU1Rzl6YWszZHp6NmRSTjdQQjQzc3AwRzJCM2F2REJ5emVQSThVMUM0NVM0YmhIZHhwT1BfbUd5VDR0UDF6ZGhXSmdGeFhvMnBaOUtJT1FHVUtpWktLYXhhRXdOb2xrZFlDUk9mRDFSbnllakJiZ2hIY3dIeFQ2d2FVcW9YbW1KcWdEaWNHbmx0VUl6N19wY1huQVNFX1RPZnN6MnFhQjJwelZTdkJaUWV4S0psSHc?oc=5) | AD HOC NEWS |
-| 2026-12-23 | [Becton, Dickinson and Company (BDX) Stock Forecasts](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmltX01LWWxMUzVBcFZOZGJsSUZFRU00aWNvLXhSTXpia0JPem4xTFNVZXBoREE5NTlrQW85R2pwNHhtV0ttbk1YVjljS0oycHBTajRDYWtLVWZNdkhlN28xQS1HNVFNY0h0STRqcVNwbTJhYXlkcjJNUFZVZkc4emlzX2pRYlBvR1VsWQ?oc=5) | Yahoo! Finance Canada |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
