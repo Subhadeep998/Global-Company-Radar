@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-31.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -30,9 +30,9 @@
 | 2026-12-29 | [William Hershel Smith Obituary December 29, 2026](https://news.google.com/rss/articles/CBMidEFVX3lxTE12MHRYSldiXy1mZkRBMFpZUWg2REwxZFBPTG04anc2NWtLQlhhb210WE9UbGdqcXItNi1uTmpoMGpEbXB0YTNFeW1QdUZnQmZLNDRoOG1Ybk1jUFg5ZlUtX25JUnVhY0lFLWl1aTg1RFlMSDVz?oc=5) | Riley Smith & Sons Funeral Home |
 | 2026-12-29 | [James Michael Smith](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc2phMExOWXl6R2ZjbjhzeGNTRGhQLVJGWkJ5dGVKN2I0MlJiSWFQektuaV9MNzE5UlhOd2NIeklzb2pYYnY3M3FrNUxPbUVaR28xeWhrUXZHeUhrRWg4Zk1aRHd5a2hFYjhVUm90WHlhdDRiQ3ZfdXNXNkxNaVZMcQ?oc=5) | The Press Democrat |
 | 2026-12-28 | [Erin M. Kelley Obituary (1977 - 2026) - Aurora, CO](https://news.google.com/rss/articles/CBMingFBVV95cUxQTzloQ1czSENzN1Jmb21GdEJlLVB1dkdSbWJkOWtyVDAyTVBtcmVWWEVmT0VzQUYzNl9yZVVfZzFMRTVVT01UV3EyaTJFenZFZWFFUC1UaWJuZkppN2cyZjljSG55QVZROEdnUmFGQVlHa3E4dWQteW5JVVdmLWRJOGdiaFp5NmQ2TllJQXN6V0M4bHdOVGN4YmVXOEhkUQ?oc=5) | Denver Gazette |
+| 2026-12-28 | [Vera Leona Beck Davis](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3NkX3dxbVI5MHdDMVBvMlNTV21HTDJEVV9JTVNWQ2JSeHJ6UWJYUU1nVjJMLVd0ejgtYWZOSWZibXhnWUM4WWU4U0g5Y3hPUU16YTJGOHdPVHh6ZnhlRk40aHpuRkQ1ZEQ1b1VkV2FrQ0FVRi1UTkoyY2dWSHFFb1U2OGF6Nm9CZlQ3VWdyR2NvVldqUVZqZEs4Y1pEeUk4YkRndGREb3doak43MV9mNg?oc=5) | Lexington Dispatch |
 | 2026-12-26 | [Jebbi Marie Campbell Obituary Dec 26, 2026](https://news.google.com/rss/articles/CBMiX0FVX3lxTE84ellhSHJuREdYVjlGU0RLUUxZVnE5WmFTOFhsRGpDVnBEY3FLWHdFQmh0VEpFNUVwVjZ3UmtFN3cwVUhoTUNLcFkxMGVKbW10cDRrQUtxZDBueksxMnMw?oc=5) | Mynatt Funeral Home |
 | 2026-12-26 | [Christopher E. Johnson](https://news.google.com/rss/articles/CBMidEFVX3lxTFBIVnRDUjhlWDFGLUxBUnVmNnJjVzhZNDJnenRfbmhFRXlqTlgxdlB1LVlmN2tEajNCSEVvRVo3YUx0M0s2VE92V2ZzRkF2REFiLVc0LVVVYjJqblhfZGdpcXdOcFhqWUVReWlCY2xrNjZnc1Bu?oc=5) | The Press Democrat |
-| 2026-12-24 | [Smith & Nephew plc (SNN) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pc0JFSThiQTFMRERlV3hJbXZpQjdmaVJnQi1hV0FTUmhsQTdWQmdxaWZVRGx0SGVUbGNVa1pVN3NYNnllaW1fNmdNSW1KT1dy?oc=5) | Yahoo Finance Australia |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

@@ -12,7 +12,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2026-12-31.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -29,13 +29,15 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
-| 2026-12-31 | [Blue Cloud Softech Solutions Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWldpTnFvWWs0Z0hBYXM1SFNLWVdIQXNWVk5YQ0RHV0dHaG5VY1RYT3djc2ZHVHBiczNBR2R5VE1rcDNmNTNhQmIxd0N1RVpSaW42V0Ric2RQUzhSRzlhWE9janRrVXNDT2tRaDA3TWxsTHRONlRVVDhlQmk1cTNmRFhJcVBRc3pzUUZqbGMzaDFlX2c?oc=5) | NDTV Profit |
+| 2027-01-01 | [GACM Technologies Ltd-DVR Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVM1MV9DcUlNbVFab19uWW1qcmtRc3RKWW5wM2xLbjJTYk4wc0ZkemtUblFRRlFnSmlQcWhFTU1PaEVFWUU2cFFQRFBpRkhFdW1nN01ZQ3k2a1Q0YlBiQldmdXRDQUZBTUhrWnhXWHdmTkpBNW9pTWNQeDlxNmo2NVRyM0dzX2JY?oc=5) | NDTV Profit |
 | 2026-12-30 | [F. C. Kohli - First CEO, Tata Consultancy Services](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5YNWs2eWJ1Z1VnVjRXcUNRN1gzMEY3ZGNKYmR6MzB4OFVERkUzQlppc3k2X3ROanRFclJGUWp3UUhCZlU?oc=5) | yespress.io |
 | 2026-12-30 | [ACS Technologies Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDbkRNcTRFTHp5WHZfNUVhNUQyU2MtMnQyTGJnb0piMENsQ0FNU21wLW1TODNyaUdPRjI0UVh1aC04aUFlRE5NbUc0QkhNSXN6NUVGLTJacDFrU2dEbms1d2tyYXBKQ1BSdUVvYkJuaHZEeDVOT2pWQTI5bVVGekE?oc=5) | NDTV Profit |
 | 2026-12-30 | [Neusoft - Software for essential infrastructure](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1VRGtvSmdkcm1jMWVfRmhLenF6Zkk1Y3BXbWQ5MDBtcXRqSGtDWDhtVUNjZzBZQzdxcWhmNC1LTjI?oc=5) | yespress.io |
 | 2026-12-29 | [Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0g0OFFQVXNwT1BrMEo2MWVSMlRDQ1d3UHpRb2RMU1lURkJETnpxTVNLVUV5T05ra1BUdUZfQ1VrWG5lRnp4bmxFcHg0VGt1Rmo2alREMkdJcG5XbEp3ckR6M0hfWEZreW1TWFNKekFGQU1rMHRLLTNpQm9KeHBaamVEOUV2enBtX3pMYUxsQ1hFOG81Z3l1UFZPdnVLSllPeUpqMGlrb2ZOc1hZcHVIcERmay1TT0RBSUFIYnJSSTBSbV9yRjVtMnQ1QUk4V2hm?oc=5) | marketscreener.com |
+| 2026-12-29 | [Social Worth Technologies Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMiggFBVV95cUxQSXJ1ZXp1cGVBYUJjaU5CczdUTFduaDJIQ043MzlWSGlzZm84TXlPUGduejhJVVVidWpXQ2FDd1Rhc241ZFlxRElUUzQzd1RjWmpJN0JCMy1ydGRvdDU1cEZJX1l5UXhudlc2YjQ0cms4UzVleWpHeXltN1VsYi0zOEhB?oc=5) | NDTV Profit |
 | 2026-12-28 | [Tata Consultancy Services (NSEI:TCS) - Stock Analysis](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdURVTVFFYVdOREE4V3lFMlFNRUQ2SF95TDNpekozUFo1NnZ2SE1WYkZEV1B2cHhNQW9LM2lPeXhydDRzYjdpbVFlQ0dCOEpXVjJkOVBmWkRfcUY4Y1NURVRlYnVUT0hSZ0dfemxKRUpBdGRpUVlmVGJ0SjRKc2ZDZ1JjUldQTVBL?oc=5) | Simply Wall St |
 | 2026-12-28 | [Tata trusts face legal action unless governance dispute settled, regulator email shows](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN2lYZVE3WFJWNUI5VUV5TlVqRFkxaWpfcjJBYy1BNVV5bkV6NUNhUFlmTXUwLVNCTWxLM3VoTHh1cWtwblVOZm82WTRzMTQ4WkFiU0NZUk9QTDBDbG94Zm9QVzdGc1VsZ0NNSUhxQkhzYkdkMmdzTTczbkF4VnRDTGpBRzZQSHo1QldaVUxPVjl6MFMwVkdSaGQ3b0p6WDVEU2I5b1RVMHo5UHI4NFFQVnlkYzVCbGxUV29JLU5LSGo4ZGY1N016MmFhRW1hMklJYmVDeQ?oc=5) | marketscreener.com |
+| 2026-12-28 | [Blue Cloud Softech Solutions Share Price, Stock Price Today - NSE/BSE Live](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWldpTnFvWWs0Z0hBYXM1SFNLWVdIQXNWVk5YQ0RHV0dHaG5VY1RYT3djc2ZHVHBiczNBR2R5VE1rcDNmNTNhQmIxd0N1RVpSaW42V0Ric2RQUzhSRzlhWE9janRrVXNDT2tRaDA3TWxsTHRONlRVVDhlQmk1cTNmRFhJcVBRc3pzUUZqbGMzaDFlX2c?oc=5) | NDTV Profit |
 | 2026-12-25 | [Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5) | Simply Wall St |
 
 ---
