@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -27,8 +27,8 @@
 |:--|:--|:--|
 | 2026-12-31 | [Matt Cole](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OWFNHZjcteWRWZTVQY05PQXBEV2xUVnJ6WFhoU2REc0NPa2h6SlVjOVpCdjA0N3Y2czdxMTdGZXFRemc?oc=5) | yespress.io |
 | 2026-12-31 | [FTSE 100 Name The Sage Group (LSE:SGE) Heads Into 2027 With Accounting and Payroll Tools for Business Under The Spotlight](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcDk4VVdtMGxzRC1UNDBUMUlZeVY0ZS1tTzhCMzZkYml6T0JpaWhoZmtFSHNBRkhlc0lwdVBDOWJOYU9BNG0zOHZRZjllTFQ1ZXRISWotb2hvQzBsTWNDeENIUmwzZ0FOcmxfdURQNW5YTEhiVjB4T3FPdGhzRWVRcTdXbHBfTG10NE9NWjI3S181OVU4RmhkcU9OdThsVlF3czg1c3FzeURjRmpUOTUyUXRZdVFDWmFlQnFoLVlEMjYtTExHaGtfMzBjazFQSHFlTmJmbHB5a1I5T0t2dTNHOTBDdHJ5NUtLVjg0bnBhZkxnWlN2UEtN?oc=5) | Kalkine Media |
-| 2026-12-31 | [Tony Connolly - Executive Chairman, AccountsIQ](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iTjVjOHpic1U0ZVdkdVpIaDFtMlRTeHczMUtNN3h1VllBblBnaV8yMEdBcG50WENfWDljQWVGUXZSSWdmUUFVRg?oc=5) | yespress.io |
 | 2026-12-31 | [Sage Group Discloses 910,869,700 Total Voting Rights as at 31 December 2026](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkNjajlrQjVFeVZCU3Q1UENaZU1INlZnbWY5MC1lNmlvZGRxbXM2NnNKUFh5LVB5eGRPaGtmVTJIdnVrVGRGZjVIQmJ4aUpVSmsxaFRxTVdpU1ZLYVRmR0VkNm53cTlWTXRkSkQ0UDlpb1NuOVFzSVc4TkpVaW1SWlAyVFBMYUxlMU9HZFhHR1pMS2dqekF1dy1uZEdyOWdSMFpwaW9xR0NmMGNBQ3FhZE5SNjM?oc=5) | kalkine.co.uk |
+| 2026-12-31 | [Tony Connolly - Executive Chairman, AccountsIQ](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1iTjVjOHpic1U0ZVdkdVpIaDFtMlRTeHczMUtNN3h1VllBblBnaV8yMEdBcG50WENfWDljQWVGUXZSSWdmUUFVRg?oc=5) | yespress.io |
 | 2026-12-31 | [The Small Business Copilot: Can Sage (LSE:SGE) Make AI Pay?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUlGX2dheHZLd0JLT2E0VndlWTYyUDlNeHdHZkFJY00xMzBmNVR2X1k3N3BqWXFMYWoxN1NEd3FQSDJrUXpIUHMtS01RT1pqenFoU0JTOHNia0JERlZ5MWw4RXFKR1hSQXM1MnQyLURTYXpJRG15S0M5T3pkOGRIMVRmaGV1TUM4bm1uLUZ6TzNlRTYwNG9v?oc=5) | kalkine.co.uk |
 | 2026-12-30 | [Why Did The Sage Group plc LSE:SGE Rise 0.68% as London Shares Extend Gains?](https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWR2M1laS19CQmFKSmhhUkQ0eHBzbkE3RjJCQ0NfZmRBa2VnSG4zV05RNUc2dGhDXzBkTXV2el9mOWlwTGNLU2RLTXZMZlFuQTZYN01MTmhTU3dwYXNQa2M3QnZZRHh1Mm9RZE9QcHVRM29QWkxfcExsUzQxWG80aEdtWFdyaEkzazZqRHNyTzRMWnhUaHIyb2xFLU1FNHZpbTJBYU8tZmhHclpKZXZr?oc=5) | kalkine.co.uk |
 | 2026-12-29 | [Sage Group advances Tuesday, outperforms market](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ18wOXBPaWdEcXlhUFZDdkk1T2hVTl8tNE5xMlNKeklPdVZwZEZWb19JX0IyQmpsZlFoMkJQcm9pODltNkF5WHd3akt5X0JXVkVJT0FzRkJSa1pmMXJKUUs3dHZMRnpaYXZtMVZYRDJQZVdUNjE1VVVYY3Nwc0k2RzhxbHFLRXJwNjhIZEwzZ2dPTjVtcU5UNFZNMWJNRUFTdnlscW5EMThhNEVpVVJ5MjNMMnM4NnZGdThsRDBIWlQtQQ?oc=5) | MarketWatch |

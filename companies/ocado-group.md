@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -26,7 +26,6 @@
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2027-01-01 | [Cash Generation And Margin Progress Take Centre Stage For Ocado Group (LSE: OCDO) As Year-End Trading Disappoints](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQmRsN0NYWXVlWEctRTIta29TLU1IdkR1MkxEU0xFTWJneGFRd2hyaUxyNmdZR0NZQ2JRZE9PNmJGbEZoWTFPVXlsWklQdmxnU21ITXk2Qi1kYkotV0RvZTlVMXpGbGlMNk5BaG1QcFRfZVJReXBXeWZlMzNrMnlVdDRiWXZrZkVYY21hNl9xRjlHalRGZHpmeWVsdXNrX3IwM01IUk04YngtYzk5a3FMaDdZNUxiUWY1YXNlZEkxdTMtNFh5N3RwU2ZENXZXa3VNeWUtUlZNWU1vazloNzlOSVZEcmtENEZWSXVQYmhTNnc?oc=5) | Foreign Policy Journal |
-| 2026-12-31 | [Missed RugVista Group (OM:RUG)'s Run? What Holders Had To Believe](https://news.google.com/rss/articles/CBMimAFBVV95cUxOanZGbG9WRFpLMTVsd2VEUlVuRVNfS0FRSGQtcFQwQ0pEMEw0aFA3a0ZhLVNseG01NTVjY2VIWmxISi1OMndXWExfcDdDUlRtZ2k3NjJ5Vjg3WGY1NEdjVHdSRjJfUkJkeF9DX3pNc2M4WFJPM1JBWUctS0ZCVER2UWFIb0xzekdfWWhsYlBPMjBGZHIzMTdjTw?oc=5) | Yahoo Finance |
 | 2026-12-31 | [Ocado Group (LSE:OCDO) Slips On New Year's Eve As FTSE 250 Watchers Track Automated Grocery Fulfilment Systems](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNE9wU2VZM29nTkh3TDd6MUU2T2IxMGRnZUVsRjdhUndDTEFQMk51U3VXdHJBVm5IaTlna0pQTk9LMWNMN0RNeWVZTkRtMmlRSHZTb19uZ0o0akVaLWNyYVBLcHJFRENZOVk4THNDN2pNaEpDejNjZ0lTem5COGpWQVFFZHBDdElTaE56TUNZUTNBOC1EaWJOSkQ4ZXZnMnZRM250a3RybWxNSzA2ZHVjTEoxQW5WVjFycGlCV2NfbFVDcWdjOElQNWFLc0Nma2xaQWUteFowSTB3NXJHcW85S0lGUzc3Wnc?oc=5) | Kalkine Media |
 | 2026-12-30 | [Ocado Group - Admission To Trading](https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0ZFT0w3Z2tKYXpkVVdBRkdYRzF4bnJrUHFGN29xOEJkWWFYaXg3aWIzdEdqZFROejluYXNtWHFSTmZqZGJMWFRadXpmU1pkNTM5RElkX1Q3U3NSMHB0eEZUWFl0bFJ2NUkteG11NHRWbHFjSzJiTGNUM0l0cDBvTkFPZTBZU3J0MzJBMDVGU29aWmhuSHE0RVEwd0V0NHdJZDVjVg?oc=5) | TradingView |
 | 2026-12-30 | [Warehouse Robots and a Partnership Reset: What Next for Ocado Group plc (LSE:OCDO)?](https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2t5MkpYaHhNNC1jY0ZrRUl6V01Ec1p4VnJod2RqMDdRVkRGYWRsWUxZOExOSkV2NjhQaXV0MUVpTlJQU2tlb3dhcnhvS2JtRlEwMEU3TEM0SWxvR0R4QlNOVFhYWERTd0t6TGFIMkpBRWppSU1SeTdhVE4tdU1QcDVJWlNBT0s0OVludjQwTjVMMTUweDA2bHlQSDdqTE5rLVk4WER4N1V5V3daSXFpd2QzWGFxLVU?oc=5) | kalkine.co.uk |

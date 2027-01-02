@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/Subhadeep998/Global-Company-Radar/actions/workflows/daily.yml"><img src="https://img.shields.io/github/actions/workflow/status/Subhadeep998/Global-Company-Radar/daily.yml?style=flat-square&label=daily%20news&labelColor=0D0F12" alt="Daily news"></a>
   <img src="https://img.shields.io/badge/companies-75-F2463A?style=flat-square&labelColor=0D0F12" alt="75 companies">
-  <img src="https://img.shields.io/badge/updated-01 Jan 2027-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
+  <img src="https://img.shields.io/badge/updated-02 Jan 2027-00CCBB?style=flat-square&labelColor=0D0F12" alt="Last updated">
   <a href="https://github.com/Subhadeep998/Global-Company-Radar/stargazers"><img src="https://img.shields.io/github/stars/Subhadeep998/Global-Company-Radar?style=flat-square&color=E6B85C&labelColor=0D0F12" alt="Stars"></a>
 </p>
 
@@ -27,16 +27,16 @@
 
 | Date | Company | Headline |
 |:--|:--|:--|
-| 2027-01-01 | [**Microsoft**](companies/microsoft.md) | [Microsoft CEO Satya Nadella reveals his cybersecurity priority for 2027. ‘Our focus is…’](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNEdxdXByWXRBaUFpZEFyWUZBdGhWTUVuU1l6RWk1QU1aSDJBd0xyWlgtX3cwdkJHdDlwWWdsd2M3WHRTNFMyeTVFWkppTGlqTVR2T0ROXzR3dUVPbHB1M3RYYzJTMkV5aTZHR3NlYXZIYVNUdVE2N1RGMDZzUlRWMW9CU3RSdzIwclFaeXlNWVp4VEw4N0pPWC1kNEFDd2phRHpMTkZWaDVReloxMjNyTnZzQkV5R2xvbms1ZkhadWdSTmFqZGtzcnp5RENwLUhORlIyMWtNa2Rlek4zUFZYWHdiYVNuWlg3M0diREp6TVppVUc0b0xaYkxpNNIBgAJBVV95cUxOY3ZldllFcGdISVR2d0hYSlc4TVZ1SDBvVkU0N0puQXNWTDk3OVRXLXkzeTRDMkZwb1JBSG5GcktZLVdIdWdKVFBBeXZRLXl4WTdRclBCY3VfOVdaaUhleHNiSy1xZGRJeWdfSXBxaTZPY2VYWEUtT0pzb1NvdkNhUUpGWGFEZkdmcXFZclp5MW1BaEhXR1J3OU1NQlVqSy1kQ3paRkN1SlFUVGhPT0FQRHNlRDVuYVRabGdlcWg1a1JhTTZXZExfcDYzRmNTTjR6d3lMR24zSkxLY1JwT25XRUFQbFp4Rnh3cmp4N3VqOWNZd2dfTmE4VldXdjRvQml2?oc=5) |
-| 2027-01-01 | [**Apple**](companies/apple.md) | [Apple's 2026 M5 MacBook Air is down to its Black Friday price — save $300 while you can](https://news.google.com/rss/articles/CBMicEFVX3lxTE02bWdyRnNWdHNLOFBJelQ0MVdydGtIX3o3S3VSQVlJQjktdDdmc3hmNWk3RkxRbHBJNnBiMXFxYTJmdG9IOXVJa2JoY1ZuclBCSzlGN0hzR2xiQmhkTWV6OENMVXJKaWpHYmdBUDd4UE0?oc=5) |
-| 2027-01-01 | [**NVIDIA**](companies/nvidia.md) | [ESDS Software Begins Sydney AI Cluster Operations With 8,208 NVIDIA GPUs](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDlXNlRKcXNyUVd0VFFhcXZCRzkxLTBTXzdLS1N3V2F4SG1VMnpzVnNjd1FyRFAyeGhDY3I1aVYzUGIwM0pMaWFNa19QRDRUZktpa09fYmw4dndJRU9xRUM0VERjYkJvMjA1aEpmcU52MzJGZWZpMmMyY2dMX0dOVFFzWjByZW5WMEszNGFBclRNYnhlc0lfbkxUZFkzOHRmbW9xX18tWXZlX2J4bmc?oc=5) |
-| 2027-01-01 | [**Alphabet (Google)**](companies/alphabet-google.md) | [Google, Meta, and TikTok lose bid to block social media law](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmZScEROSktJVThBNUxKZzhOWUhuUGYzaDluVlBPNVFGMXhUaURDYTNDU0w4U2ZqS0UwTllMVmRsN2RmV0pDUnpxczh3RGFUdUdjZThCYlRhMEFzZW1abVgtblZEcURDdXBrTk4wVTRRRE1HLS1GRDRpbTlBOUwtVzNwQzZsZF95dnh3?oc=5) |
-| 2027-01-01 | [**Amazon**](companies/amazon.md) | [What is Kindle Mode on Amazon Alexa Tablets?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eF9ieVNFVnFHSlVLcmtiNWpBZ3gyaDlGWW9vbGFTNS15Q3lxaHZLZktGbXlRcGRkeHRoN1paYjczcV9ERERBUmNpLVBNSUtWRUFFWE1FQnJsSTktVzc0?oc=5) |
-| 2027-01-01 | [**Meta Platforms**](companies/meta-platforms.md) | [Meta Pushes Muse Out Front as Promise of AI’s Next Big Thing](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5) |
-| 2027-01-01 | [**Oracle**](companies/oracle.md) | [‘Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSlNnMEFKem1pZ2hJYUk1NmJpalI1bHc5LVkxbjdKYmVzUFBKM0c5cTRfMXktdmZtdUszWjloMml4TmN4TFc0R3I0N0IzNXZJd29QTGhCSUo3bGYxRFgtdGZUZVFtY1QtcXFLbVRIcnhEZXpIWXpsRE5tRDFGdWx5ZmhCck56RktNb1E0UGJIaG5rd25jMzg1cWZvdTQ0WElDMVBNTDBMX3JjcjVrOUtuMmxNMk00WF9scnZYbzRGSXhuTi13ZzUxcnZZQjNlay16UnlPdmZ6MGluZ2Z5UDdCSWg4RndhX01wRGZReXprSUJYVFZXRFNWOEU2TVDSAYICQVVfeXFMUDJoRnQ0a1M1NEIzUnhzb0ctemVWX0lfLWpwa1dsMGgwTjVyWmtBZ2FfT3Y0dTJJcjkyRDd6RkwtVGZtekg5N2FEbjVmMWZRQ1R2OTNkeVZCRExHdWFTZWV0X3V3UFhRc1ozWDJnRW9FNVZXaTdoRGs5bkJacWJna0E3Zl9FRnpsTlA3bHNDTHlQaFJxUmVLbUVxRnIzaFJZaHNnLU1sYjlVd3RuTlY2LVJwMVRHQXcyTEJVeWg5SWQwa2FwZHFpd0pYeTJ6VXRCb2poN2xTcTIyVTNLSG9QeEZPakJ6SWplUTZKUU9SMGFrNVU0eC1Eb19ZWnpVMENtU19n?oc=5) |
-| 2027-01-01 | [**Salesforce**](companies/salesforce.md) | [Salesforce (CRM) Stock Price, Quote & Analysis](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pTVpwU3dHM3piQUdrZHVXWk94TVBnREVKakNfTFhuQ2R0emY3dXZLN2hYN2g3aE96UmkwakNsY2MyVVpqdENxVXBuZw?oc=5) |
-| 2027-01-01 | [**Adobe**](companies/adobe.md) | [CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks](https://news.google.com/rss/articles/CBMigwJBVV95cUxQc05CbkJYczFNck9ScHpfTmNXc2dCV25SMFlFNnZRdkpwcnlUNkhVX0hUdF9fT0tLSEQ3TFBOaU1jT2FNVWZnYmxqbEVTWF9mX1JoT0tfR3FsUzZfMm5MeWJVb2VOSXpCeVRaeG11Mk4yUEhzcTE5blh5MXE2SnBEUXZObGlRZ2lQWTRqcHRKekc5SXVKQkpxTC1CLTFkOEptR0t5dXFTazF3TElid0JZdWxyajduNzVvMmpJcXhIdl80U0Q5YUVYUEtuOWxYQWJfbzRseVloOWY5aWt0czZNNjhsQm9JLWVkM1BOMk5CSmcxMkNfMk5KQkFKcmhqMlphWTl30gGIAkFVX3lxTFBEaExtRV9jSDV1eklLVTgtOVBTYVRzdDk2Tl9GMXpHanh0OXhMOFQxMVRTN0xIWFlfRkVHWjIwU080cTFuRWs1WVJrdTM5dTRydWpuRWktQy0tVlJ3ZUZQSEc4M185TFdaN3Jmcm1NeHlRU3JmX29ZVC1Hd1NpTXQwb21TOEloVTNIU1BiU0xnWXZmMHBhcVd3T2xubm1YcUJocE5DY1FGQ2s0bWtUdndyUUJ5QmZqbDh1cTB0RUhfRGRHUHRrNERTY19OUjdSSC1oNEUwY0pFejdvZVhycjdpMWFwR2RUaWlRVE1Rb3EtaXlsWWtERnFSXzdxNU8yWFg4TUNPSkZMNA?oc=5) |
-| 2027-01-01 | [**IBM**](companies/ibm.md) | [IBM Tells Employees, Including Indians, to Relocate or Resign; Microsoft Offers Paid Exit Packages](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlV4VEUtYjBMWU1mZG9ZM1hvek55WDlrS1ZzTWZhZlBhTkRkVWpKTUFNbS1QeDZvREVyNFJjRHFNRHBic0NnZUg0YmtPX210UGFwYUJ6ZTVFbnlHOHJ1M1VtSWRHUXl4QVQ4ZEk4cXJENExOUzJvNk1xNjFLUVdZWXdhMVR6T2V4UXl2dks2NkFxUUtlYWFnWTFqUWdqRTlLTHIzZ2dKM0gydTE3dmx5bTJ2SU4tMVdmdGhlNkdhLW92TmJEVlducTdPb1hJOVBWNzNvMW5tT0JHcWNUdkZYa3dnRE82Q0k3Y0FMWEJB?oc=5) |
+| 2027-01-02 | [**Microsoft**](companies/microsoft.md) | [Microsoft MAI Cyber 2 Flash: New AI model cuts vulnerability testing costs by up to 70 times](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWU90M1lGSHJoMndtNFczYlJ4dUFVN0JUaHdGTXZxV0VJekpDX3l0X2F3QjVqZjdZbEh4a0dXek10ZnBTTzJScmNCNmFqZm5tT1I1d1V2VEFnYVlVbXZBRVlwdWlQZ0lveTlCc0ZNeE84Sm9DbEZwU0hEZWJSSFJnRzA5d1p6RHJMM2huamxIVXdzSGVZRUM5cWV5aFhPa2R5RjlrUU1CN29ISG5zdjBKSTUxcTRnSW9KdGs5YWRrUzFUS2N2dDZEZFZTYV80S3BtZXBwLU93NlBoUnNGYzFZ0gHmAUFVX3lxTE1NTjgxbjV2THdtZ25qZUZHdk5ianEyQm1ucHJiSlN4dHVhZmRTdmNCaFdnSEpZeUpldjhJS3FoeGltTm8xaVptcjhkN1pYVVZQZl9FM2lUai1aTHRkX3BTdElvUWJzNHp3RDloUnUtN2k4QTl6SjhleVZvSUE2YmlLaXItTW9tbkFLdFNQS3h3eU40blFoOHAtdFdDM0lxT2gyWmxtdVY1OEdqRnNidlJhUUg4TzU1QnA0bkYyUW5pRl9qaVBDc0Rid3NYZ0kwa0RFbHZReU9GZFNRUTg5LUE1ZEZqUEt3?oc=5) |
+| 2027-01-02 | [**Oracle**](companies/oracle.md) | [API3 to End DeFi Business, Stop Oracle Service Updates on February 28, 2027](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNazlwdGlxTk5aQlpkbzh5VmZRMUNHTFlnSGs0NUc2c0lFRmFUTUh1azNkTUZaVUR1X3FBZ09vTjBVWk0xQ0I2ZUsxZTF5R3lab0FSM1hndGVyQTU3dWQ3RWtsU1ZFQU50RXVEbWlBaU9hdE5xS3o0b2J3UTdOMVlQakdEd1JSRDJBR08wWnl1cGthWUVzXzdxcXpsbG5JZ2wxX0UzbzEzOWtOanFHa1oydEJwcHdtTmYyR1dxX3JKRkN1MGdtcjlENXh6NzRWX3hiSGc?oc=5) |
+| 2027-01-02 | [**Adobe**](companies/adobe.md) | [3 California Tech Stocks To Watch After Wealth Tax Fears Fade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXZhUFJkbWNEMFZueHNySFQ4VzBMWC1FZld2cTU3MkFFc2hfQjZHNlI1bElmNFR6LWNEd2VLZjQxMFljTjFVaW5PTVNyNzhHblBVd3Biektjc3pMUFBsVU5MYXhLZEZRMm83clVCblJVektKQ2ZwTlpTcjI2YldSU2Fybi01dnFLUkVkaGp3c1ZNUHlaVHdpRi04N1R6dE9BRGVydktxbzNXaHV1aE8waWtYandfbnN6NHdWb28yYnlsZ9IBxwFBVV95cUxPQjdRYk5lVzN3dkg1R1ExQ1BDRmI0eTFGZVlwM1hPcnI0b3JLRklDY3RkNXRaQmRTZkdoZWtlYUMtZzB2WkNxN3ZrZGgwMTRfcUNXeXo2NW1QTjU5RE9fWWJyLWdMaEhNdWpJZ0tXUnBtX1hpZjFNSWtabHlFblFhWW1OaWRkOFo2MXhSQ3B4TGo4UzZXWDhDWjVNV3VRVHIzb1FmOGNLc3JIM0s0dzhDOTNDdll4Szc1Wk1VLUFYbHBkQ2hGTllF?oc=5) |
+| 2027-01-02 | [**IBM**](companies/ibm.md) | [AI cyberattacks may delay 2027 IPOs as IBM cites $6 million average cost](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3p2emt6VzJQVHdfNFo3UE1yQVdZQ0RZUzV4ZjN4c3hFcG15ZW9mN21xVFJXR0N6TnB6RFB6MHlQZEhmNW1UaGFjajhjckZzVkRYcnFiN3g5dXVpMVJ0X25PbW53azhtVENhOU9vUzNKN2NKVTZWZ09SZDhCREdYRDBLN3JzN1hoLVVGTmZZRC02djJkTzZ5c2VpOWtRS0V5Z0FsZGp3YlZhNzhJY2M3NjA3dXE1TTdFUXJV?oc=5) |
+| 2027-01-02 | [**Anthropic**](companies/anthropic.md) | [Anthropic apologises for sharing Claude chat, location data with vendor](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSFpmVGpVU3UxOGVrSi1DZGFuNXFqTmhXZFNBZUxxcDUzSVduUzBFdTl5WkVVdnkxdkFtRTFuWVQ2Z0pYX1dwaDBLU2kwaHZnQjhGOEZRaFhiaFdoM1MxbmZ1UWNESnY0a0tnM3VrSExJTzNvdDFvWWZPNTV3ejh2cjRSakxiWk1NZERENXgxQkZzX2wtSjJhRnlWNlRKZUw2LWpxU25HdTZRSVMxNHB0WHQxRzJpMVFhLUhqMmNJNW9DUUtOektiYk9Pb1dsLUhFRmRJaHJnR2Y5dHpLSlF3Z2djbjVXelh5UlhxS1NkNWbSAfYBQVVfeXFMTzAtbFdjNWpLT1FpaWZVM3U1bXZYcHNJTzNXZ2RTcmZmOGE2NHFLTWs2X1RQREM4eHFzNkV4R1hhS1dpemQ2bzZCN205Tks2SjA1bko4c3RPbDdMbU1uQXVIV0VnYkhiazFFMVNPZHA0NEc4OWdubXhHcFFQVzJkbEVtTVFzX010MFpTbFZvR01jZzdtejdRczZNLVJpODlOV1l3Vmh3NWxNT3ZXYzdaZ0xtNlZIVUk4R01fZkdKeXUtek1BeXkyeU02dzVRbHg1Mkl2NzhZRFlHUTV0RlJ4OGQwNzBlNDVnQ1ExaHVqeGxUWl90eXhn?oc=5) |
+| 2027-01-02 | [**Arm Holdings**](companies/arm-holdings.md) | [Arm Stock Jumps 16% on Meta Muse, CPU Link Unproven](https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGN1eENhYnB1TGlkOVNaVXdjMGVET1dkaHdmaDJ1a3ZqZWwyX0JJOEtURjJVNE1kNWo0QlpZR0lFR2RicmFEUjJYczJwak4xVkw0NUxjdXA1S2ZXVjd2TnQ2ak11TjNlSXluWHdnYkJlcWl1NF9qMG9Fc0ZnZFNrR0daSFFfUE5xZnBEYVRBY1VGN2NGd280?oc=5) |
+| 2027-01-02 | [**Revolut**](companies/revolut.md) | [ATM Rules Change as Revolut Prepares to Enter the Market](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLTk1V3lrUVRRQUZudjVEVnFYU084YURrMkcyaEVfOTl0NklnNTdtNHo4eWtBWlY4Nk5WTmNYN25EVDFNV3hBaGMySy1vNEthcElFb0RFS2dYQk82Z2ZWMi1tTjhlUHBuT3Babml1c0R5VlFoVHBJX1h6Y1IwWHZxOTlVNXFGUmlt?oc=5) |
+| 2027-01-02 | [**HCLTech**](companies/hcltech.md) | [Devyani Ozarde joins HCLTech](https://news.google.com/rss/articles/CBMilwFBVV95cUxQajY1eHFCZWNaVWktZGUya0pRZ05XODlaQ1h0UzRBX2I2czFUSF9RbER5QnQzMEZVZTZJSU5RNGg2aS1EcWxoaUxQNVpZZEg3VmJ4OXp1YXhfcWh6eVNiWGFub0NNZTlNVG04ckZwbFFZN3I2QmpvenY0Mk5rdENKQ0l2dTNrN1RUTTlWLS1iNUR1dTlPMEFB?oc=5) |
+| 2027-01-02 | [**Abbott Laboratories**](companies/abbott-laboratories.md) | [Abbott Elementary Web Series: OTT Platforms, Review, Trailer, Star Cast, Songs, Posters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQW1FbUpFMDlXdF9lYmJWelJocGdmaGhFdlZmc2wyNVZpUGRWV21nZzhZa1o2cWVYTnh0TDZJWTlPRFZaWXRmMGRNd0k5SWJ3eXVoaFV2X0dIYkRBLW5pZ25iZUVTdWxGalpSc2ZycEZTaHFEU3ZGR3kwb1pSeFJnbWl6cnhYeThUQ0JQTFFnbWlhNGItS2VsRGNyVEM3YU8xTV9SNEFYZHQwTkxaTlh6VThOYVR2N0FtX1Z3?oc=5) |
+| 2027-01-02 | [**Boston Scientific**](companies/boston-scientific.md) | [Boston Scientific Recalls WATCHMAN FLX Delivery Systems Due to Potential Sheath Material Shedding](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM20zSC15T2FxTC1EU1NFVkNaRWVDNzNSNmtjY2FlaElDRVdqWHlGenpjb29xUVdORjZJa3Z2bnFqUXAxVlNJLS1hNjJFWG1ITkc2dzR3a2VEZm9ERUcwMzlTclIwYm13VHBaZFZTY1hJR2dtRUF3NUtiVFJVZlBSdDY1YVlVemphZTF6NnFCc3JUMV9EX3JmdmI5MGNESjhDVWdNQVEyNndvbUphNklsTzdpajhZWVkyMUhWQVpkTERYd0E?oc=5) |
 
 <p align="right"><a href="NEWS.md"><b>Full daily digest →</b></a></p>
 
@@ -95,8 +95,8 @@
 | [**RELX**](https://www.relx.com) | Information analytics (Elsevier, LexisNexis) | [Open →](companies/relx.md) | 10 |
 | [**Wise**](https://wise.com) | Financial technology, cross-border payments | [Open →](companies/wise.md) | — |
 | [**Revolut**](https://www.revolut.com) | Digital finance | [Open →](companies/revolut.md) | 10 |
-| [**Darktrace**](https://www.darktrace.com) | AI cybersecurity | [Open →](companies/darktrace.md) | 1 |
-| [**Ocado Group**](https://www.ocadogroup.com) | Robotics, warehouse automation | [Open →](companies/ocado-group.md) | 7 |
+| [**Darktrace**](https://www.darktrace.com) | AI cybersecurity | [Open →](companies/darktrace.md) | 4 |
+| [**Ocado Group**](https://www.ocadogroup.com) | Robotics, warehouse automation | [Open →](companies/ocado-group.md) | 6 |
 | [**Monzo**](https://monzo.com) | Digital banking | [Open →](companies/monzo.md) | 10 |
 | [**Bytes Technology Group**](https://www.bytes.co.uk) | IT services, software licensing | [Open →](companies/bytes-technology-group.md) | 10 |
 | [**Kainos**](https://www.kainos.com) | Digital transformation | [Open →](companies/kainos.md) | 5 |
@@ -105,7 +105,7 @@
 
 | Company | Focus | Profile | Headlines this week |
 |:--|:--|:--|--:|
-| [**Tata Consultancy Services**](https://www.tcs.com) | IT services, consulting | [Open →](companies/tata-consultancy-services.md) | 10 |
+| [**Tata Consultancy Services**](https://www.tcs.com) | IT services, consulting | [Open →](companies/tata-consultancy-services.md) | 8 |
 | [**Infosys**](https://www.infosys.com) | IT, digital transformation | [Open →](companies/infosys.md) | 10 |
 | [**HCLTech**](https://www.hcltech.com) | Engineering, IT services | [Open →](companies/hcltech.md) | 10 |
 | [**Wipro**](https://www.wipro.com) | Technology consulting | [Open →](companies/wipro.md) | 10 |
@@ -114,7 +114,7 @@
 | [**Persistent Systems**](https://www.persistent.com) | Software engineering | [Open →](companies/persistent-systems.md) | 10 |
 | [**Coforge**](https://www.coforge.com) | Digital engineering, IT | [Open →](companies/coforge.md) | 10 |
 | [**Zoho Corporation**](https://www.zoho.com) | Enterprise SaaS | [Open →](companies/zoho-corporation.md) | 10 |
-| [**Freshworks**](https://www.freshworks.com) | Customer-service software | [Open →](companies/freshworks.md) | 9 |
+| [**Freshworks**](https://www.freshworks.com) | Customer-service software | [Open →](companies/freshworks.md) | 10 |
 
 ### 🇺🇸 USA · Healthcare & Life Sciences
 
@@ -143,11 +143,11 @@
 | [**AstraZeneca**](https://www.astrazeneca.com) | Biopharmaceuticals | [Open →](companies/astrazeneca.md) | 10 |
 | [**GSK**](https://www.gsk.com) | Pharmaceuticals, vaccines | [Open →](companies/gsk.md) | 10 |
 | [**Haleon**](https://www.haleon.com) | Consumer healthcare | [Open →](companies/haleon.md) | 10 |
-| [**Smith+Nephew**](https://www.smith-nephew.com) | Medical devices | [Open →](companies/smith-nephew.md) | 8 |
+| [**Smith+Nephew**](https://www.smith-nephew.com) | Medical devices | [Open →](companies/smith-nephew.md) | 9 |
 | [**Bupa**](https://www.bupa.com) | Healthcare services, insurance | [Open →](companies/bupa.md) | 10 |
 | [**Oxford Nanopore Technologies**](https://nanoporetech.com) | Genomic sequencing | [Open →](companies/oxford-nanopore-technologies.md) | 9 |
 | [**Oxford Biomedica**](https://www.oxb.com) | Cell and gene therapy services | [Open →](companies/oxford-biomedica.md) | 4 |
-| [**Convatec**](https://www.convatecgroup.com) | Medical technology | [Open →](companies/convatec.md) | 2 |
+| [**Convatec**](https://www.convatecgroup.com) | Medical technology | [Open →](companies/convatec.md) | 3 |
 
 ### 🇮🇳 India · Healthcare & Life Sciences
 
@@ -156,7 +156,7 @@
 | [**Sun Pharmaceutical Industries**](https://sunpharma.com) | Pharmaceuticals | [Open →](companies/sun-pharmaceutical-industries.md) | 10 |
 | [**Dr. Reddy's Laboratories**](https://www.drreddys.com) | Pharmaceuticals | [Open →](companies/dr-reddy-s-laboratories.md) | 10 |
 | [**Cipla**](https://www.cipla.com) | Pharmaceuticals, respiratory care | [Open →](companies/cipla.md) | 10 |
-| [**Lupin**](https://www.lupin.com) | Pharmaceuticals | [Open →](companies/lupin.md) | 1 |
+| [**Lupin**](https://www.lupin.com) | Pharmaceuticals | [Open →](companies/lupin.md) | — |
 | [**Aurobindo Pharma**](https://www.aurobindo.com) | Generic pharmaceuticals | [Open →](companies/aurobindo-pharma.md) | 10 |
 | [**Biocon**](https://www.biocon.com) | Biotechnology, biosimilars | [Open →](companies/biocon.md) | 10 |
 | [**Divi's Laboratories**](https://www.divislabs.com) | APIs, pharmaceutical ingredients | [Open →](companies/divi-s-laboratories.md) | 10 |

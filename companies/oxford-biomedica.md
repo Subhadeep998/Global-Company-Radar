@@ -8,18 +8,18 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-30 | [Cell and Gene Therapy Manufacturing: What Could Lift Oxford Biomedica plc (LSE:OXB)?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZlAwRzNYWkRqbWdaQmZGZkdXcFEyNzFfTjB1ZlphNHZRek5HZ1BRdndvbDh0ckY1ZFh6Tm5sSHRIVDA1YUxUdTRYWmRsZ2lXUnhsNzlTVmF0NFNDeFFwZVVrRnJsanBDcGdidTd1UjNsNEt5ckJST1NBSVlpbjZvWVlncW5DRllYY2ZtcHhXMFZjTzlMYWRsNnIwRmx2N0M2UlhMVngzRnFFeU14dzF5UnlhVk1DRFJS?oc=5) | kalkine.co.uk |
 | 2026-12-27 | [Why Oxford Biomedica (LSE:OXB) Fell Even As Sales Rose](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXVEQkl4aTc5dFRtRU1SVDRmTndOUXRfS2p4SWRPX2FUbjZGWWl1Zi1BZ0hBa00xaFpNWFZWcV8tT2NqVUdqRVJ3NU8ydVhFVDEwSHhla05iNV9hVms0UXhSYjM1dU4xUlFIQm1Ic001ZG1SV0VQQ3lBOUUzcUhqTjFYbEo0ZUFCWlVPUHY4N3N6NkE?oc=5) | Yahoo Finance |
 | 2026-12-24 | [Oxford BioMedica (OXBDF) Short Interest & Short Float \| Updated Dec 2026](https://news.google.com/rss/articles/CBMicEFVX3lxTE40cFo1V2tsRURQTVNTQzE2VTI5dDhvRHVNVUFZa2pwVE9tQTVFQU5rcEpzUjFxVERhU0hFU0cxeV9TZGlfbGlYVFhrbTZwOWtyOVN0MWdTM1loLUhwaW5EZjE4c0ZtaS14VXcwQWxRN1Y?oc=5) | MarketBeat |
+| 2026-12-16 | [Oxford Biomedica plc Stock Price Today \| OXB/GBX Live Chart & News](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5Q1UtRTJfbkNnRDdOQVV2N2JCdllRMUdKWHViMUgxRi1DdXZNeXlHQ0FLc1N1aVNwTFpmeTBsZ1dnM1laOTVhTXF4Qm9hdkw3d09rdmNYdUZuZHZTZ3pJ?oc=5) | Traders Union |
 | 2026-12-16 | [Oxford Biomedica Non-Executive Director Namrata Patel to Step Down at 2027 AGM](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTG53eEJKOW5WNVRkbUdFR1EyZVM4TVdiWk1GbVpidFNBRnE5ZUlSVk9IVGJMSW1IdEtNbmpCc1I4TU1RVkQ4dFhFN2JiWkRMNVNNdVJyZUw2S0JTZjJHWTdzek04NlJReHo0d3RobEZOdDB3ME92R25QTDVvM1VWaXFjTFNkVzE3aFBZMkl0dk1BUlR3czQzdlRPalBQeFQ3TGZHeG5EWkdHZVdSOU1aWTk4MnExWnR3NUM4?oc=5) | kalkine.co.uk |
 | 2026-12-14 | [Oxford Biomedica advances global quality transformation with Veeva Quality Cloud](https://news.google.com/rss/articles/CBMizgFBVV95cUxONEtMV25MZ25ERlg3MFpOeFVrZDJpTllmaFlHUTExVFdZM0lvTTFoOWExWmF6bHpHWG9NWU5oNkg1bzFuTFp6ekNhVW1vZFJRSUxHLW5CS3JxYXJkWkRiVjRnQlRXVEh4ZEloTkswNTdoSjNNZjd4WlRKVVVEMmRvMWFrVG9kdmU2MmR6Y1N0TmVlZWhIRjd2ZUVVQW5CVm1MN21CUzhWYXdxQW9UTFhsTkRTQUFRVmJFaWdNMEEySW1XVlZvQlNBY2pnNGswUQ?oc=5) | Pharmaceutical Technology |
 | 2026-12-14 | [How Is Oxford BioMedica (LSE:OXB) Gearing Up for a Faster-Growth 2027?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXFKVkpTWWxYdmlLWHVRUVhVM2JQT2FNNHl5SGh2a3l4dWQtOGFkYjdUYVk2ZzliUkxkOXhuWDFhRDlsM2lHVnJzREJ3YWd0alJQSzY3WWVjN05CSDZoMk5sd2hNNi1ER3lxT3NYN21VTm5oamN0OHgtRVpLX0x6OWx2dUhvVFozQUhVWnhnaHFGY1ZyQW5rbFd4dG11QUxZNjQ0Mmp0VQ?oc=5) | kalkine.co.uk |
 | 2026-12-11 | [Oxford Biomedica (LSE:OXB) Signs a Late-Stage Partner While Trimming 2026 Guidance](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRS1wMVp2Uzhob2dvazBxNklEODc5ZVBkam9fa1lkWHQ2RkN1QXR5U2pFM1dObFJoTklpSy1ld2dNcUs3TFoycDFWXzVlak0tTWJnMW00LXUxVWJ3RkROLUdmY0pST2lrdFdpbHk2NXZJcDduYTFzeXpyM1k0dTJ4TDVHMXQtYTRMb2JqMktlYUVSSWJVckd1anJOSXR0c0RkXzZRdnlSMzNDSzhaQ1BURmUyM0FWbm1M?oc=5) | kalkine.co.uk |
-| 2026-12-10 | [Oxford Biomedica Fell While Sales Rose](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcTIzNnJRQnJxOFluSEhQZXljV0tzWElaZTNCS0RYRXBRTzU0QS1ZcHpuZk9UQ21ITDZPVWRlWElSejBRaUx5WFlBelN1dWRsZkxlcTNGVmZvZm5FVi1QemRMbEt4bWFhRW9XamxwSXNpdlZUT2ltQTZrbTlEZXFuOWJfVGRjR2JuX3lhM0dkbWFyMXZfWDctUDJR?oc=5) | Yahoo Finance |
 
 ## 📰 Latest news (last 7 days)
 

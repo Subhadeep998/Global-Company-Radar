@@ -12,7 +12,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -32,12 +32,12 @@
 | 2026-12-31 | [Oxford Nanopore Technologies (LSE:ONT) Ends The Year On The FTSE 250 With Nanopore DNA and RNA Sequencing Taking Centre Stage](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNck1WeFZxc3dWeUd3VzB1MExvbTNsMmprVDRwSnJ4YWNFcklCa21VWXdxUjZpZFFjdk9TaGxTazAwa3cyLXhQZmRqR09tZ2gwY0dicmJJc2NaRWhzNzNJVzlDekZfbU9Lb2d6RHRNMGFKak9XdndWd2lnd0V5dDAwdkZVRVRvanBjNlN5QWxrcnJ3UmxWMGUwMGJyeGVSdENoejQyQ0ppdHdOQTIwX2Y4VHlEaFNweHl5ZzFYWnpXTEcyR25TaHB4YmlGSzl3YUtVVjJ6SW12SUdZWW4tZkJMMENCVFUzenpSMHNiUS1waUtNbFIycGRXZG5hTGo?oc=5) | Kalkine Media |
 | 2026-12-31 | [Marks and Spencer & Next: Stock market week ahead – 4-8 Jan](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS2NSWE5oZGhNQmkzR2tqVmc3bkNvYTBMN2dGdVBXdTd1QmVsT0ZUU245T0ZQUzRLSGdldDh1emFQanBsQzl0NUQzUlR2R29BbTdOU1RCVDBIbkFoMFRnTTdjTTlRTXBGdGpXVzVqb01xU2NpVzh1YzlkZFZ5eGd5RjNYbnp3X3NJ?oc=5) | Investors' Chronicle |
 | 2026-12-30 | [DNA Sequencing Ambitions: Can Oxford Nanopore Technologies plc (LSE:ONT) Reach Break-Even?](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXVUUDJWX0FCWG1VTHNremhtN21RbnUwaEE3YVd1S3VGRmJfeWVuQ2R0QWxTLVoxYllLUW1KM2RPM2NlallHN1lHLTZCYU9KNHNnLUlRTERrY2Z6VEhUY2xsN0IzLW4wVTZnVC1NNEdCRUVNLUNkVzhWUFRhaXR6M1Z3eDd2czVidVBGaXRnczRHRU1JUDUtcS04Nk9VVm03NUIwQWZyZ1VWSnhORHhiOTRLYkduSHN6LUJlbmpQXzU?oc=5) | kalkine.co.uk |
-| 2026-12-30 | [LongBench Maps Strengths and Limits of Long-Read RNA Sequencing](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZVdpTTBzdnYxRVdMVC1mMkFWdDFDQzBILWtrVldmUkR4MGFlMnVFS0lEYnF0enAwY1ZVU0VYTGRuRlV5c3VxNXcwZTdxUTJfTGpSRkNYNVk5dzRXZUJFZzVDM3dXYmtZaTVMOWpzTC1VZUl6MkdCamZCdUlwQnJpWDJSSmNqQmFFc3pJZGZuaGtUQQ?oc=5) | Bioengineer.org |
 | 2026-12-30 | [Empire Metals Limited (EEEL.XC) interactive stock chart](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zRTBFckZoZFpNU1hoTFVEd1RCSUEtTVFWSjBpV1pLaVVlalhVdXljMmotT1RfSERVVW5CVDBHOFhLRGluWG5nMWwxR2Jqb2xnc1B2ZEdqeUNiWmVuNnc?oc=5) | Yahoo Finance Australia |
 | 2026-12-30 | [Mind the Gap: Can Kooth Expand Beyond Its Core Contracts?](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVNpejdCSVg5VXhHUnNscHQyQ2dJazdqcUhULWFaQ21SMTNtUXZuY3ZjVXYtMm9zN2dWSndmaEE5blB1VUlreU1EM0FmZVdFMUtGOS1MalpwUnB3TmpVekNfWV80M3ZmQ1dSY1c1ZWRhS3VWRVNlanp2NDhmcGlxNGgyRkNqZnZ2dWJNdzR5Yl93UldudVVWaA?oc=5) | kalkine.co.uk |
 | 2026-12-29 | [A.D.A.M. Innovations, Genomic Testing and Analytics Company, Files for NASDAQ IPO](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWVgyRk43bGl5T1BwZlJTN1lvSWtRM0R3RTd5cG85ajlsUF9JQk5ITkFiem5uVS1ZbVNYT3BUTzBhWjV1Y1VXXzVDeTJGSFFqeTZ4bjdveDNsTjltMGhPYy1XNUl2SDBtbTFjTEZ2Umh0ZTNOaEJtQk5VLWdBYUNxRXJfdFE4XzVHeDdrQjNkN2xXX0ZYVHA4bUxfbkd3N1FSNjk0c2F0QzRlX3JEQUFuUldZNVVTWnRjWTFhQUt1RkF6dE5LUEYzSlpfYU4wcERQU3hrWlg0Zw?oc=5) | TradingView |
 | 2026-12-29 | [More Clients, More Capacity: Can OXB Deliver the Profit Step-Up?](https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1lOYVdkSkx2R2c5OXVHTHRRaGQxSXM2cmZfeUozRjRGYk5Hck9sclhtamZNSmQ5emNoSE5KRUpXZlVlTlJGMG5iTW5fcnJGb3JjTE00c0dVb1N3dHNVbk1VSlRTcEg0R0QwNElkSVBmU2VIRjJnX0xrR0RjVFkzcEhmUTFSM0RMMjlPaC1wcHpXcFVXcGhTTnR5SDFPSWYw?oc=5) | kalkine.co.uk |
 | 2026-12-29 | [What Comes Next for Shield Therapeutics? The Investor Questions Now in Focus (LSE:STX)](https://news.google.com/rss/articles/CBMivAFBVV95cUxQRThLSFdOSXd5MTR1OUdEOGRmMmF3ZmQ3czZqSTR3cWNtZ2VhaEhrOExUc0ZPdHRBa2hGVWdxSEJxZ1lnT2tvUlI4Ti1Fc1JweHZSMGZNb0taV1NJcVQwUlpqbkFqU3pHRG16NWQ0eEk4Y01sVU9MdWpKMVlYZ3pPd0ViRU1LZF9OSjZCMU9lQmQxUU1ZWWxmeVBUd0ZDOEJDMktRX0NqVWVIelNEc0RLRE9QQ0NmUVF0R3dXbw?oc=5) | kalkine.co.uk |
+| 2026-12-29 | [ConvaTec’s Medical Products Growth Story Faces Its Next Margin Test?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHI2TjFhZTJyMGMyUENyQTkyeU43dHZCNzc2U3FJcEJUSWdkOEZoWl94U0Fic3QwcFNOVG53WFhzbV95c3FRc1ZFRnhCWG1PSkpwSlZNRFkxRFI0NnlYQVJURUhyOUVnb1Bkb3RBaEpkR09HMV9MS0hkRGdVLW85MXNGaHNPZmZXSFZtTmJwTGtDVlpsYXJGSHRSZFpXMFFfQnF4eFlIaw?oc=5) | kalkine.co.uk |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

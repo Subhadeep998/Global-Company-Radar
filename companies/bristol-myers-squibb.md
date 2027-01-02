@@ -8,7 +8,7 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
@@ -25,16 +25,16 @@
 
 | Date | Headline | Source |
 |:--|:--|:--|
+| 2027-01-01 | [Bristol-Myers Squibb Company (BMY) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LcE1TRE5SNkNrLVRxcEFDWlFvTFBVNC1veUF0RUdlUHl0T2p1Q0tIa09oTFJycEs3aXN0dE5pQWVtUVF0Ml85UjNIeDRLanhG?oc=5) | Yahoo Finance Singapore |
 | 2027-01-01 | [Bristol Myers Squibb (BMY), What Is Behind The Split View Ahead Of Its Latest Update?](https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGFnRWNOeXo1cmpySjFFRF82a2RpYnhLNEVISGU4bDllZG5TTFE0MFZfMXBzUmZ5eU5OaFY1eVRXR2VILWRudHlIMDc0Nmg0c0J2TU14YXlITEVwN2RDMUhmZ3ZIVjZ3aXhQQ2dlSjBpNG5DVTNNMEEzamJTLVpfdDYyZmRQbXd6SHY3eEVjRDVuLVlJTWswdXpHUVQ?oc=5) | Yahoo Finance |
+| 2027-01-01 | [Is Bristol Myers Squibb (BMY) Still A Bargain On Earnings?](https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1dTOVdLMF9VMWV1aVEtM3hSRTNCYXpZb2txcFU5bkhybklTbW9aa0xsZWRPU2FoZmZyeEVGTl9BU25NU2ZkcUZNQmgwT3lubC1xNkRLLWNEWUM1LWx4NWhvQTFvSjhKbmdfWDJPamU2b0VPcndRSmVRZWV3dVdYSnVVeUd6Zw?oc=5) | Yahoo Finance Singapore |
 | 2027-01-01 | [Is Bristol-Myers Squibb (BMY) a Bargain After 1.3% Drop?](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdGNOcEl3M0tLZS1uTzNudDh0Q0R6UUVta1RzekV5Szg3OGVSMHozMGtSbC04SnJJbF9BZVRqZ2tRMTdRSm1RaVBteFJFR3BXV24zRm5XdENYY29yMDE4LXo0emN2ekVvWlRZRjAzR2UzTnFmTTFoNWlGUDA1VnR0clV1UFZnLVppU3c2bHB4UXZaVDQ?oc=5) | GuruFocus |
-| 2027-01-01 | [Is Bristol Myers Squibb (BMY) Still A Bargain On Earnings?](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVp6VW1TT0t5SDJTSjloNldfWktuMTQ3am4yRFNGdWRXeVpaT095UHdGaVgzT0V3RWI2UldndmRNRFFPaklrb1BQVWU1MTkyYnBfUTNNWnNQRjNKd3pkLUs4Q0VSak00UVd3ajVreE5kT2ZBVnh0emIySjVBeWVWc0pwMGFWTkZwNk14MXliRkFZTE9PRHJkMTk1Zw?oc=5) | Yahoo Finance |
 | 2027-01-01 | [Bristol Myers Squibb (BMY) Faces An Earnings Test As Valuation Views Split](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPakt1Vi1fTTVYSlZILVNtZnFDZDVCcTZreFp3SndKbVFUVmtUcXF1bzh5X1g2T3MyNzh5NmU2UDlKS0s4SnhrMnN2THgtTjBNNG93NDB3d181YU0tYVAzMFl4dEM2TVFsbGV4WE5fSDllSmYzalMtWEVobEVjS3c5N1IxSkxMMDRYdXc0RVAyZk04UUloU3pjZ3ZPT2kwTGRFTWcxMndpXzdNSEdCMFZleHVSaTNZMW1HUW9LemdKY201WVU1TlIteEpRWE5MdkhxQ1ZHZVpwdk1GY3Z4eGpIMkFuTzZmZ9IB6wFBVV95cUxNeTRuaFlMdmduQUFOSTY3d0ZpZkp0ZlV3U19Nak4tUXp4ZDNjMXl3MFFybDd0cG1iM2NUaW1MeVo3ZWdyUTJfeXNlaDhTZVZwTm5YNVd4U1NCODlxREdrMG04VTQwRlhqdDgwVWZuaGtjRW5YVlhBQU5yb0dZYzlGa1FaYkJqdGV6MHhnWFc4RmxpN1hUWnd5TkFJc0N5eWUxb25zU3hadl9sTElTTXh3eWJHUzJfS1B6a3FRVmxkMDZ4eW5zemRyLTdEaG9SMzd5MF9oc2xzR1E3QWVzRHdFMExuQUNGdUV6cE5j?oc=5) | Simply Wall St |
 | 2026-12-31 | [BMY Fairly Valued at $57.34: Bristol-Myers Squibb](https://news.google.com/rss/articles/CBMijAFBVV95cUxOVnJHcjB1Z2VtcEhydWhabFlHc1BscVp4Vmp5LVhSRHl6ajcweGNMTGhBU0IxNl9iSXExR2Z0UUs1ckV3RXlGX0FzekRXVmltNEs4VnlZZWx0aXB3cF9helF2Rkc3Q0pFOWdqLUpOQ3ZlNnBVWXpTWEY2ejdreUdTZTFKeGhUMG50MTJqTQ?oc=5) | GuruFocus |
 | 2026-12-31 | [Why Bristol Myers Squibb (BMY) Dipped More Than Broader Market Today](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlNXZUVULTZ5SWRwSkE1YzRGNmcwMnhrdXZqYzRQdXlqQlZLdDZQa1d2Zl9RZEFpaWtpQUI5SzN6b2d0Y0wtSkk5UGtDalYweTRmcUZ5eDlLXzZLdFpuRGltOGt0MXRLNTAtVHo3Y1BBajluZGYycEhIYVBVOElOdDNMWU83ZFVaQ1p0WWdlNkJkNFkybUhVZA?oc=5) | Yahoo Finance |
-| 2026-12-31 | [Bristol-Myers Squibb (BMY) Dividend Analysis](https://news.google.com/rss/articles/CBMihwFBVV95cUxNXy1OREdiZG1hSnBWR3kwVUpDS3NhSXIybG04VHJGR253VnhTanpQX195Z2Z3N240eEN2ZjBJRFpOdEJ3R19aSEFHTEpzanhWVFoxb29vX2V1N1dqWWNNdkVITGZKTE44OVVBOHo5QXJtbVR6Sm82TWxkMDcwYXFkV1E4Sm5lT2M?oc=5) | GuruFocus |
 | 2026-12-31 | [AbbVie vs. Bristol Myers Squibb: Which Pharma Giant's Stock Is a Better Buy for 2027?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjJvREU3aTRUVkFaenU2a1d4bWlBUjJKVnNjUzA3Wl84eVhRc1NDRzRvc1VWTHhjenBYS1JHVUlQSUt2YW5mbi1ONjRCTmdWcl9ybi0xNmxuUVMwVzhPay1vVG1kTm53eW1xMFNBc0JjNWtRVVVWUE1HNXhEMHlEcWk5bnR6M1VXbGRkUzFVVTYyLUV5WGc?oc=5) | Yahoo Finance |
 | 2026-12-31 | [Bristol-Myers Squibb Co (BRM.SG) Seasonal returns chart](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jUkg2alhxdWlBaEsyTDIzNGo3bzhIR0NuTGxtZ0x3SlFzcTh2Y2hESnJYSlpBRWZKejBJazFvMm9DSXNZeHZ5T1ZZdnptZjk1WXZLVlZ6ZFlDWVpSd2pnblhXMnU?oc=5) | Yahoo Finance UK |
-| 2026-12-31 | [Bristol Myers Squibb (BMY) Stock Looks Below Fair Value Today](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0RnSnpuR1drYTFpUlE2aGlkRGZxeG9qUENEMklpRVJmOHRoeVRkT3BpV3YxTGRUcUlMWHpWTUVCQUNucXNGRURIYTNNUFVRY2ViZjg3YXpKcUo5VUt0VnlPUVNPWm0tLTlIRDZWeUdaWFQ0aXRGVGxYNHM1Sm1sQWpaQU1KbjVNTHBTMXNlSFYwM2xTaS1EaGhQbVJpV3dDNnNGYzdXdG01WFhFVU01aXR2cjBjbUVQNFg0alpqUk1PTXRRS0RtY3k4MXBNcWRRNmpiOU8tTnpuQnc2NTNZZEdORVbSAeoBQVVfeXFMTTFzT1hpQXoxelA5WWoyREhjcG1aZ1NCZk1oRWZaY1VTMTdVc2Q5cmhVMk5kWmFFWUljNkVHTEhGRFNyQ1k1VndsdHE1NTdiYnMzYzZQY0J3SWJMUllXd2djTUk2aENoZWhWd1Z0UE5iMjhiTzlVOEZOcUExanF6X2FiY0tidUtobXFEUHBENDc4Y0NzeVk1M3JfV2d6STk5T0trNXFIZUtQTl9NUTZZRmV3UkdIXzUxcVM5Tnpzdk0xZXhwRTl5M0xIN0JBMFJDRDZYRjB0YmYxMFdIVkhkUUNybE5hZzhxT2RR?oc=5) | Simply Wall St |
+| 2026-12-31 | [Bristol-Myers Squibb (BMY) Dividend Analysis](https://news.google.com/rss/articles/CBMihwFBVV95cUxNXy1OREdiZG1hSnBWR3kwVUpDS3NhSXIybG04VHJGR253VnhTanpQX195Z2Z3N240eEN2ZjBJRFpOdEJ3R19aSEFHTEpzanhWVFoxb29vX2V1N1dqWWNNdkVITGZKTE44OVVBOHo5QXJtbVR6Sm82TWxkMDcwYXFkV1E4Sm5lT2M?oc=5) | GuruFocus |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>

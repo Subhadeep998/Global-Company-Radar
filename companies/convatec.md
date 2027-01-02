@@ -8,11 +8,12 @@
 
 ## 🔭 Strategy, launches & future plans (last 30 days)
 
-<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-01.</sub>
+<sub>Headlines mentioning strategy, roadmaps, launches, investments, acquisitions or expansion. Updated 2027-01-02.</sub>
 
 | Date | Headline | Source |
 |:--|:--|:--|
 | 2026-12-30 | [Joshua Wiesman - Co-founder and launch CEO, Smilo](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lOUNvUGd2cFZuVzJlVzRKbzk0aGpxeG9LcmVSVmdIQk0za0xhcHVzRjZvUkVLcldUNjFqWXZFd3Y4eDd5cDRN?oc=5) | yespress.io |
+| 2026-12-29 | [ConvaTec’s Medical Products Growth Story Faces Its Next Margin Test?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHI2TjFhZTJyMGMyUENyQTkyeU43dHZCNzc2U3FJcEJUSWdkOEZoWl94U0Fic3QwcFNOVG53WFhzbV95c3FRc1ZFRnhCWG1PSkpwSlZNRFkxRFI0NnlYQVJURUhyOUVnb1Bkb3RBaEpkR09HMV9MS0hkRGdVLW85MXNGaHNPZmZXSFZtTmJwTGtDVlpsYXJGSHRSZFpXMFFfQnF4eFlIaw?oc=5) | kalkine.co.uk |
 | 2026-12-21 | [Convatec Group Completes $200m Share Buyback Programme After Final Week of Purchases](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmVEWWVidTZxamFiWG5iOE9RN0hndlBaVXIyRXk0S0lkV1QwTWdyS2o2cW9GWGZ5WGRyd2JlM1dhVWwwNHQtREg1azJzMk1sTUR2dVlPLWQ1T2NyRElPbVh5X1JLM1FkR2tpY3pFYm5EOWpFbU4zWjMteWpadmFQTzVFZVY1SmsxeE5VZGZ2d1V5bC1GdDQ3QlZjLTI2RzNIMDJubGZBd25vbVUwRkFEM0w3cG8yQXhIODluQ1l6YzB6QQ?oc=5) | kalkine.co.uk |
 | 2026-12-18 | [Convatec Group (LSE:CTEC) Could Be 10% Undervalued Following GentleCath Launch](https://news.google.com/rss/articles/CBMilAFBVV95cUxObVNWOVdxSHVFODV6emtxOU5NMDNrdmtZMTd1aTNkQUxrSW9IcmxpbXZoY2VZNlZSQUVXN25mYUdUUUVjamlhMkVkeVJvcWEyVDdCSVZyUVJWNlROUTJwTnE0ZTlGaDE5ejJKYjB3ODVyQnQyVjZmc3F0TkJfWWg4QjF2RWtfMVBzRHB6WVppWnEzb3hI?oc=5) | Yahoo Finance |
 | 2026-12-15 | [Stock Market Today: S&P 500 Futures Rise 0.54% After PPI](https://news.google.com/rss/articles/CBMinAFBVV95cUxOdy1oTUFDWDJqMnc3ZF9iTjNKV3RjV0hCTHBONXZCYWtGQXVudlJEdnJ6MFlaVG9UYzU2dDg4bzhxMWFYLWxtcmJlWHpVbEVsaTJCTkdRamlOUUk0SFBpbFZPb3AwcTJIbUhDaXViS1gxMU5JQnMzYVVLUldIa1RqMUtPdlhhZzBYM09PT3U4Y0NKcldybUozSFRjYUo?oc=5) | JournalArta |
@@ -26,6 +27,7 @@
 |:--|:--|:--|
 | 2026-12-30 | [ConvaTec Tokenized Stock (xStock): Funding, Investors, Team and Key Events](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XLWN1VnlYWVVVY0MxRjJpdlctR0lVem85SXlBTm9yODMtejVVcXBJOVRhdHM5dWxCUkg4dl9tNmp6VmtvdHJ1NGdHUnZsUVdveElLd19ETU8weUxaTXdqSkdYUHNZcnZZYm8w?oc=5) | CryptoRank |
 | 2026-12-30 | [Joshua Wiesman - Co-founder and launch CEO, Smilo](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lOUNvUGd2cFZuVzJlVzRKbzk0aGpxeG9LcmVSVmdIQk0za0xhcHVzRjZvUkVLcldUNjFqWXZFd3Y4eDd5cDRN?oc=5) | yespress.io |
+| 2026-12-29 | [ConvaTec’s Medical Products Growth Story Faces Its Next Margin Test?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHI2TjFhZTJyMGMyUENyQTkyeU43dHZCNzc2U3FJcEJUSWdkOEZoWl94U0Fic3QwcFNOVG53WFhzbV95c3FRc1ZFRnhCWG1PSkpwSlZNRFkxRFI0NnlYQVJURUhyOUVnb1Bkb3RBaEpkR09HMV9MS0hkRGdVLW85MXNGaHNPZmZXSFZtTmJwTGtDVlpsYXJGSHRSZFpXMFFfQnF4eFlIaw?oc=5) | kalkine.co.uk |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
