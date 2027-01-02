@@ -27,7 +27,6 @@
 |:--|:--|:--|
 | 2026-12-30 | [ConvaTec Tokenized Stock (xStock): Funding, Investors, Team and Key Events](https://news.google.com/rss/articles/CBMia0FVX3lxTE5XLWN1VnlYWVVVY0MxRjJpdlctR0lVem85SXlBTm9yODMtejVVcXBJOVRhdHM5dWxCUkg4dl9tNmp6VmtvdHJ1NGdHUnZsUVdveElLd19ETU8weUxaTXdqSkdYUHNZcnZZYm8w?oc=5) | CryptoRank |
 | 2026-12-30 | [Joshua Wiesman - Co-founder and launch CEO, Smilo](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lOUNvUGd2cFZuVzJlVzRKbzk0aGpxeG9LcmVSVmdIQk0za0xhcHVzRjZvUkVLcldUNjFqWXZFd3Y4eDd5cDRN?oc=5) | yespress.io |
-| 2026-12-29 | [ConvaTec’s Medical Products Growth Story Faces Its Next Margin Test?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHI2TjFhZTJyMGMyUENyQTkyeU43dHZCNzc2U3FJcEJUSWdkOEZoWl94U0Fic3QwcFNOVG53WFhzbV95c3FRc1ZFRnhCWG1PSkpwSlZNRFkxRFI0NnlYQVJURUhyOUVnb1Bkb3RBaEpkR09HMV9MS0hkRGdVLW85MXNGaHNPZmZXSFZtTmJwTGtDVlpsYXJGSHRSZFpXMFFfQnF4eFlIaw?oc=5) | kalkine.co.uk |
 
 ---
 <sub>Headlines and links only, via Google News RSS. Always verify against the organisation's official releases before relying on them.</sub>
